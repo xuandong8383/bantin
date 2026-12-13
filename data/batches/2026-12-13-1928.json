@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-13-1928",
+ "label": "Quét tay 19:28 13/12",
+ "date": "13/12/2026",
+ "stories": [
+  {
+   "id": "oto-bugatti-tourbillon-doc-ban",
+   "channel": "oto",
+   "title": "Bugatti Tourbillon độc bản: Siêu giàu cũng không mua được",
+   "caption": "Bugatti Tourbillon độc bản 1.775 mã lực: Có tiền cũng không mua được 🔥\nLướt xem kiệt tác V16 hút khí tự nhiên và gói Équipe Pur Sang (theo báo 11/12, tham khảo).\nAnh chị chọn siêu xe động cơ xăng thuần hay hybrid V16? Comment XĂNG hoặc HYBRID.",
+   "hashtags": [
+    "#xesang",
+    "#bugattitourbillon",
+    "#sieuxe",
+    "#hypercar",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VnExpress 11/12/2026",
+     "https://vnexpress.net/bugatti-tourbillon-doc-ban-sieu-xe-nguoi-sieu-giau-cung-khong-the-mua-5154638.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "model": "Bugatti Tourbillon",
+     "h": "Siêu phẩm <em>Bugatti độc bản</em>",
+     "lead": "Nguyên mẫu kiểm định cuối cùng, không dành để bán.",
+     "hook": "Sức mạnh khủng cỡ nào?",
+     "v": "Bugatti Tourbillon bản thử nghiệm cuối cùng lộ diện với ngoại thất màu đồng chuyển sắc độc bản, siêu giàu cũng không thể sở hữu.",
+     "q": "hypercar front view luxury",
+     "img": "img/2026-12-13-1928__oto-bugatti-tourbillon-doc-ban-1.jpg",
+     "credit": "LeeRosario / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-luxury-car-sports-car-auto-5867853/"
+    },
+    {
+     "tag": "Sức mạnh",
+     "big": "1.775 mã lực",
+     "bigl": "V16 8,3L và 3 mô-tơ điện",
+     "h": "Kỷ nguyên mới của <em>động cơ V16</em>",
+     "spec": [
+      [
+       "1.775 hp",
+       "công suất tổng"
+      ],
+      [
+       "2 giây",
+       "0-100 km/h"
+      ],
+      [
+       "445 km/h",
+       "tốc độ tối đa"
+      ]
+     ],
+     "hook": "Ngoại thất có gì lạ?",
+     "v": "Động cơ V16 hút khí tự nhiên tám phẩy ba lít kết hợp ba mô tơ điện cho một nghìn bảy trăm bảy mươi lăm mã lực, tăng tốc không lên một trăm chỉ mất hai giây.",
+     "q": "luxury car engine bay",
+     "img": "img/2026-12-13-1928__oto-bugatti-tourbillon-doc-ban-2.jpg",
+     "credit": "Michelle-Maria / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/corvette-sportscar-vehicle-4817354/"
+    },
+    {
+     "tag": "Thiết kế",
+     "h": "Màu đồng chuyển sắc <em>carbon</em>",
+     "li": [
+      [
+       "Ngoại thất:",
+       "sơn bóng màu đồng chuyển sắc carbon nâu"
+      ],
+      [
+       "Nâng cấp:",
+       "gói Équipe Pur Sang với 8 họng xả"
+      ]
+     ],
+     "hook": "Khoang lái tinh xảo ra sao?",
+     "v": "Đầu xe phủ lớp sơn màu đồng rồi chuyển dần sang sợi carbon nâu ở đuôi xe, đi cùng gói trang bị đường đua và hệ thống tám họng xả độc đáo.",
+     "q": "carbon fiber luxury car detail",
+     "img": "img/2026-12-13-1928__oto-bugatti-tourbillon-doc-ban-3.jpg",
+     "credit": "MrJayW / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/wheel-car-transport-vehicle-engine-3198787/"
+    },
+    {
+     "tag": "Nội thất",
+     "h": "Đồng hồ cơ khí <em>Thụy Sĩ</em>",
+     "li": [
+      [
+       "Cụm đồng hồ:",
+       "cố định trên trục lái, đứng yên khi xoay"
+      ],
+      [
+       "Chất liệu:",
+       "da màu rượu cognac thêu Équipe Pur Sang"
+      ]
+     ],
+     "hook": "Giá bán bao nhiêu?",
+     "v": "Nội thất bọc da màu rượu cognac cao cấp, cụm đồng hồ cơ khí tinh xảo đứng yên ngay cả khi vô lăng xoay vòng.",
+     "q": "luxury car interior leather steering wheel",
+     "img": "img/2026-12-13-1928__oto-bugatti-tourbillon-doc-ban-4.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-interior-vehicle-auto-1744903/"
+    },
+    {
+     "tag": "Đẳng cấp",
+     "big": "250 chiếc",
+     "bigl": "toàn cầu và đã có chủ",
+     "h": "Giá từ <em>hơn 4 triệu USD</em>",
+     "li": [
+      [
+       "Sản xuất:",
+       "nhà máy Bugatti tại Molsheim, Pháp"
+      ],
+      [
+       "Đặc quyền:",
+       "bản thử nghiệm chỉ để hoàn thiện xe giao"
+      ]
+     ],
+     "v": "Mức giá khởi điểm hơn bốn triệu đô la và chỉ hai trăm năm mươi chiếc được sản xuất đều đã có chủ. Chiếc xe màu đồng này chỉ dùng để thử nghiệm hoàn hảo nhất trước khi bàn giao.",
+     "q": "luxury sports car rear view",
+     "img": "img/2026-12-13-1928__oto-bugatti-tourbillon-doc-ban-5.jpg",
+     "credit": "18193486 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-auto-automobile-5548242/"
+    }
+   ]
+  }
+ ]
+}
