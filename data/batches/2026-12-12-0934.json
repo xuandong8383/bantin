@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-12-0934",
+ "label": "Quét tay 09:34 12/12",
+ "date": "12/12/2026",
+ "stories": [
+  {
+   "id": "bds-giutien-vang-tietkiem",
+   "channel": "bds",
+   "title": "Cầm 10 tỷ cuối năm: gửi tiết kiệm 7% hay mua vàng?",
+   "caption": "Cầm 10 tỷ cuối năm: gửi tiết kiệm 7% lãi 700 triệu, mua vàng lệch 4 triệu/lượng 💰\nSo nhanh 2 kênh giữ tiền phổ biến trước khi tính đến BĐS. Lướt xem (số liệu báo ngày 11/12, tham khảo).\nAnh chị đang giữ tiền bằng VÀNG hay ĐẤT? Comment 1 chữ.",
+   "hashtags": [
+    "#batdongsan",
+    "#giutien",
+    "#giavang",
+    "#laisuat",
+    "#dautu"
+   ],
+   "sources": [
+    [
+     "VietnamPlus 11/12/2026",
+     "https://www.vietnamplus.vn/gia-vang-dong-loat-giam-thuong-hieu-sjc-xuong-nguong-1353-trieu-dong-post1153927.vnp"
+    ],
+    [
+     "Đời sống & Pháp luật 11/12/2026",
+     "https://doisongphapluat.com.vn/lai-suat-ngan-hang-nao-cao-nhat-hom-nay-11-12-2026-a740531.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Cầm <em>10 tỷ</em> cuối năm, giữ bằng gì?",
+     "lead": "Tiết kiệm, vàng hay đất.",
+     "v": "Cuối năm cầm 10 tỷ, nên gửi tiết kiệm, mua vàng hay giữ đất? Lướt tiếp nhé.",
+     "q": "gold bars and cash",
+     "img": "img/2026-12-12-0934__bds-giutien-vang-tietkiem-1.jpg",
+     "credit": "hamiltonleen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/gold-money-gold-bars-gold-is-money-2679852/"
+    },
+    {
+     "tag": "Tiết kiệm",
+     "big": "7%/năm",
+     "bigl": "lãi cao nhất kỳ hạn 12 tháng (MBV)",
+     "h": "Gửi <em>tiết kiệm</em>",
+     "li": [
+      [
+       "10 tỷ x 7%:",
+       "khoảng 700 triệu sau 1 năm"
+      ],
+      [
+       "Ưu điểm:",
+       "chắc chắn, không lo giá lên xuống"
+      ]
+     ],
+     "hook": "Vàng thì sao?",
+     "v": "Ngày 11/12, lãi tiết kiệm 12 tháng cao nhất là 7 phần trăm một năm tại MBV. Gửi 10 tỷ, sau một năm được khoảng 700 triệu tiền lãi.",
+     "q": "bank savings deposit",
+     "img": "img/2026-12-12-0934__bds-giutien-vang-tietkiem-2.jpg",
+     "credit": "nattanan23 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/money-coin-investment-business-2724241/"
+    },
+    {
+     "tag": "Vàng",
+     "big": "135,3 tr",
+     "bigl": "giá bán vàng miếng SJC / lượng",
+     "h": "Mua <em>vàng miếng</em>",
+     "li": [
+      [
+       "Mua vào – bán ra:",
+       "131,3 – 135,3 triệu/lượng, lệch 4 triệu"
+      ],
+      [
+       "11/12:",
+       "giảm 1,2 triệu/lượng trong 1 phiên"
+      ]
+     ],
+     "hook": "Lệch 4 triệu nghĩa là gì?",
+     "v": "Sáng 11/12, vàng miếng SJC mua vào 131 triệu 3, bán ra 135 triệu 3 một lượng, giảm 1 triệu 2 so với hôm trước.",
+     "q": "gold bullion",
+     "img": "img/2026-12-12-0934__bds-giutien-vang-tietkiem-3.jpg",
+     "credit": "Stevebidmead / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/gold-ingots-treasure-bullion-513062/"
+    },
+    {
+     "tag": "Lưu ý",
+     "h": "Mua xong <em>bán ngay</em> là lỗ",
+     "li": [
+      [
+       "Chênh mua – bán:",
+       "khoảng 3% ngay khi mua"
+      ],
+      [
+       "So thế giới:",
+       "vàng trong nước cao hơn gần 20 triệu/lượng"
+      ]
+     ],
+     "hook": "Còn đất thì sao?",
+     "v": "Chênh lệch mua bán 4 triệu, tức mua xong bán ngay là lỗ khoảng 3 phần trăm. Vàng trong nước còn cao hơn thế giới gần 20 triệu một lượng.",
+     "q": "calculator finance desk",
+     "img": "img/2026-12-12-0934__bds-giutien-vang-tietkiem-4.jpg",
+     "credit": "Firmbee / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bookkeeping-accounting-taxes-615384/"
+    },
+    {
+     "tag": "Đất",
+     "h": "Còn <em>BĐS</em>?",
+     "li": [
+      [
+       "Tiết kiệm, vàng:",
+       "dễ rút, dễ bán"
+      ],
+      [
+       "BĐS:",
+       "giữ lâu, hợp người không cần tiền ngay"
+      ]
+     ],
+     "v": "Tiết kiệm và vàng dễ rút, dễ bán. Bất động sản hợp với người giữ lâu, không cần tiền ngay. Mỗi kênh một mục đích, anh chị cân nhắc theo nhu cầu. Theo dõi kênh để xem so sánh các kênh giữ tiền mỗi tuần.",
+     "q": "Halong Bay Vietnam aerial",
+     "img": "img/2026-12-12-0934__bds-giutien-vang-tietkiem-5.jpg",
+     "credit": "ThinhLa / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/h%E1%BA%A1-long-v%E1%BB%8Bnh-h%E1%BA%A1-long-vietnam-halong-4364342/"
+    }
+   ]
+  }
+ ]
+}

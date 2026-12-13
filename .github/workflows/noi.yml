@@ -1,0 +1,23 @@
+name: Noi nick TikTok
+run-name: Nối nick ${{ inputs.kenh }}
+on:
+  workflow_dispatch:
+    inputs:
+      kenh: {required: true}
+      code: {required: true}
+permissions: {contents: write}
+jobs:
+  noi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - name: Doi ma lay token
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          CODE: ${{ inputs.code }}
+        run: |
+          echo "::add-mask::$CODE"
+          python src/noi.py "${{ inputs.kenh }}" "$CODE"

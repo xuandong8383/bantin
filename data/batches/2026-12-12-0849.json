@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-12-0849",
+ "label": "Tin mới đã lọc 12/12",
+ "date": "12/12/2026",
+ "stories": [
+  {
+   "id": "bds-gianha-cuoinam-uudai",
+   "channel": "bds",
+   "title": "Cuối năm giá nhà khó giảm, chủ đầu tư chuyển sang ưu đãi",
+   "caption": "Giá nhà cuối năm 2026: thấp tầng miền Bắc 70–280 triệu/m², khó giảm 🏡\nChủ đầu tư không hạ giá niêm yết mà tung chiết khấu, hỗ trợ lãi, giãn tiến độ. Lướt xem nên chọn ưu đãi nào (theo báo, tham khảo).\nAnh chị thích CHIẾT KHẤU ngay hay GIÃN TIẾN ĐỘ? Comment 1 chữ.",
+   "hashtags": [
+    "#batdongsan",
+    "#gianha",
+    "#bietthu",
+    "#secondhome",
+    "#halong"
+   ],
+   "sources": [
+    [
+     "Vietstock (qua Investing) 11/12/2026",
+     "https://vn.investing.com/news/stock-market-news/gia-nha-kho-giam-trong-thang-cuoi-nam-chu-dau-tu-tang-uu-dai-de-kich-cau-2784467"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Cuối năm 2026, <em>giá nhà khó giảm</em>",
+     "lead": "Chủ đầu tư chọn cách khác để hút khách.",
+     "v": "Cuối năm 2026, giá nhà khó giảm. Nhưng chủ đầu tư đang có cách khác để hút khách. Lướt tiếp nhé.",
+     "q": "luxury villa exterior",
+     "img": "img/2026-12-12-loc__bds-gianha-cuoinam-uudai-1.jpg",
+     "credit": "safary248 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-luxury-exterior-twilight-10488110/",
+     "tag": "Mở đầu"
+    },
+    {
+     "big": "70–280",
+     "bigl": "triệu/m², nhà thấp tầng miền Bắc",
+     "h": "Giá sơ cấp <em>miền Bắc</em>",
+     "li": [
+      [
+       "Căn hộ:",
+       "45–160 triệu/m²"
+      ],
+      [
+       "Đất nền:",
+       "45–90 triệu/m²"
+      ]
+     ],
+     "hook": "Vì sao giá không xuống?",
+     "v": "Theo báo cáo DXS FERI tháng 11, nhà thấp tầng miền Bắc 70 đến 280 triệu một mét vuông, căn hộ 45 đến 160 triệu, đất nền 45 đến 90 triệu.",
+     "q": "modern townhouse street",
+     "img": "img/2026-12-12-loc__bds-gianha-cuoinam-uudai-2.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/real-estate-for-rent-rented-3297625/",
+     "tag": "Giá"
+    },
+    {
+     "h": "Vì sao <em>khó giảm</em>",
+     "li": [
+      [
+       "Chi phí:",
+       "đầu vào tăng liên tục"
+      ],
+      [
+       "Dự án tốt:",
+       "trung tâm, gần hạ tầng giữ giá ổn định"
+      ]
+     ],
+     "hook": "Vậy chủ đầu tư làm gì?",
+     "v": "Chi phí đầu vào tăng liên tục nên chủ đầu tư khó giảm giá trực tiếp. Dự án trung tâm, gần hạ tầng lớn vẫn giữ giá ổn định.",
+     "q": "construction crane building",
+     "img": "img/2026-12-12-loc__bds-gianha-cuoinam-uudai-3.jpg",
+     "credit": "652234 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/architecture-building-to-build-1541086/",
+     "tag": "Lý do"
+    },
+    {
+     "h": "Thay vào đó là <em>ưu đãi</em>",
+     "li": [
+      [
+       "Tiền:",
+       "chiết khấu, quà tặng"
+      ],
+      [
+       "Dòng vốn:",
+       "hỗ trợ lãi, ân hạn gốc, giãn tiến độ"
+      ]
+     ],
+     "hook": "Lãi vay đang bao nhiêu?",
+     "v": "Thay vì hạ giá niêm yết, chủ đầu tư tung chiết khấu, quà tặng, hỗ trợ lãi suất, ân hạn nợ gốc và giãn tiến độ thanh toán.",
+     "q": "house keys hand",
+     "img": "img/2026-12-12-loc__bds-gianha-cuoinam-uudai-4.jpg",
+     "credit": "Sephelonor / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/keys-hands-house-lock-home-estate-2251770/",
+     "tag": "Ưu đãi"
+    },
+    {
+     "big": "8,5–11,5%",
+     "bigl": "lãi vay BĐS kỳ hạn 12 tháng",
+     "h": "Gần như <em>không đổi</em>",
+     "li": [
+      [
+       "Lãi vay:",
+       "8,5–11,5%/năm"
+      ],
+      [
+       "Năm 2027:",
+       "kỳ vọng vốn dễ tiếp cận hơn"
+      ]
+     ],
+     "q": "signing contract pen",
+     "v": "Lãi vay bất động sản kỳ hạn 12 tháng 8,5 đến 11,5 phần trăm, gần như không đổi. Năm 2027 kỳ vọng vốn dễ tiếp cận hơn. Theo dõi kênh để xem bảng giá mới mỗi tuần.",
+     "img": "img/2026-12-12-loc__bds-gianha-cuoinam-uudai-5.jpg",
+     "credit": "Tumisu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mortgage-house-contract-sign-home-5266520/",
+     "tag": "Lãi vay"
+    }
+   ]
+  }
+ ]
+}
