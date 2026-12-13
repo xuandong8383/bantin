@@ -18,7 +18,7 @@ FEEDS = {
             "https://vietnamnet.vn/rss/bat-dong-san.rss", "https://thanhnien.vn/rss/kinh-te/dia-oc.rss", "https://tuoitre.vn/rss/nha-dat.rss",
             "https://baoquangninh.vn/rss/kinh-te.rss", "https://vnexpress.net/rss/kinh-doanh.rss", "https://cafef.vn/tai-chinh-ngan-hang.rss"],
     "oto": ["https://vnexpress.net/rss/oto-xe-may.rss", "https://dantri.com.vn/rss/o-to-xe-may.rss", "https://vietnamnet.vn/rss/oto-xe-may.rss",
-            "https://thanhnien.vn/rss/xe.rss", "https://tuoitre.vn/rss/xe.rss", "https://cafef.vn/xe.rss", "https://znews.vn/xe.rss"],
+            "https://thanhnien.vn/rss/xe.rss", "https://tuoitre.vn/rss/xe.rss"],
 }
 TUOI = {"bds": 3, "oto": 7}
 TEN = {"vnexpress": "VnExpress", "dantri": "Dân trí", "cafef": "CafeF", "vietnamnet": "VietNamNet", "thanhnien": "Thanh Niên", "tuoitre": "Tuổi Trẻ", "baoquangninh": "Báo Quảng Ninh", "znews": "Znews"}
