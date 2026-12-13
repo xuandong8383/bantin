@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797170302930,
+ "state": "xong",
+ "step": "",
+ "at": 1797170453588,
  "files": [
   "anh/2026-12-13-1915/tin-2-oto/slide-01-0728a0.jpg",
   "anh/2026-12-13-1915/tin-2-oto/slide-02-af4af9.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1915/tin-2-oto/caption.txt",
   "anh/2026-12-13-1915/tin-2-oto/nguon.txt"
  ],
- "caption": "Biển số xe giá gần 390 tỷ đồng, đắt ngang cả dàn siêu xe đỉnh chóp 💎\nLướt xem thú chơi biển số độc bản của giới siêu giàu (theo báo 10/12, tham khảo).\nAnh chị có sẵn sàng chi tiền tỷ cho biển số đẹp? Comment CÓ hoặc KHÔNG.\n\n#xesang #sieuxe #biensodep #dubai #doanhnhan"
+ "caption": "Biển số xe giá gần 390 tỷ đồng, đắt ngang cả dàn siêu xe đỉnh chóp 💎\nLướt xem thú chơi biển số độc bản của giới siêu giàu (theo báo 10/12, tham khảo).\nAnh chị có sẵn sàng chi tiền tỷ cho biển số đẹp? Comment CÓ hoặc KHÔNG.\n\n#xesang #sieuxe #biensodep #dubai #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718788125962651656",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
