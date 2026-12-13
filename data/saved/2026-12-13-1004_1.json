@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797170361143,
+ "state": "xong",
+ "step": "",
+ "at": 1797170447085,
  "files": [
   "anh/2026-12-13-1004/tin-1-bds/slide-01-f01602.jpg",
   "anh/2026-12-13-1004/tin-1-bds/slide-02-795174.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1004/tin-1-bds/caption.txt",
   "anh/2026-12-13-1004/tin-1-bds/nguon.txt"
  ],
- "caption": "Vay mua nhà tháng 12: có gói giữ lãi 6,5% suốt 5 năm 🏦\nỞ VietinBank, giữ lãi cố định 36 tháng thì lãi 7,3%; nhiều gói khác chỉ giữ 12 tháng rồi thả nổi. Lướt xem từng gói (theo báo 13/12, tham khảo).\nAnh chị chọn lãi thấp ngắn hạn (A) hay cố định lâu (B)? Comment A hoặc B.\n\n#vaymuanha #laisuat #batdongsan #muanha #taichinh"
+ "caption": "Vay mua nhà tháng 12: có gói giữ lãi 6,5% suốt 5 năm 🏦\nỞ VietinBank, giữ lãi cố định 36 tháng thì lãi 7,3%; nhiều gói khác chỉ giữ 12 tháng rồi thả nổi. Lướt xem từng gói (theo báo 13/12, tham khảo).\nAnh chị chọn lãi thấp ngắn hạn (A) hay cố định lâu (B)? Comment A hoặc B.\n\n#vaymuanha #laisuat #batdongsan #muanha #taichinh",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718788116849428486",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
