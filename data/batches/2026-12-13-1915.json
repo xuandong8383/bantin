@@ -4,15 +4,15 @@
  "date": "13/12/2026",
  "stories": [
   {
-   "id": "oto-g63-ma-12-cay-vang",
+   "id": "g63-ma-12-cay-vang-6-ty",
    "channel": "oto",
-   "title": "G 63 mạ 12 cây vàng độc bản bán lại giá hơn 6 tỷ",
-   "caption": "G 63 mạ 12 cây vàng từng gây sốt nay chào bán hơn 6 tỷ 🚘\nLướt xem bản độ độc bản và góc nhìn định giá (theo báo 12/12, tham khảo).\nAnh chị chọn xe nguyên bản hay xe độ độc bản? Comment NGUYÊN BẢN hoặc ĐỘ.",
+   "model": "Mercedes-AMG G 63",
+   "title": "Mercedes-AMG G 63 mạ 12 cây vàng bán lại hơn 6 tỷ",
+   "caption": "G 63 mạ 12 cây vàng độc bản từng gây sốt nay bán lại hơn 6 tỷ 🚗\nLướt xem chi tiết gói độ và góc nhìn khấu hao xe sang (theo báo 12/12, tham khảo).\nAnh chị mua xe sang chuộng NGUYÊN BẢN hay ĐỘ? Comment BẢN hoặc ĐỘ.",
    "hashtags": [
     "#xesang",
     "#mercedesamg",
-    "#g63",
-    "#suvhangsang",
+    "#g63amg",
     "#doanhnhan"
    ],
    "sources": [
@@ -25,41 +25,40 @@
     {
      "style": "cover",
      "tag": "Mở đầu",
-     "h": "G 63 mạ <em>12 cây vàng</em> độc bản",
-     "lead": "Từng gây sốt, nay bán lại hơn 6 tỷ.",
-     "hook": "Chiếc xe này có gì lạ?",
-     "v": "Mercedes AMG G 63 mạ mười hai cây vàng độc bản từng gây sốt, nay được chào bán lại hơn sáu tỷ đồng. Lướt tiếp nhé.",
-     "q": "black luxury suv city night",
-     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-1.jpg",
-     "credit": "Alek_B / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/cat-kitten-street-feline-mammal-5732087/"
+     "h": "G 63 mạ <em>12 cây vàng</em> bán hơn 6 tỷ",
+     "lead": "Bản Heritage Edition độc bản chào bán lại.",
+     "hook": "Gói độ có gì đặc biệt?",
+     "v": "Chiếc Mercedes AMG G 63 mạ mười hai cây vàng độc bản đang được chào bán lại hơn sáu tỷ đồng. Lướt tiếp nhé.",
+     "q": "luxury black suv gold details",
+     "img": "img/2026-12-13-1915__g63-ma-12-cay-vang-6-ty-1.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/black-suv-headlamp-black-headlight-2773264/"
     },
     {
-     "tag": "Gói độ",
+     "tag": "Ngoại thất",
      "big": "12 cây",
-     "bigl": "vàng 22K và 24K mạ trên xe",
-     "h": "Phủ carbon đúc và <em>vàng ròng</em>",
+     "bigl": "vàng 22K và 24K dát lên xe",
+     "h": "Chế tác <em>carbon đúc</em> thủ công",
      "li": [
       [
-       "Ngoại thất:",
-       "mâm 22 inch phối vàng, carbon đúc"
+       "Mâm xe:",
+       "22 inch phối vàng 22K độc đáo"
       ],
       [
-       "Nội thất:",
-       "bọc da Nappa cam, trần sao cá nhân"
+       "Thủ công:",
+       "carbon đúc chế tác trong 480 giờ"
       ]
      ],
-     "hook": "Động cơ mạnh ra sao?",
-     "v": "Xe được mạ mười hai cây vàng hai mươi hai và hai mươi tư ca, chế tác thủ công tinh xảo phối cùng carbon đúc.",
-     "q": "luxury car interior gold detail",
-     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-2.jpg",
-     "credit": "JillWellington / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/vintage-car-steering-wheel-turquoise-852239/"
+     "hook": "Khoang lái độ ra sao?",
+     "v": "Mười hai cây vàng hai mươi hai và hai mươi tư ca-ra được dát lên xe, kết hợp carbon đúc chế tác thủ công bốn trăm tám mươi giờ.",
+     "q": "forged carbon luxury car wheel",
+     "img": "img/2026-12-13-1915__g63-ma-12-cay-vang-6-ty-2.jpg",
+     "credit": "alandsmann / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sports-car-luxury-car-classic-car-10229948/"
     },
     {
-     "tag": "Sức mạnh",
-     "model": "Mercedes-AMG G 63",
-     "h": "Trái tim <em>V8 tăng áp kép</em>",
+     "tag": "Vận hành",
+     "h": "Động cơ V8 <em>577 mã lực</em> nguyên bản",
      "spec": [
       [
        "577 hp",
@@ -74,167 +73,169 @@
        "0-100 km/h"
       ]
      ],
-     "hook": "Giá xe giảm thế nào?",
-     "v": "Động cơ V8 bốn chấm không lít cho năm trăm bảy mươi bảy mã lực, bứt tốc không lên một trăm kilomet một giờ trong bốn phẩy năm giây.",
-     "q": "luxury car engine",
-     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-3.jpg",
+     "hook": "Bài học khấu hao ở đâu?",
+     "v": "Dù cabin bọc da Nappa và nhiều chi tiết mạ vàng, xe vẫn giữ máy V8 bốn chấm không, năm trăm bảy mươi bảy mã lực nguyên bản.",
+     "q": "luxury car interior leather seats",
+     "img": "img/2026-12-13-1915__g63-ma-12-cay-vang-6-ty-3.jpg",
      "credit": "VariousPhotography / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mercedes-car-auto-luxury-vehicle-1229234/"
+     "imgsrc": "https://pixabay.com/photos/car-transportation-system-vehicle-3168762/"
     },
     {
-     "tag": "Định giá",
-     "big": "> 6 tỷ",
-     "bigl": "chào bán lại sau 5 năm",
-     "h": "Gói độ <em>3 tỷ đồng</em> khó giữ giá",
+     "tag": "Khấu hao",
+     "big": "3 tỷ",
+     "bigl": "chi phí gói độ cá nhân hoá",
+     "h": "Gói độ 3 tỷ <em>khó thu hồi</em> giá trị",
      "li": [
       [
-       "Đỉnh cao:",
+       "Thời điểm mua:",
        "xe mới từng có giá 11 đến 13 tỷ"
       ],
       [
        "Hiện tại:",
-       "lăn bánh 50.000 km chào hơn 6 tỷ"
+       "chào bán hơn 6 tỷ sau 50.000 km"
       ]
      ],
-     "hook": "Bài học cho đại gia?",
-     "v": "Gói độ ba tỷ không giúp xe giữ giá khi bán lại. Thị trường xe sang cũ hầu như chỉ định giá trên giá trị nguyên bản.",
-     "q": "luxury car showroom",
-     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-4.jpg",
-     "credit": "pixel2013 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/antique-car-automobile-retro-4101076/"
+     "hook": "Nên mua xe thế nào?",
+     "v": "Khoản ba tỷ đồng chi cho gói độ rất khó được thị trường xe cũ định giá lại, tiền độ chủ yếu phục vụ sở thích cá nhân.",
+     "q": "luxury car key businessman",
+     "img": "img/2026-12-13-1915__g63-ma-12-cay-vang-6-ty-4.jpg",
+     "credit": "jarmoluk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-car-auto-wheel-tire-5570248/"
     },
     {
-     "tag": "Bài học",
-     "h": "Độ xe là <em>tiêu sản hưởng thụ</em>",
+     "tag": "Góc nhìn",
+     "h": "Chọn xe sang: <em>nguyên bản</em> hay độ?",
      "li": [
       [
-       "Đẳng cấp:",
-       "khẳng định vị thế và gu riêng"
+       "Bảo dưỡng:",
+       "chi tiết độ tốn kém khi thay thế"
       ],
       [
-       "Thực tế:",
-       "khó thanh khoản và chi phí nuôi lớn"
+       "Quyết định:",
+       "kiểm tra kỹ khung gầm và nguồn gốc"
       ]
      ],
-     "v": "Cá nhân hóa là thú chơi khẳng định đẳng cấp, nhưng người giàu hiểu rõ đây là chi phí tận hưởng cuộc sống, không phải kênh giữ giá tài sản.",
-     "q": "luxury car key leather",
-     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-5.jpg",
-     "credit": "eunseong0331 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-key-gold-keys-open-security-5365336/"
+     "v": "Với xe sang lướt, sự nguyên bản luôn giữ giá tốt nhất. Nếu chọn xe độ, hãy kiểm tra kỹ nguồn gốc và chi phí bảo dưỡng sau này.",
+     "q": "black luxury suv side profile",
+     "img": "img/2026-12-13-1915__g63-ma-12-cay-vang-6-ty-5.jpg",
+     "credit": "pgottschalk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sports-car-auto-car-passenger-car-1374428/"
     }
    ]
   },
   {
-   "id": "lexus-es-nx-bo-may-xang",
+   "id": "oto-bien-so-p7-dat-nhat-the-gioi",
    "channel": "oto",
-   "title": "Lexus ES và NX thế hệ mới chỉ có bản hybrid và thuần điện",
-   "caption": "Lexus ES và NX thế hệ mới sẽ bỏ hoàn toàn máy xăng thuần ⚡\nLướt xem lộ trình điện hoá của Lexus (theo báo 09/12, tham khảo).\nAnh chị thích Lexus máy xăng hay Hybrid? Comment XĂNG hoặc HYBRID.",
+   "title": "Biển số P 7 giá gần 390 tỷ đắt hơn cả siêu xe",
+   "caption": "Biển số xe giá gần 390 tỷ đồng, đắt ngang cả dàn siêu xe đỉnh chóp 💎\nLướt xem thú chơi biển số độc bản của giới siêu giàu (theo báo 10/12, tham khảo).\nAnh chị có sẵn sàng chi tiền tỷ cho biển số đẹp? Comment CÓ hoặc KHÔNG.",
    "hashtags": [
     "#xesang",
-    "#lexus",
-    "#lexuses",
-    "#lexusnx",
+    "#sieuxe",
+    "#biensodep",
+    "#dubai",
     "#doanhnhan"
    ],
    "sources": [
     [
-     "Dân trí 09/12/2026",
-     "https://dantri.com.vn/o-to-xe-may/lexus-es-va-nx-the-he-moi-chi-co-ban-hybrid-va-thuan-dien-20261208225023095.htm"
+     "Dân trí 10/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/bien-so-dat-nhat-the-gioi-co-gia-tri-cao-hon-nhieu-sieu-xe-20261209095232931.htm"
     ]
    ],
    "slides": [
     {
      "style": "cover",
-     "tag": "Bước ngoặt",
-     "h": "Lexus ES và NX <em>khai tử máy xăng</em>",
-     "lead": "Thế hệ mới chỉ còn Hybrid và xe thuần điện.",
-     "hook": "Kế hoạch cụ thể thế nào?",
-     "v": "Lexus ES và NX thế hệ mới sẽ chính thức bỏ động cơ xăng truyền thống, chỉ giữ lại bản hybrid và thuần điện. Cùng tìm hiểu ngay.",
-     "q": "luxury sedan headlights night",
-     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-1.jpg",
-     "credit": "Yuri_B / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-spotlight-light-dark-night-4008584/"
+     "tag": "Mở đầu",
+     "h": "Biển số xe <em>gần 390 tỷ</em>",
+     "lead": "Kỷ lục thế giới đắt hơn cả siêu xe.",
+     "hook": "Biển số này có gì đặc biệt?",
+     "v": "Một tấm biển số xe từng được đấu giá gần mười lăm triệu đô la, tương đương gần ba trăm chín mươi tỷ đồng. Lướt tiếp nhé.",
+     "q": "luxury supercar dubai night",
+     "img": "img/2026-12-13-1915__oto-bien-so-p7-dat-nhat-the-gioi-1.jpg",
+     "credit": "18193486 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-auto-automobile-5548242/"
     },
     {
-     "tag": "Kế hoạch",
-     "big": "4 mẫu",
-     "bigl": "xe chủ lực bỏ máy xăng thuần",
-     "h": "Lộ trình điện hóa đến <em>năm 2028</em>",
+     "tag": "Kỷ lục",
+     "big": "14,97 tr$",
+     "bigl": "khoảng gần 390 tỷ đồng",
+     "h": "Biển đấu giá <em>kỷ lục P 7</em>",
      "li": [
       [
-       "Tiên phong:",
-       "Lexus ES sedan và NX crossover"
+       "Thời điểm:",
+       "ngày 8/4/2023 tại Dubai"
       ],
       [
-       "Thời gian:",
-       "Dự kiến ra mắt từ cuối 2027 đến 2028"
+       "Đấu giá:",
+       "bởi tổ chức Emirates Auction"
       ]
      ],
-     "hook": "Tại sao lại bỏ máy xăng?",
-     "v": "Theo đại diện Lexus Bắc Mỹ, sẽ có bốn mẫu xe chủ lực loại bỏ hoàn toàn động cơ đốt trong truyền thống từ nay đến năm 2028.",
-     "q": "luxury car showroom modern",
-     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-2.jpg",
-     "credit": "Damien911_ / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mclaren-p1-v8-paris-france-car-2855240/"
+     "hook": "Vì sao đắt đến thế?",
+     "v": "Biển số P bảy được trả giá năm mươi lăm triệu đia-ham, tức gần mười lăm triệu đô la tại Dubai vào tháng tư năm hai nghìn không trăm hai mươi ba.",
+     "q": "dubai luxury car license plate",
+     "img": "img/2026-12-13-1915__oto-bien-so-p7-dat-nhat-the-gioi-2.jpg",
+     "credit": "Ralphs_Fotos / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/nash-healey-antique-car-automobile-4556289/"
     },
     {
-     "tag": "Động cơ",
-     "h": "Thay đổi lớn cho <em>dải xe SUV</em>",
+     "tag": "Ý nghĩa",
+     "h": "Vị thế của <em>sự độc bản</em>",
      "li": [
       [
-       "Tùy chọn mới:",
-       "Hybrid, hybrid cắm sạc và thuần điện"
+       "Độ hiếm:",
+       "càng ít ký tự tính độc quyền càng cao"
       ],
       [
-       "Dòng SUV:",
-       "Nhiều mẫu SUV sẽ không còn bản xăng"
+       "Văn hóa:",
+       "số 7 gắn liền may mắn và tâm linh"
       ]
      ],
-     "hook": "Khách đón nhận ra sao?",
-     "v": "Nhiều dòng SUV tương lai cũng sẽ không còn máy xăng thuần, thay vào đó là các lựa chọn hybrid tự sạc, cắm sạc hoặc thuần điện.",
-     "q": "hybrid electric car charging",
-     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-3.jpg",
-     "credit": "Joenomias / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/plug-in-electricity-e-car-2783574/"
+     "hook": "Trước đó biển nào đắt nhất?",
+     "v": "Tại Dubai, siêu xe đã quá quen thuộc nên biển số siêu ngắn là cách khẳng định vị thế. Số bảy mang ý nghĩa vận may và sự trọn vẹn.",
+     "q": "luxury sports car wheel",
+     "img": "img/2026-12-13-1915__oto-bien-so-p7-dat-nhat-the-gioi-3.jpg",
+     "credit": "Michelle-Maria / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/corvette-chevy-corvette-z06-supercar-8930743/"
     },
     {
-     "tag": "Thị trường",
-     "h": "Tỷ trọng xe xanh <em>tăng vọt</em>",
+     "tag": "Lịch sử",
+     "big": "14,2 tr$",
+     "bigl": "khoảng gần 370 tỷ đồng",
+     "h": "Kỷ lục cũ <em>biển số 1</em>",
      "li": [
       [
-       "Tâm lý:",
-       "Khách tự tin và đón nhận tích cực hơn"
+       "Năm 2008:",
+       "biển số 1 giá 52,2 triệu AED"
       ],
       [
-       "Linh hoạt:",
-       "Chưa quen xe điện có thể chọn hybrid"
+       "Đại gia:",
+       "doanh nhân UAE Saeed Khouri mua"
       ]
      ],
-     "hook": "Chủ xe nên làm gì?",
-     "v": "Lãnh đạo Lexus cho biết tỷ trọng xe điện hóa đang tăng mạnh. Khách hàng thượng lưu ngày càng tin tưởng vào sự êm ái của động cơ lai.",
-     "q": "businessman driving luxury car",
-     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-4.jpg",
-     "credit": "tyler_clemmensen / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-vehicle-road-highway-5667107/"
+     "hook": "Còn những con số nào nữa?",
+     "v": "Trước đó năm hai nghìn không trăm lẻ tám, tấm biển mang duy nhất số một tại Abu Dhabi từng giữ kỷ lục suốt mười lăm năm với giá hơn mười bốn triệu đô la.",
+     "q": "abu dhabi luxury supercar",
+     "img": "img/2026-12-13-1915__oto-bien-so-p7-dat-nhat-the-gioi-4.jpg",
+     "credit": "richphotographix / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/city-cityscape-night-downtown-6557856/"
     },
     {
-     "tag": "Góc nhìn",
-     "h": "Thời của <em>xe sang điện hóa</em>",
+     "tag": "Đẳng cấp",
+     "h": "Thú chơi <em>hàng triệu USD</em>",
      "li": [
       [
-       "Cân nhắc:",
-       "Đón đầu công nghệ mới để giữ giá trị"
+       "Biển AA 9:",
+       "giá 38 triệu AED năm 2021"
       ],
       [
-       "Lựa chọn:",
-       "Hybrid là bước chuyển an toàn, bền bỉ"
+       "Biển AA 8:",
+       "giá 35 triệu AED năm 2022"
       ]
      ],
-     "v": "Với người mua xe giữ giá và chuộng sự tĩnh lặng, hybrid hay thuần điện từ Lexus sẽ là bước chuyển đáng cân nhắc cho những năm tới.",
-     "q": "luxury car interior steering wheel",
-     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-5.jpg",
-     "credit": "pixel2013 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-classic-vintage-retro-4190813/"
+     "v": "Các biển như kép A chín hay kép A tám cũng có giá từ chín đến mười triệu đô la. Đây là sân chơi khẳng định đẳng cấp tột cùng của giới siêu giàu.",
+     "q": "car garage luxury mansion",
+     "img": "img/2026-12-13-1915__oto-bien-so-p7-dat-nhat-the-gioi-5.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-car-garage-auto-shop-vintage-1868726/"
     }
    ]
   }
