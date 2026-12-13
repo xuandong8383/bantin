@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797164122282,
+ "state": "xong",
+ "step": "",
+ "at": 1797164449262,
  "files": [
   "anh/2026-12-12-2250/tin-4-oto/slide-01-13aa5f.jpg",
   "anh/2026-12-12-2250/tin-4-oto/slide-02-930dd8.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-12-2250/tin-4-oto/caption.txt",
   "anh/2026-12-12-2250/tin-4-oto/nguon.txt"
  ],
- "caption": "Minh Nhựa tậu Maybach điện EQS 680 SUV, giá từ 7,61 tỷ ⚡\n658 mã lực, 0-100 km/h 4,4 giây, đi tối đa 611 km. Lướt xem garage (theo báo 10/12, tham khảo).\nAnh chị chọn Maybach điện hay Maybach xăng? Comment ĐIỆN hoặc XĂNG.\n\n#maybach #xesang #xedien #mercedesmaybach #garage"
+ "caption": "Minh Nhựa tậu Maybach điện EQS 680 SUV, giá từ 7,61 tỷ ⚡\n658 mã lực, 0-100 km/h 4,4 giây, đi tối đa 611 km. Lướt xem garage (theo báo 10/12, tham khảo).\nAnh chị chọn Maybach điện hay Maybach xăng? Comment ĐIỆN hoặc XĂNG.\n\n#maybach #xesang #xedien #mercedesmaybach #garage",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718762281513011206",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
