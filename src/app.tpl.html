@@ -125,7 +125,7 @@ const head=s=>esc(s).replace(/&lt;em&gt;/g,"<em>").replace(/&lt;\/em&gt;/g,"</em
 const okUrl=u=>/^https:\/\//.test(u||"");
 const $=id=>document.getElementById(id);
 const AS=p=>{try{const q=location.search;return q&&!/[?]/.test(p)?p+q:p}catch(e){return p}};
-window.imgFix=im=>{if(im.dataset.fx)return;im.dataset.fx=1;const u=new URL(im.getAttribute("src"),location.href).href;fetch(u,{credentials:"include"}).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{im.src=URL.createObjectURL(b)}).catch(()=>{})};
+window.imgFix=im=>{const n=+(im.dataset.fx||0);if(n>=24)return;im.dataset.fx=n+1;const b=im.dataset.u||(im.dataset.u=new URL(im.getAttribute("src"),location.href).href);setTimeout(()=>{im.src=b+(b.includes("?")?"&":"?")+"r="+Date.now()},n?15000:3000)};
 let caps={},imgs={},db=null,dl=null,cm=null,scanAnchor=null,resave={},over={},batches=[],dec={},saved={},posts={},reqs=[],tiktok={},fCh="all";
 let pick={bds:{on:true,n:2,t:["Hạ Long – Quảng Ninh","Lãi suất vay mua nhà"],kw:""},phongthuy:{on:true,n:2,t:["Hướng nhà, bố trí nhà"],kw:""},oto:{on:true,n:2,t:["Giá xe, khuyến mãi"],kw:""}};
 const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)};

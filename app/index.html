@@ -293,7 +293,7 @@ const head=s=>esc(s).replace(/&lt;em&gt;/g,"<em>").replace(/&lt;\/em&gt;/g,"</em
 const okUrl=u=>/^https:\/\//.test(u||"");
 const $=id=>document.getElementById(id);
 const AS=p=>/^(img|anh)\//.test(p||"")?"../"+p:p;
-window.imgFix=im=>{if(im.dataset.fx)return;im.dataset.fx=1;const u=new URL(im.getAttribute("src"),location.href).href;fetch(u,{credentials:"include"}).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{im.src=URL.createObjectURL(b)}).catch(()=>{})};
+window.imgFix=im=>{const n=+(im.dataset.fx||0);if(n>=24)return;im.dataset.fx=n+1;const b=im.dataset.u||(im.dataset.u=new URL(im.getAttribute("src"),location.href).href);setTimeout(()=>{im.src=b+(b.includes("?")?"&":"?")+"r="+Date.now()},n?15000:3000)};
 const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)};
 const FOLLOW={bds:"Follow để nhận bản tin nhà đất mỗi sáng",phongthuy:"Follow để xem phần tiếp và ngày đẹp mỗi tuần",oto:"Follow để cập nhật giá và ưu đãi xe sang"};
 const fol=(st,i,n)=>i===n-1?`<div class="fol"><i>+</i><span>${esc(FOLLOW[st.channel]||"")}</span></div>`:"";
