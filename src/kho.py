@@ -29,16 +29,30 @@ def git(*a, check=True):
 
 
 def day(msg, paths):
-    """Commit các đường dẫn rồi đẩy lên main; tự kéo về và thử lại khi bị từ chối."""
-    git("add", "-A", *paths)
-    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+    """Commit đúng các file đã đổi trong paths rồi đẩy lên main. Bị từ chối thì lấy bản mới nhất,
+    đặt lại đúng các file của mình lên trên và thử lại (không rebase, an toàn với clone nông)."""
+    st = git("status", "--porcelain", "-uall", "--", *paths).stdout.splitlines()
+    files = sorted({l[3:].split(" -> ")[-1].strip('"') for l in st if l.strip()})
+    if not files:
         return False
-    git("-c", "user.name=Ban tin tu dong", "-c", "user.email=xuandong8383@users.noreply.github.com", "commit", "-qm", msg)
-    for i in range(8):
+    keep = {f: (open(p(f), "rb").read() if os.path.exists(p(f)) else None) for f in files}
+    for i in range(10):
+        git("fetch", "-q", "--depth=1", "origin", "main")
+        git("reset", "-q", "--hard", "FETCH_HEAD")
+        for f, data in keep.items():
+            if data is None:
+                if os.path.exists(p(f)):
+                    os.remove(p(f))
+            else:
+                os.makedirs(os.path.dirname(p(f)), exist_ok=True)
+                open(p(f), "wb").write(data)
+        git("add", "-A", "--", *files)
+        if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+            return False
+        git("-c", "user.name=Ban tin tu dong", "-c", "user.email=xuandong8383@users.noreply.github.com", "commit", "-qm", msg)
         if git("push", "-q", "origin", "HEAD:main", check=False).returncode == 0:
             return True
         time.sleep(2 + i * 2)
-        git("pull", "-q", "--rebase", "-X", "theirs", "origin", "main", check=False)
     raise SystemExit("Không đẩy được lên GitHub")
 
 
