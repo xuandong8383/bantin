@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797170341293,
+ "state": "xong",
+ "step": "",
+ "at": 1797170446193,
  "files": [
   "anh/2026-12-12-0947/tin-1-bds/slide-01-d60432.jpg",
   "anh/2026-12-12-0947/tin-1-bds/slide-02-18a19a.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-12-0947/tin-1-bds/caption.txt",
   "anh/2026-12-12-0947/tin-1-bds/nguon.txt"
  ],
- "caption": "Bố mẹ tặng đất cho con trai, 2 em kiện đòi chia 12.600 m² thừa kế 🏡\nToà giữ phần nào, huỷ phần nào, và bài học khi sang tên tài sản cho con. Lướt tiếp (theo báo 12/12, tham khảo).\nNhà anh chị đã tính chuyện tặng cho hay để di chúc? Lưu lại để nhớ.\n\n#batdongsan #thuake #phaply #sodo #taisan"
+ "caption": "Bố mẹ tặng đất cho con trai, 2 em kiện đòi chia 12.600 m² thừa kế 🏡\nToà giữ phần nào, huỷ phần nào, và bài học khi sang tên tài sản cho con. Lướt tiếp (theo báo 12/12, tham khảo).\nNhà anh chị đã tính chuyện tặng cho hay để di chúc? Lưu lại để nhớ.\n\n#batdongsan #thuake #phaply #sodo #taisan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718788124414953493",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
