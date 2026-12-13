@@ -1,0 +1,33 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "phongthuy",
+    "n": 2,
+    "topics": [
+     "Phong thuỷ biệt thự, nhà phố"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "Xe sang mới về Việt Nam"
+    ],
+    "keyword": ""
+   }
+  ]
+ },
+ "at": 1797149672095
+}
