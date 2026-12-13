@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797170320675,
+ "state": "xong",
+ "step": "",
+ "at": 1797170435596,
  "files": [
   "anh/2026-12-13-1004/tin-2-phongthuy/slide-01-f045ea.jpg",
   "anh/2026-12-13-1004/tin-2-phongthuy/slide-02-0cc3ce.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1004/tin-2-phongthuy/caption.txt",
   "anh/2026-12-13-1004/tin-2-phongthuy/nguon.txt"
  ],
- "caption": "Bể cá trong nhà: 4 điều người xưa dặn để giữ tài lộc 🐟\nVị trí, kích thước, số cá và chuyện có nên đậy nắp. Lướt xem từng điều (văn hoá dân gian, tham khảo).\nNhà anh chị có nuôi cá không? Lưu lại khi bày trí phòng khách.\n\n#phongthuy #becacanh #phongkhach #tailoc #bietthu"
+ "caption": "Bể cá trong nhà: 4 điều người xưa dặn để giữ tài lộc 🐟\nVị trí, kích thước, số cá và chuyện có nên đậy nắp. Lướt xem từng điều (văn hoá dân gian, tham khảo).\nNhà anh chị có nuôi cá không? Lưu lại khi bày trí phòng khách.\n\n#phongthuy #becacanh #phongkhach #tailoc #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718788115858540564",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
