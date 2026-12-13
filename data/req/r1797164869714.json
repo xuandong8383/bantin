@@ -1,0 +1,21 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "Xe sang mới về Việt Nam",
+     "SUV cỡ lớn: Land Cruiser, Lexus LX, GLS",
+     "Giá lăn bánh, ưu đãi xe sang",
+     "Xe điện cao cấp",
+     "Siêu xe, xe siêu sang",
+     "Biển số đẹp, đấu giá biển số"
+    ],
+    "keyword": "Benly, volvo, lạc hồng"
+   }
+  ]
+ },
+ "at": 1797164887013
+}
