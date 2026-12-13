@@ -30,6 +30,7 @@ QUY TẮC:
 - Mỗi thẻ: "tag" (2–3 chữ, tên giai đoạn), "h" tiêu đề ≤ 48 ký tự, bọc 2–4 chữ đắt giá bằng <em>...</em>; thẻ cover có "lead" (1 câu ≤ 60 ký tự); thẻ giữa có "li" = 2 cặp ["Nhãn:", "nội dung ≤ 45 ký tự"] HOẶC "lead"; có thể thêm "big" (con số ngắn ≤ 9 ký tự, vd "−9%", "7,61 tỷ") và "bigl" (chú thích ≤ 32 ký tự). Thẻ 1–4 có "hook" (câu hỏi ngắn ≤ 28 ký tự gợi lướt tiếp).
 - "v" = lời đọc 1–2 câu (số đọc thành chữ kiểu "7 phẩy 5 phần trăm").
 - "q" = từ khoá TIẾNG ANH cụ thể để tìm ẢNH CHỤP THẬT trên Pixabay (vd "Halong Bay Vietnam", "luxury villa pool", "kumquat tree"). Ô tô: dùng từ chung không lộ hãng (black luxury suv night, luxury car interior, car headlights) trừ khi chắc có đúng mẫu.
+- "big" chỉ dùng khi con số đó có NGUYÊN VĂN trong bài nguồn, luôn kèm "bigl" giải thích. Phong thuỷ hầu như không dùng "big".
 - CHỈ dùng số liệu có trong bài nguồn. Không bịa, không hứa hẹn lợi nhuận, không giật tít sai.
 - "caption" = đúng 3 dòng nối bằng \\n: (1) câu móc ≤ 80 ký tự có CON SỐ hoặc điều bất ngờ + từ khoá khách hay tìm, giọng đời thường, có thể 1 emoji cuối; (2) người xem được gì khi lướt ("Lướt xem ...", thêm "(theo báo dd/mm, tham khảo)" nếu là tin); (3) câu hỏi chọn A/B trả lời 1 chữ ("Comment CÓ hoặc KHÔNG") hoặc "Lưu lại ..." với phong thuỷ.
 - "hashtags" = 4–5 cái: 1 rộng (#batdongsan / #phongthuy / #xesang) + 2 đúng ngách + 1 theo tệp khách (#secondhome, #bietthu, #doanhnhan...). Không #fyp.
@@ -180,6 +181,8 @@ def hop_le(st, ch):
         if s.get("style") == "cover":
             s.pop("style")
     for s in st["slides"]:
+        if s.get("big") and not s.get("bigl"):
+            s.pop("big")
         for f in ("li", "spec"):
             if f in s and not (isinstance(s[f], list) and all(isinstance(x, list) and len(x) == 2 for x in s[f])):
                 s.pop(f)
@@ -235,6 +238,11 @@ Trả về JSON {{"bai":[object bài 1, ...]}}."""
 Viết 1 bài từ bài nguồn trên. "sources": [["{lab}", "{it['u']}"]]."""
                 st = hop_le(viet(ch, mau, pr), ch)
                 if st:
+                    nguon = re.sub(r"\s", "", body + it["t"])
+                    for s in st["slides"]:  # số lớn phải có nguyên văn trong bài báo, không thì bỏ
+                        so_ = re.findall(r"\d+(?:[.,]\d+)?", s.get("big", ""))
+                        if s.get("big") and (not so_ or any(x not in nguon for x in so_)):
+                            s.pop("big", None); s.pop("bigl", None)
                     st["sources"] = [[lab, it["u"]]]
                     stories.append(st)
         except SystemExit as e:
