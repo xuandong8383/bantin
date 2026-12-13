@@ -21,4 +21,6 @@ jobs:
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
-        run: python src/duyet.py "${{ inputs.key }}" $([ "${{ inputs.lai }}" = "1" ] && echo --lai)
+          KEY: ${{ inputs.key }}
+          LAI: ${{ inputs.lai }}
+        run: python src/duyet.py "$KEY" $([ "$LAI" = "1" ] && echo --lai)

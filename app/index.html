@@ -84,6 +84,7 @@ dialog::backdrop{background:rgba(20,10,12,.6)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#141414;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:20}
 .toast.on{opacity:1}
 @media(max-width:600px){.go{flex-direction:column;align-items:stretch}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tact{flex-direction:column}}
+.ract .pill{white-space:normal}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .card{flex:none;width:360px;height:640px;border-radius:18px;background:linear-gradient(180deg,#fff 0%,#fff 52%,#F5E4E7 100%);color:#141414;padding:26px 26px 22px;display:flex;flex-direction:column;font-family:Montserrat,Arial,sans-serif;overflow:hidden}
@@ -380,16 +381,32 @@ function renderDone(){const ok=items().filter(it=>stOf(it)==="duyet").sort((a,b)
   return `<div class="row">${thumb(it)}<div><h4>${esc(it.st.title)}</h4><div class="sub">${esc(CHN[it.st.channel])} · ${esc(it.b.label||it.b.id)}</div>
   <div class="ract">${stPill(it)}${sv.files&&sv.files.length?`<button class="btn primary" data-dl="${esc(it.key)}">Tải về máy</button>`:""}</div></div></div>`}).join(""):`<div class="empty">Chưa có bài nào được duyệt.</div>`;fitThumbs()}
 // ---- Cài đặt
+const PATURL="https://github.com/settings/personal-access-tokens/new?"+new URLSearchParams({name:"Ban tin tu dong",description:"Trang tool ban tin: duyet, quet, luu khoa",target_name:OWN,expires_in:"none",contents:"write",actions:"write",secrets:"write"});
+const KEYS=[["GEMINI_KEY","Khoá Gemini (quét và viết bài)","https://aistudio.google.com/apikey"],["PIXABAY_KEY","Khoá Pixabay (ảnh thật)","https://pixabay.com/api/docs/#api_search_images"],["TIKTOK_CLIENT_KEY","TikTok Client key","https://developers.tiktok.com/apps/"],["TIKTOK_CLIENT_SECRET","TikTok Client secret","https://developers.tiktok.com/apps/"]];
+let have=null;
+async function loadHave(){if(!PAT)return;try{const r=await gh("/actions/secrets?per_page=100");have=new Set(r.secrets.map(x=>x.name))}catch(e){have=null}renderCai()}
+function loadSodium(){return window.sealedBox?Promise.resolve():new Promise((ok,no)=>{const a=document.createElement("script");a.src="vendor/nacl-fast.min.js";a.onload=()=>{const b=document.createElement("script");b.src="vendor/sealedbox.web.js";b.onload=ok;b.onerror=no;document.head.appendChild(b)};a.onerror=no;document.head.appendChild(a)})}
+async function saveSecret(name,val){await loadSodium();const k=await gh("/actions/secrets/public-key");const pk=Uint8Array.from(atob(k.key),c=>c.charCodeAt(0));
+ const enc=window.sealedBox.seal(new TextEncoder().encode(val),pk);let bin="";enc.forEach(x=>bin+=String.fromCharCode(x));
+ await gh("/actions/secrets/"+name,{method:"PUT",body:JSON.stringify({encrypted_value:btoa(bin),key_id:k.key_id})})}
+const inp='font:16px Montserrat,sans-serif;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);width:100%';
 function renderCai(){const ck=app.client_key;
  $("cai").innerHTML=`<div class="conn"><b>1. Khoá GitHub ${PAT?'<span class="pill p-ok">Đã có</span>':'<span class="pill p-red">Chưa có</span>'}</b>
- <p class="muted" style="margin:0">Làm một lần trên mỗi điện thoại/máy tính. Khoá chỉ dùng được cho kho bantin, lưu ngay trong trình duyệt này.</p>
- <input id="patIn" type="password" placeholder="Dán khoá github_pat_..." value="" style="font:16px Montserrat,sans-serif;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink)">
+ <p class="muted" style="margin:0">Làm một lần trên mỗi điện thoại/máy tính. Bấm “Tạo khoá”, ở mục Repository access chọn <b>Only select repositories → bantin</b>, kéo xuống bấm <b>Generate token</b>, chép khoá rồi dán vào ô dưới.</p>
+ <a class="btn ghost" href="${esc(PATURL)}" target="_blank" rel="noopener" style="justify-self:start;text-decoration:none">Tạo khoá GitHub</a>
+ <input id="patIn" type="password" placeholder="Dán khoá github_pat_..." style="${inp}">
  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="patSave">Lưu khoá</button>${PAT?'<button class="btn ghost" id="patDel">Xoá khoá khỏi máy này</button>':""}</div></div>
- <div class="conn"><b>2. Nick TikTok nhận bài</b><p class="muted" style="margin:0">Bấm Nối, đăng nhập đúng nick rồi bấm Cho phép. Sau khoảng 30 giây trang hiện tên nick.</p>
+ <div class="conn"><b>2. Khoá dịch vụ (dán một lần, lưu kín trên GitHub)</b><p class="muted" style="margin:0">Ô nào đã có thì bỏ trống. Khoá được mã hoá ngay trên máy anh trước khi gửi, sau này không ai xem lại được, kể cả trang này.</p>
+ ${KEYS.map(([n,l,u])=>`<label style="display:grid;gap:6px"><span><b>${esc(l)}</b> ${have?(have.has(n)?'<span class="pill p-ok">Đã có</span>':'<span class="pill p-red">Chưa có</span>'):""} · <a href="${esc(u)}" target="_blank" rel="noopener">mở trang lấy khoá</a></span><input type="password" data-sec="${n}" placeholder="Dán ${esc(l)}" style="${inp}"></label>`).join("")}
+ <button class="btn primary" id="secSave" style="justify-self:start" ${PAT?"":"disabled"}>Lưu các khoá</button></div>
+ <div class="conn"><b>3. Nick TikTok nhận bài</b><p class="muted" style="margin:0">Bấm Nối, đăng nhập đúng nick rồi bấm Cho phép. Sau khoảng 30 giây trang hiện tên nick.</p>
  ${CHS.map(c=>{const n=nick[c.id]||{};return `<div class="req"><span><b>${esc(c.name)}</b> → ${esc(NICKN[c.id])}${n.ok?` · đã nối: <b>${esc(n.name||"")}</b>`:n.err?` · <span style="color:var(--red)">${esc(n.err)}</span>`:" · chưa nối"}</span><button class="btn ${n.ok?"ghost":"ok"}" data-noi="${c.id}" ${ck?"":"disabled"}>${n.ok?"Nối lại":"Nối nick"}</button></div>`}).join("")}
- ${ck?"":'<p class="muted" style="margin:0">Đang chờ cài khoá app TikTok.</p>'}</div>`;
- const ps=$("patSave");if(ps)ps.onclick=async()=>{const v=$("patIn").value.trim();if(!v)return;PAT=v;try{const r=await gh("");if(!r.permissions||!r.permissions.push)throw 0;localStorage.setItem("bt_pat",v);toast("Đã lưu khoá");SHA="";load()}catch(e){PAT=localStorage.getItem("bt_pat")||"";toast("Khoá chưa đúng, anh kiểm tra lại")}renderCai()};
- const pd=$("patDel");if(pd)pd.onclick=()=>{localStorage.removeItem("bt_pat");PAT="";renderCai()}}
+ ${ck?"":'<p class="muted" style="margin:0">Lưu TikTok Client key ở mục 2 trước.</p>'}</div>`;
+ const ps=$("patSave");if(ps)ps.onclick=async()=>{const v=$("patIn").value.trim();if(!v)return;PAT=v;try{const r=await gh("");if(!r.permissions||!r.permissions.push)throw 0;localStorage.setItem("bt_pat",v);toast("Đã lưu khoá");SHA="";load();loadHave()}catch(e){PAT=localStorage.getItem("bt_pat")||"";toast("Khoá chưa đúng, anh kiểm tra lại")}renderCai()};
+ const pd=$("patDel");if(pd)pd.onclick=()=>{localStorage.removeItem("bt_pat");PAT="";renderCai()};
+ const ss=$("secSave");if(ss)ss.onclick=async()=>{const L=[...document.querySelectorAll("[data-sec]")].map(i=>[i.dataset.sec,i.value.trim()]).filter(x=>x[1]);if(!L.length)return toast("Anh chưa dán khoá nào");ss.disabled=true;
+  try{for(const [n,v] of L){await saveSecret(n,v);if(n==="TIKTOK_CLIENT_KEY")await putFile("data/app.json",{...app,client_key:v,redirect_uri:app.redirect_uri||"https://"+OWN+".github.io/"+REPO+"/callback.html"},"Lưu client key TikTok")}
+   toast("Đã lưu "+L.length+" khoá");loadHave()}catch(e){toast(e.status===403?"Khoá GitHub thiếu quyền Secrets, anh tạo lại khoá bằng nút Tạo khoá":"Lưu chưa được, anh thử lại")}ss.disabled=false}}
 // ---- xem bài
 function openStory(key){const it=items().find(i=>i.key===key);if(!it)return;const st=it.st,n=st.slides.length,d=stOf(it);
  const src=(st.sources||[]).filter(([,u])=>okUrl(u)).map(([x,u])=>`<a href="${esc(u)}">${esc(x)}</a>`).join(" · ");
@@ -428,6 +445,6 @@ async function downloadZip(key,btn){const sv=saved[key];if(!sv||!sv.files)return
 // ---- tabs
 document.querySelector(".tabbar").onclick=e=>{const b=e.target.closest("[data-t]");if(b)openTab(b.dataset.t)};
 const all=()=>{renderWait();renderDone()};
-renderScan();all();renderCai();load();
+renderScan();all();renderCai();load();loadHave();
 }
 </script></body></html>

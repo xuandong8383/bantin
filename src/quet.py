@@ -21,6 +21,7 @@ FEEDS = {
             "https://thanhnien.vn/rss/xe.rss", "https://tuoitre.vn/rss/xe.rss", "https://cafef.vn/xe.rss", "https://znews.vn/xe.rss"],
 }
 TUOI = {"bds": 3, "oto": 7}
+TEN = {"vnexpress": "VnExpress", "dantri": "Dân trí", "cafef": "CafeF", "vietnamnet": "VietNamNet", "thanhnien": "Thanh Niên", "tuoitre": "Tuổi Trẻ", "baoquangninh": "Báo Quảng Ninh", "znews": "Znews"}
 XESANG = ["lexus", "mercedes", "maybach", "bmw", "audi", "porsche", "land rover", "range rover", "land cruiser", "bentley", "rolls-royce", "rolls royce", "ferrari", "lamborghini", "mclaren", "volvo xc90", "genesis", "cadillac", "lucid", "siêu xe", "xe sang", "siêu sang", "biển số", "đấu giá", "lx 600", "gls", "prado", "sequoia", "maserati", "aston martin", "lotus", "zeekr 9x", "yangwang", "hongqi"]
 LUAT = {
     "chung": """Bạn viết bài ảnh cuộn TikTok (carousel dọc 9:16) tiếng Việt cho khách giàu 35–60 tuổi (mua BĐS cao cấp như Vinhomes Global Gate Hạ Long / KĐT Hạ Long Xanh, đi xe sang). Viết theo góc nhìn người có tiền: giữ và tăng tài sản, đẳng cấp sống, quyết định lớn.
@@ -220,6 +221,7 @@ Trả về JSON {{"bai":[object bài 1, ...]}}."""
                 for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:n]:
                     st = hop_le(st, ch)
                     if st:
+                        st["sources"] = []  # phong thuỷ viết từ kiến thức, không gắn link
                         stories.append(st)
                 continue
             cands = ung_vien(ch, kw, links)
@@ -227,7 +229,7 @@ Trả về JSON {{"bai":[object bài 1, ...]}}."""
                 ghichu.append(f"{kho.KENH[ch]}: không có tin mới"); continue
             for it in chon(ch, n, topics, kw, cands, titles.get(ch, [])):
                 body = bai_viet(it["u"]) or it["m"]
-                lab = f"{it['src'].split('.')[0].capitalize()} {it['d']:%d/%m/%Y}"
+                lab = f"{TEN.get(it['src'].split('.')[0], it['src'].split('.')[0].capitalize())} {it['d']:%d/%m/%Y}"
                 pr = f"""BÀI NGUỒN ({lab}): {it['t']}
 {body}
 Viết 1 bài từ bài nguồn trên. "sources": [["{lab}", "{it['u']}"]]."""

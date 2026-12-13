@@ -18,6 +18,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           CODE: ${{ inputs.code }}
+          KENH: ${{ inputs.kenh }}
         run: |
           echo "::add-mask::$CODE"
-          python src/noi.py "${{ inputs.kenh }}" "$CODE"
+          python src/noi.py "$KENH" "$CODE"
