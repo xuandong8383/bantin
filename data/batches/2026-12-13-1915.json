@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-13-1915",
+ "label": "Quét tay 19:15 13/12",
+ "date": "13/12/2026",
+ "stories": [
+  {
+   "id": "oto-g63-ma-12-cay-vang",
+   "channel": "oto",
+   "title": "G 63 mạ 12 cây vàng độc bản bán lại giá hơn 6 tỷ",
+   "caption": "G 63 mạ 12 cây vàng từng gây sốt nay chào bán hơn 6 tỷ 🚘\nLướt xem bản độ độc bản và góc nhìn định giá (theo báo 12/12, tham khảo).\nAnh chị chọn xe nguyên bản hay xe độ độc bản? Comment NGUYÊN BẢN hoặc ĐỘ.",
+   "hashtags": [
+    "#xesang",
+    "#mercedesamg",
+    "#g63",
+    "#suvhangsang",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VietNamNet 12/12/2026",
+     "https://vietnamnet.vn/mercedes-amg-g-63-ma-12-cay-vang-doc-ban-gia-hon-6-ty-2584344.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "G 63 mạ <em>12 cây vàng</em> độc bản",
+     "lead": "Từng gây sốt, nay bán lại hơn 6 tỷ.",
+     "hook": "Chiếc xe này có gì lạ?",
+     "v": "Mercedes AMG G 63 mạ mười hai cây vàng độc bản từng gây sốt, nay được chào bán lại hơn sáu tỷ đồng. Lướt tiếp nhé.",
+     "q": "black luxury suv city night",
+     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-1.jpg",
+     "credit": "Alek_B / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/cat-kitten-street-feline-mammal-5732087/"
+    },
+    {
+     "tag": "Gói độ",
+     "big": "12 cây",
+     "bigl": "vàng 22K và 24K mạ trên xe",
+     "h": "Phủ carbon đúc và <em>vàng ròng</em>",
+     "li": [
+      [
+       "Ngoại thất:",
+       "mâm 22 inch phối vàng, carbon đúc"
+      ],
+      [
+       "Nội thất:",
+       "bọc da Nappa cam, trần sao cá nhân"
+      ]
+     ],
+     "hook": "Động cơ mạnh ra sao?",
+     "v": "Xe được mạ mười hai cây vàng hai mươi hai và hai mươi tư ca, chế tác thủ công tinh xảo phối cùng carbon đúc.",
+     "q": "luxury car interior gold detail",
+     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-2.jpg",
+     "credit": "JillWellington / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vintage-car-steering-wheel-turquoise-852239/"
+    },
+    {
+     "tag": "Sức mạnh",
+     "model": "Mercedes-AMG G 63",
+     "h": "Trái tim <em>V8 tăng áp kép</em>",
+     "spec": [
+      [
+       "577 hp",
+       "công suất"
+      ],
+      [
+       "850 Nm",
+       "mô-men xoắn"
+      ],
+      [
+       "4,5 giây",
+       "0-100 km/h"
+      ]
+     ],
+     "hook": "Giá xe giảm thế nào?",
+     "v": "Động cơ V8 bốn chấm không lít cho năm trăm bảy mươi bảy mã lực, bứt tốc không lên một trăm kilomet một giờ trong bốn phẩy năm giây.",
+     "q": "luxury car engine",
+     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-3.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-car-auto-luxury-vehicle-1229234/"
+    },
+    {
+     "tag": "Định giá",
+     "big": "> 6 tỷ",
+     "bigl": "chào bán lại sau 5 năm",
+     "h": "Gói độ <em>3 tỷ đồng</em> khó giữ giá",
+     "li": [
+      [
+       "Đỉnh cao:",
+       "xe mới từng có giá 11 đến 13 tỷ"
+      ],
+      [
+       "Hiện tại:",
+       "lăn bánh 50.000 km chào hơn 6 tỷ"
+      ]
+     ],
+     "hook": "Bài học cho đại gia?",
+     "v": "Gói độ ba tỷ không giúp xe giữ giá khi bán lại. Thị trường xe sang cũ hầu như chỉ định giá trên giá trị nguyên bản.",
+     "q": "luxury car showroom",
+     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-4.jpg",
+     "credit": "pixel2013 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/antique-car-automobile-retro-4101076/"
+    },
+    {
+     "tag": "Bài học",
+     "h": "Độ xe là <em>tiêu sản hưởng thụ</em>",
+     "li": [
+      [
+       "Đẳng cấp:",
+       "khẳng định vị thế và gu riêng"
+      ],
+      [
+       "Thực tế:",
+       "khó thanh khoản và chi phí nuôi lớn"
+      ]
+     ],
+     "v": "Cá nhân hóa là thú chơi khẳng định đẳng cấp, nhưng người giàu hiểu rõ đây là chi phí tận hưởng cuộc sống, không phải kênh giữ giá tài sản.",
+     "q": "luxury car key leather",
+     "img": "img/2026-12-13-1915__oto-g63-ma-12-cay-vang-5.jpg",
+     "credit": "eunseong0331 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-key-gold-keys-open-security-5365336/"
+    }
+   ]
+  },
+  {
+   "id": "lexus-es-nx-bo-may-xang",
+   "channel": "oto",
+   "title": "Lexus ES và NX thế hệ mới chỉ có bản hybrid và thuần điện",
+   "caption": "Lexus ES và NX thế hệ mới sẽ bỏ hoàn toàn máy xăng thuần ⚡\nLướt xem lộ trình điện hoá của Lexus (theo báo 09/12, tham khảo).\nAnh chị thích Lexus máy xăng hay Hybrid? Comment XĂNG hoặc HYBRID.",
+   "hashtags": [
+    "#xesang",
+    "#lexus",
+    "#lexuses",
+    "#lexusnx",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Dân trí 09/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/lexus-es-va-nx-the-he-moi-chi-co-ban-hybrid-va-thuan-dien-20261208225023095.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Bước ngoặt",
+     "h": "Lexus ES và NX <em>khai tử máy xăng</em>",
+     "lead": "Thế hệ mới chỉ còn Hybrid và xe thuần điện.",
+     "hook": "Kế hoạch cụ thể thế nào?",
+     "v": "Lexus ES và NX thế hệ mới sẽ chính thức bỏ động cơ xăng truyền thống, chỉ giữ lại bản hybrid và thuần điện. Cùng tìm hiểu ngay.",
+     "q": "luxury sedan headlights night",
+     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-1.jpg",
+     "credit": "Yuri_B / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-spotlight-light-dark-night-4008584/"
+    },
+    {
+     "tag": "Kế hoạch",
+     "big": "4 mẫu",
+     "bigl": "xe chủ lực bỏ máy xăng thuần",
+     "h": "Lộ trình điện hóa đến <em>năm 2028</em>",
+     "li": [
+      [
+       "Tiên phong:",
+       "Lexus ES sedan và NX crossover"
+      ],
+      [
+       "Thời gian:",
+       "Dự kiến ra mắt từ cuối 2027 đến 2028"
+      ]
+     ],
+     "hook": "Tại sao lại bỏ máy xăng?",
+     "v": "Theo đại diện Lexus Bắc Mỹ, sẽ có bốn mẫu xe chủ lực loại bỏ hoàn toàn động cơ đốt trong truyền thống từ nay đến năm 2028.",
+     "q": "luxury car showroom modern",
+     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-2.jpg",
+     "credit": "Damien911_ / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mclaren-p1-v8-paris-france-car-2855240/"
+    },
+    {
+     "tag": "Động cơ",
+     "h": "Thay đổi lớn cho <em>dải xe SUV</em>",
+     "li": [
+      [
+       "Tùy chọn mới:",
+       "Hybrid, hybrid cắm sạc và thuần điện"
+      ],
+      [
+       "Dòng SUV:",
+       "Nhiều mẫu SUV sẽ không còn bản xăng"
+      ]
+     ],
+     "hook": "Khách đón nhận ra sao?",
+     "v": "Nhiều dòng SUV tương lai cũng sẽ không còn máy xăng thuần, thay vào đó là các lựa chọn hybrid tự sạc, cắm sạc hoặc thuần điện.",
+     "q": "hybrid electric car charging",
+     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-3.jpg",
+     "credit": "Joenomias / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/plug-in-electricity-e-car-2783574/"
+    },
+    {
+     "tag": "Thị trường",
+     "h": "Tỷ trọng xe xanh <em>tăng vọt</em>",
+     "li": [
+      [
+       "Tâm lý:",
+       "Khách tự tin và đón nhận tích cực hơn"
+      ],
+      [
+       "Linh hoạt:",
+       "Chưa quen xe điện có thể chọn hybrid"
+      ]
+     ],
+     "hook": "Chủ xe nên làm gì?",
+     "v": "Lãnh đạo Lexus cho biết tỷ trọng xe điện hóa đang tăng mạnh. Khách hàng thượng lưu ngày càng tin tưởng vào sự êm ái của động cơ lai.",
+     "q": "businessman driving luxury car",
+     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-4.jpg",
+     "credit": "tyler_clemmensen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-road-highway-5667107/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Thời của <em>xe sang điện hóa</em>",
+     "li": [
+      [
+       "Cân nhắc:",
+       "Đón đầu công nghệ mới để giữ giá trị"
+      ],
+      [
+       "Lựa chọn:",
+       "Hybrid là bước chuyển an toàn, bền bỉ"
+      ]
+     ],
+     "v": "Với người mua xe giữ giá và chuộng sự tĩnh lặng, hybrid hay thuần điện từ Lexus sẽ là bước chuyển đáng cân nhắc cho những năm tới.",
+     "q": "luxury car interior steering wheel",
+     "img": "img/2026-12-13-1915__lexus-es-nx-bo-may-xang-5.jpg",
+     "credit": "pixel2013 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-classic-vintage-retro-4190813/"
+    }
+   ]
+  }
+ ]
+}
