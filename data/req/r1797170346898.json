@@ -1,0 +1,23 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn",
+     "Hạ Long Xanh",
+     "Biệt thự, second home ven biển",
+     "Bất động sản hàng hiệu",
+     "Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)",
+     "Giữ tiền: vàng, đất hay gửi tiết kiệm",
+     "Thuế, pháp lý, thừa kế tài sản"
+    ],
+    "keyword": "Vin olympic"
+   }
+  ]
+ },
+ "at": 1797170360331
+}
