@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797164107708,
+ "state": "xong",
+ "step": "",
+ "at": 1797164452415,
  "files": [
   "anh/2026-12-13-1004/tin-3-phongthuy/slide-01-ec33e0.jpg",
   "anh/2026-12-13-1004/tin-3-phongthuy/slide-02-ec6bb4.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1004/tin-3-phongthuy/caption.txt",
   "anh/2026-12-13-1004/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Nhà nhìn ra sông, biển: 1 điều tốt và 3 điều người xưa dặn tránh 🌊\nVì sao nhà view nước thường đắt hơn, và thế nước nào bị coi là xấu. Lướt xem (văn hoá dân gian, tham khảo).\nAnh chị thích nhà view biển hay view núi? Lưu lại khi chọn đất.\n\n#phongthuy #nhaviewbien #bietthu #chondat #halong"
+ "caption": "Nhà nhìn ra sông, biển: 1 điều tốt và 3 điều người xưa dặn tránh 🌊\nVì sao nhà view nước thường đắt hơn, và thế nước nào bị coi là xấu. Lướt xem (văn hoá dân gian, tham khảo).\nAnh chị thích nhà view biển hay view núi? Lưu lại khi chọn đất.\n\n#phongthuy #nhaviewbien #bietthu #chondat #halong",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718761567059265556",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
