@@ -1,0 +1,711 @@
+{
+ "id": "2026-12-12",
+ "label": "Sáng 12/12",
+ "date": "12/12/2026",
+ "stories": [
+  {
+   "id": "bds-laivay-cuoinam",
+   "channel": "bds",
+   "title": "Vay mua nhà cuối năm: chênh nhau gần gấp đôi giữa các ngân hàng",
+   "caption": "Vay mua nhà cuối năm: chỗ 5,8%, chỗ 10,35%, chênh gần gấp đôi 💰\nVietinBank, Agribank, Vietcombank, BIDV, ACB, Sacombank đang cho vay bao nhiêu. Lướt xem bảng lãi tháng 12 (theo báo, tham khảo).\nAnh chị chọn CỐ ĐỊNH lâu hay LÃI THẤP ngắn? Comment 1 chữ.",
+   "hashtags": [
+    "#batdongsan",
+    "#laisuat",
+    "#vaymuanha",
+    "#bietthu",
+    "#secondhome"
+   ],
+   "sources": [
+    [
+     "CafeF 02/12/2026",
+     "https://cafef.vn/lai-suat-cho-vay-mua-nha-cuoi-nam-the-nao-188261202121137204.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Lãi vay mua nhà <em>cuối năm 2026</em>",
+     "lead": "Thấp nhất 5,8%, cao nhất hơn 10%.",
+     "v": "Cuối năm 2026, lãi vay mua nhà giữa các ngân hàng chênh nhau gần gấp đôi. Lướt tiếp nhé.",
+     "q": "Halong Bay Vietnam",
+     "img": "img/2026-12-12__bds-laivay-cuoinam-1.jpg",
+     "credit": "ThinhLa / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/h%E1%BA%A1-long-v%E1%BB%8Bnh-h%E1%BA%A1-long-vietnam-halong-4364342/"
+    },
+    {
+     "tag": "Nhóm thấp",
+     "big": "5,8%",
+     "bigl": "VietinBank, cố định 12 tháng",
+     "h": "Nhóm <em>lãi thấp</em>",
+     "li": [
+      [
+       "VietinBank:",
+       "6,5% cố định 24 tháng, 7,3% cố định 36 tháng"
+      ],
+      [
+       "Agribank:",
+       "từ 7,8%; dưới 35 tuổi 6,5% trong 5 năm đầu"
+      ]
+     ],
+     "hook": "Các ngân hàng lớn khác thì sao?",
+     "v": "VietinBank cho vay từ 5,8 phần trăm cố định 12 tháng, 6,5 phần trăm cố định 24 tháng, 7,3 phần trăm cố định 36 tháng. Agribank từ 7,8 phần trăm, khách dưới 35 tuổi được 6,5 phần trăm trong 5 năm đầu.",
+     "q": "bank building",
+     "img": "img/2026-12-12__bds-laivay-cuoinam-2.jpg",
+     "credit": "KaiPilger / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/city-of-london-bank-london-england-4481399/"
+    },
+    {
+     "tag": "Nhóm giữa",
+     "big": "8,3–9%",
+     "bigl": "ACB, Vietcombank, BIDV năm đầu",
+     "h": "Nhóm <em>phổ biến</em>",
+     "li": [
+      [
+       "Vietcombank:",
+       "9% cố định 12 tháng đầu"
+      ],
+      [
+       "BIDV:",
+       "9% 12 tháng, 10% 24 tháng; ACB từ 8,3% 12 tháng"
+      ]
+     ],
+     "hook": "Gói 10.000 tỷ có gì khác?",
+     "v": "Vietcombank 9 phần trăm cố định 12 tháng đầu. BIDV 9 phần trăm 12 tháng, 10 phần trăm 24 tháng. ACB từ 8,3 phần trăm cố định 12 tháng.",
+     "q": "calculator money",
+     "img": "img/2026-12-12__bds-laivay-cuoinam-3.jpg",
+     "credit": "Bru-nO / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/euro-seem-money-finance-piggy-bank-870757/"
+    },
+    {
+     "tag": "Nút thắt",
+     "big": "10,35%",
+     "bigl": "Sacombank, gói 10.000 tỷ",
+     "h": "Hết ưu đãi: <em>cộng biên độ</em>",
+     "li": [
+      [
+       "Sau ưu đãi:",
+       "lãi cơ sở + 1,5–2%/năm đến tháng thứ 60"
+      ],
+      [
+       "Chọn:",
+       "cố định 12, 18, 24 hoặc 36 tháng"
+      ]
+     ],
+     "hook": "Vay tiền tỷ, nhìn vào đâu?",
+     "v": "Sacombank có gói 10.000 tỷ, lãi từ 10,35 phần trăm, chọn cố định 12 đến 36 tháng. Hết ưu đãi, lãi bằng lãi cơ sở cộng 1,5 đến 2 phần trăm một năm.",
+     "q": "signing contract",
+     "img": "img/2026-12-12__bds-laivay-cuoinam-4.jpg",
+     "credit": "Maximilianovich / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/man-sign-paper-write-document-5710164/"
+    },
+    {
+     "tag": "Bài học",
+     "h": "Đừng chỉ nhìn <em>lãi năm đầu</em>",
+     "li": [
+      [
+       "Nên hỏi:",
+       "công thức lãi sau ưu đãi, biên độ, phí trả trước hạn"
+      ],
+      [
+       "Nên tính:",
+       "trả nổi không khi lãi tăng lại"
+      ]
+     ],
+     "hook": "Mình cập nhật lãi vay mỗi tháng cho anh chị.",
+     "v": "Với khoản vay 15 đến 25 năm, ưu đãi chỉ là phần nhỏ. Hãy hỏi kỹ công thức lãi sau ưu đãi, biên độ, phí trả nợ trước hạn, và tính khả năng trả khi lãi tăng lại.",
+     "q": "luxury villa pool",
+     "img": "img/2026-12-12__bds-laivay-cuoinam-5.jpg",
+     "credit": "Engin_Akyurt / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pool-house-luxury-swim-that-blue-5055009/"
+    }
+   ]
+  },
+  {
+   "id": "bds-daugia-honghai",
+   "channel": "bds",
+   "title": "Nhà 3 tầng 170 m² giữa Hạ Long đấu giá từ 3,73 tỷ",
+   "caption": "Nhà 3 tầng 170 m² giữa Hạ Long, đấu giá khởi điểm 3,73 tỷ 🏠\nPhường Hạ Long (khu Hồng Hải cũ), đấu ngày 17/12, cọc 700 triệu. Lướt xem điều kiện tham gia (theo báo, tham khảo).\nGiá này anh chị thấy RẺ hay ĐẮT? Comment 1 chữ.",
+   "hashtags": [
+    "#batdongsan",
+    "#halong",
+    "#daugiadat",
+    "#nhadathalong",
+    "#quangninh"
+   ],
+   "sources": [
+    [
+     "Báo Đấu thầu 27/11/2026",
+     "https://baodauthau.vn/ngay-17122026-dau-gia-quyen-su-dung-dat-o-va-tai-san-gan-lien-voi-dat-tai-phuong-ha-long-tp-quang-ninh-post213900.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Nhà 3 tầng giữa Hạ Long: <em>từ 3,73 tỷ</em>",
+     "lead": "Đấu giá ngày 17/12/2026.",
+     "v": "Một căn nhà 3 tầng, đất 170 mét vuông ở phường Hạ Long đấu giá khởi điểm 3,73 tỷ. Lướt tiếp nhé.",
+     "q": "Vietnam bay islands boats",
+     "img": "img/2026-12-12__bds-daugia-honghai-1.jpg",
+     "credit": "khoinguyenfoto / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/ha-long-bay-bay-boats-vietnam-5729474/"
+    },
+    {
+     "tag": "Tài sản",
+     "big": "170,2 m²",
+     "bigl": "đất ở, kèm nhà 3 tầng",
+     "h": "Khu Hồng Hải 7, <em>phường Hạ Long</em>",
+     "li": [
+      [
+       "Thực tế:",
+       "167,9 m² đang dùng, 2,3 m² đã làm ngõ"
+      ],
+      [
+       "Quy hoạch:",
+       "160 m² đất ở, 7,9 m² đất giao thông"
+      ]
+     ],
+     "hook": "Giá khởi điểm bao nhiêu?",
+     "v": "Thửa đất 170,2 mét vuông ở khu Hồng Hải 7, phường Hạ Long, kèm nhà 3 tầng. Theo quy hoạch, 160 mét vuông là đất ở.",
+     "q": "house keys",
+     "img": "img/2026-12-12__bds-daugia-honghai-2.jpg",
+     "credit": "stevepb / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/keys-open-locks-security-unlock-525732/"
+    },
+    {
+     "tag": "Con số",
+     "big": "3,73 tỷ",
+     "bigl": "giá khởi điểm",
+     "h": "Tính ra <em>~22 triệu/m²</em>",
+     "li": [
+      [
+       "Cọc:",
+       "700 triệu"
+      ],
+      [
+       "Bước giá:",
+       "100 triệu mỗi lần trả"
+      ]
+     ],
+     "hook": "Muốn tham gia thì sao?",
+     "v": "Giá khởi điểm 3 tỷ 732 triệu, tính ra khoảng 22 triệu một mét vuông, đã gồm nhà. Tiền đặt trước 700 triệu, bước giá 100 triệu.",
+     "q": "auction gavel",
+     "img": "img/2026-12-12__bds-daugia-honghai-3.jpg",
+     "credit": "qimono / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/"
+    },
+    {
+     "tag": "Thủ tục",
+     "big": "14/12",
+     "bigl": "hạn đăng ký và nộp cọc, 17h",
+     "h": "Đấu <em>trực tuyến</em>",
+     "li": [
+      [
+       "Ngày đấu:",
+       "17/12/2026, 10h–11h"
+      ],
+      [
+       "Nơi đấu:",
+       "lacvietauction.vn, Công ty Đấu giá Hợp danh Bảo Phong"
+      ]
+     ],
+     "hook": "Có nên săn nhà đấu giá?",
+     "v": "Hạn đăng ký và nộp cọc là 17 giờ ngày 14 tháng 12. Phiên đấu trực tuyến ngày 17 tháng 12, từ 10 đến 11 giờ.",
+     "q": "laptop online",
+     "img": "img/2026-12-12__bds-daugia-honghai-4.jpg",
+     "credit": "OleksandrPidvalnyi / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/telework-technology-laptop-6795505/"
+    },
+    {
+     "tag": "Bài học",
+     "h": "Nhà đấu giá: <em>xem kỹ trước khi trả</em>",
+     "li": [
+      [
+       "Nên:",
+       "xem tận nơi, kiểm tra pháp lý, hiện trạng nhà"
+      ],
+      [
+       "Lưu ý:",
+       "trúng mà không nộp tiền sẽ mất cọc"
+      ]
+     ],
+     "hook": "Mình cập nhật các phiên đấu giá ở Hạ Long cho anh chị.",
+     "v": "Trước khi trả giá, nên xem tận nơi, kiểm tra pháp lý và hiện trạng nhà. Trúng mà không nộp đủ tiền sẽ mất tiền đặt trước.",
+     "q": "Halong Bay boats sunset",
+     "img": "img/2026-12-12__bds-daugia-honghai-5.jpg",
+     "credit": "phongnguyenhuy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/water-panoramic-nature-reflection-3265036/"
+    }
+   ]
+  },
+  {
+   "id": "pt-cuachinh-menh",
+   "channel": "phongthuy",
+   "title": "Hướng cửa chính theo mệnh: Đông tứ hay Tây tứ",
+   "caption": "Hướng cửa chính theo mệnh: Đông tứ mở hướng nào, Tây tứ mở hướng nào? 🚪\nKhông đổi được hướng nhà vẫn có cách chỉnh, kể cả bằng màu thảm. Lướt xem nhà mình (tham khảo văn hoá).\nLưu lại để xem khi chọn nhà, xây nhà nhé.",
+   "hashtags": [
+    "#phongthuy",
+    "#cuachinh",
+    "#huongnha",
+    "#phongthuynhao",
+    "#bietthu"
+   ],
+   "sources": [
+    [
+     "VnExpress",
+     "https://vnexpress.net/cach-dat-cua-chinh-de-tranh-gap-rui-ro-2933673.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Cửa chính: <em>mở hướng nào?</em>",
+     "lead": "Người xưa chia theo Đông tứ, Tây tứ.",
+     "v": "Theo phong thuỷ truyền thống, hướng cửa chính được chọn theo nhóm mệnh Đông tứ hay Tây tứ của gia chủ. Lướt tiếp nhé.",
+     "q": "wooden front door",
+     "img": "img/2026-12-12__pt-cuachinh-menh-1.jpg",
+     "credit": "Antranias / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/entrance-door-gate-portal-house-349355/"
+    },
+    {
+     "tag": "Đông tứ",
+     "h": "Thuỷ, Mộc, Hoả: <em>Đông, Đông Nam, Nam, Bắc</em>",
+     "li": [
+      [
+       "Nhóm:",
+       "người mệnh Đông tứ"
+      ],
+      [
+       "Cửa chính:",
+       "nên mở về 4 hướng này"
+      ]
+     ],
+     "hook": "Tây tứ thì ngược lại…",
+     "v": "Người thuộc nhóm Đông tứ, gồm Thuỷ, Mộc, Hoả, nên mở cửa chính ở hướng Đông, Đông Nam, Nam hoặc Bắc.",
+     "q": "sunrise house door",
+     "img": "img/2026-12-12__pt-cuachinh-menh-2.jpg",
+     "credit": "fietzfotos / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/village-houses-street-facade-5966231/"
+    },
+    {
+     "tag": "Tây tứ",
+     "h": "Thổ, Kim: <em>Tây, Tây Nam, Tây Bắc, Đông Bắc</em>",
+     "li": [
+      [
+       "Nhóm:",
+       "người mệnh Tây tứ"
+      ],
+      [
+       "Cửa chính:",
+       "nên mở về 4 hướng này"
+      ]
+     ],
+     "hook": "Nhà không đổi được hướng thì sao?",
+     "v": "Người thuộc nhóm Tây tứ, gồm Thổ và Kim, nên mở cửa chính ở hướng Tây, Tây Nam, Tây Bắc hoặc Đông Bắc.",
+     "q": "villa entrance",
+     "img": "img/2026-12-12__pt-cuachinh-menh-3.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-entrance-mansion-estate-door-4873346/"
+    },
+    {
+     "tag": "Cách chỉnh",
+     "h": "Không đổi hướng nhà: <em>chỉnh vị trí cửa</em>",
+     "li": [
+      [
+       "Cách 1:",
+       "dời vị trí cửa chính cho hợp mệnh chủ nhà"
+      ],
+      [
+       "Cách 2:",
+       "làm thêm cửa phụ bên trong, quay về hướng tốt"
+      ]
+     ],
+     "hook": "Nhà hẹp thì dùng màu thảm.",
+     "v": "Khi không đổi được hướng nhà, người xưa chỉnh vị trí cửa chính cho hợp mệnh chủ nhà, hoặc làm thêm một cửa phụ bên trong hướng về phương tốt.",
+     "q": "house hallway door",
+     "img": "img/2026-12-12__pt-cuachinh-menh-4.jpg",
+     "credit": "ErikaWittlieb / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/foyer-door-front-door-entrance-902404/"
+    },
+    {
+     "tag": "Màu thảm",
+     "h": "Nhà hẹp: <em>chọn thảm theo hành</em>",
+     "li": [
+      [
+       "Mộc xanh lục; Hoả đỏ, tím:",
+       "Thổ nâu, vàng"
+      ],
+      [
+       "Kim trắng, vàng sẫm:",
+       "Thuỷ lam, xám"
+      ]
+     ],
+     "hook": "Lưu lại để xem khi chọn nhà.",
+     "v": "Nhà hẹp có thể chọn màu thảm cửa theo hành của gia chủ: Mộc xanh lục, Hoả đỏ tím, Thổ nâu vàng, Kim trắng vàng sẫm, Thuỷ lam xám. Đây là kiến thức văn hoá để tham khảo.",
+     "q": "doormat entrance",
+     "img": "img/2026-12-12__pt-cuachinh-menh-5.jpg",
+     "credit": "FernandoZ / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/entrance-door-doorbell-wreath-bell-10509798/"
+    }
+   ]
+  },
+  {
+   "id": "pt-truoccua-4dieu",
+   "channel": "phongthuy",
+   "title": "4 thứ người xưa dặn đừng để trước cửa nhà",
+   "caption": "4 thứ người xưa dặn đừng để trước cửa nhà, nhất là dịp cuối năm 🏮\nCó thứ nhà nào cũng đang để mà không biết. Lướt xem nhà mình có không (tham khảo văn hoá).\nLưu lại để dọn nhà đón Tết nhé.",
+   "hashtags": [
+    "#phongthuy",
+    "#cuachinh",
+    "#donnhadontet",
+    "#phongthuynhao",
+    "#bietthu"
+   ],
+   "sources": [
+    [
+     "Doanh nhân – Báo Pháp luật",
+     "https://doanhnhan.baophapluat.vn/tuyet-doi-khong-duoc-de-nhung-do-vat-nay-truoc-cua-nha-rui-ro-lien-tiep-chan-ca-tien-tai-6557.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "4 thứ đừng để <em>trước cửa nhà</em>",
+     "lead": "Cửa chính là nơi đón khí vào nhà.",
+     "v": "Theo quan niệm phong thuỷ, cửa chính là nơi đón khí vào nhà. Người xưa dặn 4 thứ đừng để trước cửa. Lướt tiếp nhé.",
+     "q": "front door house",
+     "img": "img/2026-12-12__pt-truoccua-4dieu-1.jpg",
+     "credit": "falco / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/door-front-door-entrance-old-door-1182969/"
+    },
+    {
+     "tag": "Điều 1",
+     "h": "Rác <em>chất đống</em>",
+     "li": [
+      [
+       "Quan niệm:",
+       "chặn tài lộc vào nhà"
+      ],
+      [
+       "Nên:",
+       "đổ rác kịp thời, giữ lối vào thông thoáng"
+      ]
+     ],
+     "hook": "Điều thứ 2 khó thấy hơn…",
+     "v": "Thứ nhất là rác chất đống. Người xưa cho rằng rác trước cửa chặn tài lộc vào nhà, nên đổ rác kịp thời.",
+     "q": "clean entrance porch",
+     "img": "img/2026-12-12__pt-truoccua-4dieu-2.jpg",
+     "credit": "glynn424 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/house-home-porch-residence-186400/"
+    },
+    {
+     "tag": "Điều 2",
+     "h": "Góc nhọn <em>chiếu thẳng vào cửa</em>",
+     "li": [
+      [
+       "Quan niệm:",
+       "góc nhọn là sát khí"
+      ],
+      [
+       "Cách hoá giải:",
+       "cây cảnh che chắn"
+      ]
+     ],
+     "hook": "Điều 3 nhiều nhà đang làm…",
+     "v": "Thứ hai là góc nhọn chiếu thẳng vào cửa chính, bị coi là sát khí. Người ta thường đặt cây cảnh để che chắn.",
+     "q": "potted plants door",
+     "img": "img/2026-12-12__pt-truoccua-4dieu-3.jpg",
+     "credit": "dimitrisvetsikas1969 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/door-house-masonry-stone-works-5649889/"
+    },
+    {
+     "tag": "Điều 3",
+     "h": "Gương <em>ở cửa chính</em>",
+     "li": [
+      [
+       "Quan niệm:",
+       "gương không phân biệt khí tốt, khí xấu"
+      ],
+      [
+       "Nên:",
+       "tránh treo gương đối diện cửa chính"
+      ]
+     ],
+     "hook": "Còn một thứ ngay dưới chân…",
+     "v": "Thứ ba là gương ở cửa chính. Theo quan niệm, gương phản chiếu cả khí xấu, nên tránh treo đối diện cửa.",
+     "q": "mirror hallway",
+     "img": "img/2026-12-12__pt-truoccua-4dieu-4.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/lights-dark-indoor-people-lady-2590022/"
+    },
+    {
+     "tag": "Điều 4",
+     "h": "Thảm cửa <em>bẩn</em>",
+     "li": [
+      [
+       "Quan niệm:",
+       "thảm cửa chặn vận xấu từ ngoài vào"
+      ],
+      [
+       "Nên:",
+       "giặt thường xuyên, giữ sạch và khô"
+      ]
+     ],
+     "hook": "Lưu lại để dọn nhà đón Tết.",
+     "v": "Thứ tư là thảm cửa bẩn. Người xưa coi thảm là nơi chặn vận xấu, nên giặt thường xuyên cho sạch và khô. Đây là kiến thức văn hoá để tham khảo.",
+     "q": "doormat entrance",
+     "img": "img/2026-12-12__pt-truoccua-4dieu-5.jpg",
+     "credit": "Tumisu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/doormat-welcome-shoes-greeting-7043413/"
+    }
+   ]
+  },
+  {
+   "id": "oto-cayenne-electric",
+   "channel": "oto",
+   "title": "Porsche Cayenne Electric về Việt Nam: 1.156 mã lực, từ 4,72 tỷ",
+   "caption": "Porsche Cayenne Electric về Việt Nam: 1.156 mã lực, giá từ 4,72 tỷ ⚡\n0–100 km/h 2,5 giây, rẻ hơn bản xăng khởi điểm 5,56 tỷ. Lướt xem so với Lotus Eletre (theo báo, tham khảo).\nAnh chị chọn ĐIỆN hay XĂNG? Comment 1 chữ.",
+   "hashtags": [
+    "#xesang",
+    "#porsche",
+    "#cayenne",
+    "#xedien",
+    "#suvhangsang"
+   ],
+   "sources": [
+    [
+     "Tiền Phong 30/11/2026",
+     "https://tienphong.vn/loat-xe-dien-hoa-do-bo-thi-truong-viet-dip-cuoi-nam-post1898753.tpo"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Cayenne <em>chạy điện</em> đã về",
+     "lead": "Mở bán tại Việt Nam từ tháng 11/2026.",
+     "v": "Porsche Cayenne Electric đã mở bán tại Việt Nam từ tháng 11 năm 2026. Lướt tiếp nhé.",
+     "q": "ev charging plug",
+     "img": "img/2026-12-12__oto-cayenne-electric-1.jpg",
+     "credit": "paulbr75 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/electric-charge-road-sign-sign-2301604/"
+    },
+    {
+     "tag": "Sức mạnh",
+     "h": "Bản cao nhất: <em>1.156 mã lực</em>",
+     "spec": [
+      [
+       "1.156",
+       "mã lực"
+      ],
+      [
+       "1.500",
+       "Nm"
+      ],
+      [
+       "2,5s",
+       "0–100 km/h"
+      ]
+     ],
+     "li": [
+      [
+       "Điều kiện:",
+       "khi kích hoạt Launch Control"
+      ]
+     ],
+     "hook": "Giá bao nhiêu?",
+     "v": "Bản cao nhất đạt 1.156 mã lực, 1.500 Nm khi kích hoạt Launch Control, tăng tốc 0 đến 100 kilomet giờ trong 2,5 giây.",
+     "q": "road tunnel lights night",
+     "img": "img/2026-12-12__oto-cayenne-electric-2.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/road-travel-tunnel-lights-2561830/"
+    },
+    {
+     "tag": "Giá",
+     "big": "4,72–6,41",
+     "bigl": "tỷ, SUV và Coupé, chưa gồm tuỳ chọn",
+     "h": "Rẻ hơn <em>bản xăng</em>",
+     "li": [
+      [
+       "Cayenne xăng:",
+       "từ 5,56 đến 14,36 tỷ (Turbo GT)"
+      ],
+      [
+       "Lưu ý:",
+       "giá chưa gồm cá nhân hoá"
+      ]
+     ],
+     "hook": "Đối thủ là ai?",
+     "v": "Cayenne Electric có giá 4,72 đến 6,41 tỷ, chưa gồm tuỳ chọn cá nhân hoá. Bản xăng từ 5,56 đến 14,36 tỷ.",
+     "q": "luxury car showroom",
+     "img": "img/2026-12-12__oto-cayenne-electric-3.jpg",
+     "credit": "pixel2013 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/antique-car-automobile-retro-4101076/"
+    },
+    {
+     "tag": "Đối thủ",
+     "big": "905",
+     "bigl": "mã lực, Lotus Eletre bản cao nhất",
+     "h": "Lotus Eletre: <em>4,448–7,188 tỷ</em>",
+     "li": [
+      [
+       "Cùng phân khúc:",
+       "SUV điện hiệu suất cao"
+      ],
+      [
+       "Khác:",
+       "Cayenne mạnh hơn ở bản đầu bảng"
+      ]
+     ],
+     "hook": "Vậy có nên chuyển sang điện?",
+     "v": "Đối thủ Lotus Eletre giá 4,448 đến 7,188 tỷ, bản cao nhất 905 mã lực.",
+     "q": "car headlights night",
+     "img": "img/2026-12-12__oto-cayenne-electric-4.jpg",
+     "credit": "Darkmoon_Art / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-forest-fog-trees-3394015/"
+    },
+    {
+     "tag": "Bài học",
+     "h": "Xe sang điện: <em>tính cả chỗ sạc</em>",
+     "li": [
+      [
+       "Nên:",
+       "lái thử, hỏi kỹ sạc tại nhà và đường dài"
+      ],
+      [
+       "Lưu ý:",
+       "giá thực tế còn tuỳ tuỳ chọn"
+      ]
+     ],
+     "hook": "Mình cập nhật xe sang mới về cho anh chị.",
+     "v": "Trước khi chuyển sang xe sang điện, nên lái thử và hỏi kỹ việc sạc tại nhà, sạc đường dài. Giá thực tế còn tuỳ tuỳ chọn.",
+     "q": "car interior dashboard",
+     "img": "img/2026-12-12__oto-cayenne-electric-5.jpg",
+     "credit": "Fotorech / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-dashboard-speedometer-speed-2667434/"
+    }
+   ]
+  },
+  {
+   "id": "oto-mercedes-bang-gia-12",
+   "channel": "oto",
+   "title": "Bảng giá Mercedes tháng 12: từ S-Class 5,4 tỷ đến Maybach 14,9 tỷ",
+   "caption": "Mercedes tháng 12/2026: S-Class từ 5,4 tỷ, Maybach đắt nhất 14,89 tỷ 💎\nGLS, G-Class, Maybach GLS 600 giá niêm yết bao nhiêu. Lướt xem bảng giá (chưa lăn bánh, tham khảo).\nAnh chị chọn S-CLASS hay GLS? Comment 1 chữ.",
+   "hashtags": [
+    "#xesang",
+    "#mercedes",
+    "#maybach",
+    "#sclass",
+    "#giaxe"
+   ],
+   "sources": [
+    [
+     "Việt Báo 07/12/2026",
+     "https://vietbao.vn/cap-nhat-bang-gia-xe-hang-mercedes-moi-nhat-thang-122026-618292.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Mercedes tháng 12: <em>bảng giá xe sang</em>",
+     "lead": "Từ S-Class đến Maybach, G-Class.",
+     "v": "Bảng giá niêm yết các dòng Mercedes cao cấp tháng 12 năm 2026. Lướt tiếp nhé.",
+     "q": "city night lights skyline",
+     "img": "img/2026-12-12__oto-mercedes-bang-gia-12-1.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/city-aerial-view-illuminated-2178705/"
+    },
+    {
+     "tag": "S-Class",
+     "big": "5,399",
+     "bigl": "tỷ, S 450 4MATIC Luxury",
+     "h": "S-Class: <em>đến 6,19 tỷ</em>",
+     "li": [
+      [
+       "S 450 4MATIC:",
+       "5,429 tỷ"
+      ],
+      [
+       "S 580 e 4MATIC:",
+       "6,189 tỷ"
+      ]
+     ],
+     "hook": "SUV 7 chỗ GLS thì sao?",
+     "v": "S-Class: S 450 4MATIC Luxury 5 tỷ 399 triệu, S 450 4MATIC 5 tỷ 429 triệu, S 580 e 6 tỷ 189 triệu.",
+     "q": "luxury car rear seat",
+     "img": "img/2026-12-12__oto-mercedes-bang-gia-12-2.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099622/"
+    },
+    {
+     "tag": "SUV",
+     "big": "5,689",
+     "bigl": "tỷ, GLS 450 4MATIC",
+     "h": "GLS và GLE",
+     "li": [
+      [
+       "GLS 450 Edition 140:",
+       "6,068 tỷ"
+      ],
+      [
+       "GLE 400 e / GLE 450:",
+       "4,669 tỷ"
+      ]
+     ],
+     "hook": "Còn G-Class?",
+     "v": "GLS 450 4MATIC 5 tỷ 689 triệu, bản Edition 140 6 tỷ 068 triệu. GLE 400 e và GLE 450 cùng 4 tỷ 669 triệu.",
+     "q": "luxury suv city",
+     "img": "img/2026-12-12__oto-mercedes-bang-gia-12-3.jpg",
+     "credit": "Monoart / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/casablanca-cars-luxury-cars-hassan2-1650772/"
+    },
+    {
+     "tag": "Cao trào",
+     "big": "14,89",
+     "bigl": "tỷ, Maybach SL 680 đắt nhất",
+     "h": "Maybach và <em>G 63</em>",
+     "li": [
+      [
+       "Maybach GLS 600:",
+       "12,379 tỷ; Maybach S 450 từ 8,279 tỷ"
+      ],
+      [
+       "G 63 AMG:",
+       "12,16 tỷ"
+      ]
+     ],
+     "hook": "Mua xe tiền tỷ nhìn vào đâu?",
+     "v": "Đắt nhất là Maybach SL 680, 14 tỷ 890 triệu. Maybach GLS 600 12 tỷ 379 triệu, G 63 12 tỷ 160 triệu, Maybach S 450 từ 8 tỷ 279 triệu.",
+     "q": "luxury car wheel chrome",
+     "img": "img/2026-12-12__oto-mercedes-bang-gia-12-4.jpg",
+     "credit": "jarmoluk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-car-auto-wheel-tire-5570248/"
+    },
+    {
+     "tag": "Bài học",
+     "h": "Giá niêm yết <em>chưa phải giá lăn bánh</em>",
+     "li": [
+      [
+       "Cộng thêm:",
+       "lệ phí trước bạ, biển số, bảo hiểm"
+      ],
+      [
+       "Nên:",
+       "hỏi đại lý ưu đãi thực tế tháng 12"
+      ]
+     ],
+     "hook": "Mình cập nhật giá xe sang mỗi tháng cho anh chị.",
+     "v": "Đây là giá niêm yết, chưa gồm lệ phí lăn bánh. Nên hỏi đại lý ưu đãi thực tế trong tháng.",
+     "q": "car keys hand",
+     "img": "img/2026-12-12__oto-mercedes-bang-gia-12-5.jpg",
+     "credit": "Tumisu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-keys-open-handle-unlock-5246178/"
+    }
+   ]
+  }
+ ]
+}

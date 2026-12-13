@@ -1,0 +1,25 @@
+name: Quet tin
+run-name: Quét ${{ inputs.rid || 'sáng' }}
+on:
+  schedule:
+    - cron: "50 0 * * *"   # 7:50 sáng giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      cfg: {description: "Cấu hình JSON", required: false, default: ""}
+      rid: {description: "Mã yêu cầu", required: false, default: ""}
+permissions: {contents: write}
+jobs:
+  quet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - run: pip install -q pillow
+      - name: Quet va viet bai
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          CFG: ${{ inputs.cfg }}
+          RID: ${{ inputs.rid }}
+        run: python src/quet.py "$CFG" "$RID"

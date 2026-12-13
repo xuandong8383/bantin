@@ -1,0 +1,26 @@
+name: Duyet bai
+run-name: Duyệt ${{ inputs.key }}
+on:
+  workflow_dispatch:
+    inputs:
+      key: {description: "batch_k", required: true}
+      lai: {description: "Gửi lại", required: false, default: "0"}
+permissions: {contents: write}
+jobs:
+  gui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - name: Cai dat
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null 2>&1 || true
+      - name: Lam anh va gui TikTok
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          KEY: ${{ inputs.key }}
+          LAI: ${{ inputs.lai }}
+        run: python src/duyet.py "$KEY" $([ "$LAI" = "1" ] && echo --lai)

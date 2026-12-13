@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bản tin tự động</title>
+<meta name="claude:search" content="Bảng điều khiển công cụ làm bản tin carousel tự động cho ba kênh bất động sản, phong thuỷ và ô tô. Có các tab Quét tin để chọn kênh, chủ đề và số tin trước khi quét; Chờ duyệt dạng lưới ảnh bìa; Đã duyệt; và Đăng TikTok với hàng chờ hẹn giờ.">
+<!--FONT-->
+<style>
+/* VOICE: thân thiện, rõ ràng, cho người không rành máy tính; chữ to, nút to
+   IDEA: bàn biên tập: chọn đề tài, xem bản thảo, ký duyệt, xếp lịch lên sóng
+   PICTURE: ảnh bìa carousel thật trong lưới, mở ra xem từng thẻ
+   COLOUR and TYPE: đỏ đô #8B1A2B chủ đạo, nền ngà, đen; Montserrat
+   LAYOUT: thanh tiêu đề đỏ, thanh tab dính trên cùng, nội dung từng tab bên dưới */
+:root{color-scheme:light dark;--bg:light-dark(#F5F1F1,#151214);--ink:light-dark(#141414,#F3EDEE);--soft:light-dark(#5F5356,#C9BDC0);--panel:light-dark(#FFFFFF,#211C1E);--line:light-dark(#E6DCDE,#3A3134);--red:#8B1A2B;--redl:light-dark(#F7E7EA,#3A1F25);--green:#1F6B3A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,Arial,sans-serif;overflow-x:clip}
+button{font-family:inherit}
+.appbar{background:linear-gradient(120deg,#8B1A2B,#5E0F1C);color:#fff;padding:22px max(4vw,16px) 18px}
+.appbar h1{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.1}
+.appbar p{margin:4px 0 0;font-size:14px;opacity:.9}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.stat{background:rgba(255,255,255,.14);border-radius:12px;padding:8px 14px;font-size:13px}.stat b{display:block;font-size:22px;line-height:1.1}
+.tabbar{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:0 max(4vw,10px)}
+.tabbar button{flex:none;border:0;background:none;color:var(--soft);font-weight:700;font-size:15px;min-height:56px;padding:0 16px;border-bottom:3px solid transparent;cursor:pointer;display:flex;align-items:center;gap:8px}
+.tabbar button[aria-selected=true]{color:var(--red);border-bottom-color:var(--red)}
+.badge{background:var(--red);color:#fff;border-radius:999px;font-size:12px;padding:1px 8px;min-width:22px;text-align:center}
+main{padding:22px max(4vw,16px) 60px;max-width:1280px;margin:0 auto}
+.view{display:none}.view.on{display:block}
+.h{font-size:22px;margin:0 0 4px}.muted{color:var(--soft);margin:0 0 16px;font-size:15px}
+.btn{font-weight:700;font-size:16px;min-height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:focus-visible,.tabbar button:focus-visible,.chip:focus-visible,.seg button:focus-visible{outline:3px solid #D9A441;outline-offset:2px}
+.primary{background:var(--red);color:#fff}.ok{background:var(--green);color:#fff}.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:default}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.ch{background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:14px;align-content:start}
+.ch.on{border-color:var(--red)}
+.chh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chh h3{margin:0;font-size:19px}
+.sw{position:relative;width:56px;height:32px;flex:none}.sw input{opacity:0;position:absolute;inset:0;margin:0;cursor:pointer}
+.sw span{position:absolute;inset:0;border-radius:99px;background:var(--line);transition:.2s}.sw span::after{content:"";position:absolute;left:4px;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked+span{background:var(--red)}.sw input:checked+span::after{left:28px}.sw input:focus-visible+span{outline:3px solid #D9A441}
+.lab{font-size:13px;font-weight:700;color:var(--soft);margin:0 0 6px}
+.seg{display:inline-flex;border:2px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:none;color:var(--ink);font-weight:700;min-height:42px;min-width:52px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#141414;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:42px;font-weight:600;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--redl);border-color:var(--red);color:var(--red)}
+.ch input[type=text]{font:16px Montserrat,sans-serif;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);width:100%}
+.ch.off .body{opacity:.4;pointer-events:none}
+.go{margin-top:18px;background:var(--panel);border-radius:18px;border:1px solid var(--line);padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.go p{margin:0;font-weight:600}
+.reqs{margin-top:18px;display:grid;gap:8px}
+.req{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.p-wait{background:#FFF1D6;color:#7A5200}.p-ok{background:#DDF1E4;color:#1F6B3A}.p-no{background:#ECE8E9;color:#555}.p-red{background:#FBE0E4;color:#8B1A2B}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{text-align:left;width:100%;aspect-ratio:9/16;position:relative;overflow:hidden;cursor:pointer;border:0;padding:0;background:#fff;display:block}
+.thumb .card{position:absolute;left:0;top:0;transform-origin:0 0}
+.tinfo{padding:12px 14px;display:grid;gap:8px;flex:1}
+.tinfo .meta{font-size:12px;font-weight:700;color:var(--red);text-transform:uppercase}
+.tinfo h4{margin:0;font-size:15px;line-height:1.35}
+.tact{display:flex;gap:8px;padding:0 14px 14px}.tact .btn{flex:1;min-height:44px;padding:0 10px;font-size:15px}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:16px;padding:40px 16px;text-align:center;color:var(--soft)}
+.rows{display:grid;gap:12px}
+.row{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;align-items:center}
+.row .thumb{border-radius:10px}
+.row h4{margin:0 0 4px;font-size:16px}.row .sub{font-size:13px;color:var(--soft)}
+.ttp{grid-column:1/-1;border-top:1px solid var(--line);margin-top:4px;padding-top:12px}.ttp ol{margin:0;padding-left:22px;display:grid;gap:14px;font-size:16px;line-height:1.5}.ttp .shots{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.ttp .shots img{width:110px;height:auto;border-radius:8px;flex:none}.ttp textarea{width:100%;min-height:96px;font:15px/1.5 inherit;border-radius:10px;border:1px solid var(--line);padding:10px;background:var(--bg);color:inherit}.ttp .mus{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ttp .mus span{background:var(--line);border-radius:999px;padding:5px 12px;font-weight:600}.musl{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:15px;line-height:1.4}.musl span{background:var(--line);border-radius:999px;padding:5px 12px;font-weight:600}.musl small{flex-basis:100%;opacity:.7}
+.ract{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+.ract .btn{min-height:42px;font-size:14px;padding:0 16px}
+.conn{background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:18px;margin-bottom:18px;display:grid;gap:8px}
+.conn ol{margin:0;padding-left:20px}
+dialog{border:0;border-radius:20px;padding:0;max-width:min(96vw,1200px);width:100%;background:var(--panel);color:var(--ink)}
+dialog::backdrop{background:rgba(20,10,12,.6)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dh h3{margin:0;font-size:18px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 18px}
+.strip .card{scroll-snap-align:start;box-shadow:0 8px 22px rgba(60,10,20,.16)}
+.dbody{padding:0 18px 18px}.dbody ol{padding-left:0;list-style:none;font-size:15px}.dbody li{margin-bottom:6px}.dbody a{color:inherit}
+.dfoot{display:flex;flex-wrap:wrap;gap:10px;padding:14px 18px;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--panel)}
+.sched{display:grid;gap:12px;padding:18px}.sched input,.sched select{font:16px Montserrat,sans-serif;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#141414;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:20}
+.toast.on{opacity:1}
+@media(max-width:600px){.go{flex-direction:column;align-items:stretch}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tact{flex-direction:column}}
+.ract .pill{white-space:normal}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/*CARD_CSS*/
+</style></head><body>
+<header class="appbar"><h1>Bản tin tự động</h1><p>Tin tức BĐS · Phong thuỷ · Ô tô — tự quét 8h sáng mỗi ngày</p>
+<div class="stats"><div class="stat"><b id="sWait">–</b>Chờ duyệt</div><div class="stat"><b id="sOk">–</b>Đã duyệt</div><div class="stat"><b id="sPost">–</b>Lịch đăng TikTok</div></div></header>
+<nav class="tabbar" role="tablist" aria-label="Chức năng">
+<button role="tab" data-t="scan" aria-selected="true">Quét tin</button>
+<button role="tab" data-t="wait" aria-selected="false">Chờ duyệt <span class="badge" id="bWait">0</span></button>
+<button role="tab" data-t="done" aria-selected="false">Đã duyệt</button>
+<span id="bPost" hidden></span>
+</nav>
+<main>
+<section class="view on" id="v-scan" role="tabpanel"><h2 class="h">Chọn nội dung cần quét</h2>
+<p class="muted">Bật kênh, chọn số tin và chủ đề, rồi bấm Bắt đầu quét. Có thể lưu lựa chọn làm mặc định cho lượt quét 8h sáng.</p>
+<div class="chgrid" id="chgrid"></div>
+<div class="go"><p id="sum">–</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" id="saveDef">Lưu làm mặc định 8h sáng</button><button class="btn primary" id="startScan">Bắt đầu quét</button></div></div>
+<div class="go" id="dgBox" style="display:block"><p style="margin:0 0 6px"><b>Đoán giá</b> (kênh BĐS): em lấy thông tin căn trên quycan.com, <b>không ghi giá</b>, làm bài ảnh cuộn cho khách đoán giá.</p><input id="dgText" placeholder="Mã căn hoặc mô tả, ví dụ: BM24-63, hoặc căn biệt thự Thiên Đường" style="width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);margin:4px 0 10px"><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="dgGo">Làm bài đoán giá</button><button class="btn ghost" id="dgHot">Tự chọn 1 căn HOT (đỏ)</button></div></div>
+<div class="reqs" id="reqs"></div></section>
+<section class="view" id="v-wait" role="tabpanel"><h2 class="h">Bài chờ duyệt</h2><p class="muted">Bấm vào ảnh để xem đủ các thẻ và lời đọc. Bấm Duyệt là bài được gửi ngay vào Hộp thư (thông báo) TikTok, khoảng 1–2 phút.</p>
+<div class="filters" id="fWait"></div><div class="grid" id="gWait"></div></section>
+<section class="view" id="v-done" role="tabpanel"><h2 class="h">Bài đã duyệt</h2><p class="muted">Muốn lưu bài nào về máy thì anh bấm “Tải về máy” (bản nén .zip).</p><div class="rows" id="rDone"></div></section>
+<section class="view" id="v-tt" role="tabpanel"><h2 class="h">Đăng TikTok</h2>
+<div class="conn" id="conn"></div><h3 style="margin:8px 0 10px;font-size:18px">Hàng chờ đăng</h3><div class="rows" id="rPost"></div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dh"><h3 id="dTitle"></h3><button class="btn ghost" id="dClose" aria-label="Đóng">Đóng</button></div><div id="dContent"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const ILL=/*ILL_JSON*/{};
+const CHS=[
+ {id:"bds",name:"Tin tức BĐS",lab:"thị trường",topics:["Vinhomes Global Gate Hạ Long","Hạ Long Xanh","Biệt thự, second home ven biển","Bất động sản hàng hiệu","Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)","Giữ tiền: vàng, đất hay gửi tiết kiệm","Lãi suất, dòng tiền lớn","Thuế, pháp lý, thừa kế tài sản"]},
+ {id:"phongthuy",name:"Phong thuỷ",lab:"phong thuỷ",topics:["Phong thuỷ biệt thự, nhà phố","Phong thuỷ văn phòng, làm ăn","Mệnh Kim, Mộc, Thuỷ, Hoả, Thổ nên có gì trong nhà","Năm Đinh Mùi 2027: tuổi nào thuận (tham khảo)","Ngày tốt khai trương, động thổ, nhập trạch","Nhân tướng học doanh nhân","Vật phẩm, đá quý, cây cảnh cao cấp","Lễ Tết, ngày tốt (văn hoá)"]},
+ {id:"oto",name:"Ô tô",lab:"ô tô",topics:["Xe sang mới về Việt Nam","SUV cỡ lớn: Land Cruiser, Lexus LX, GLS","Giá lăn bánh, ưu đãi xe sang","Xe điện cao cấp","Siêu xe, xe siêu sang","Biển số đẹp, đấu giá biển số"]}];
+const CHN=Object.fromEntries(CHS.map(c=>[c.id,c.name])),CHL=Object.fromEntries(CHS.map(c=>[c.id,c.lab]));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const head=s=>esc(s).replace(/&lt;em&gt;/g,"<em>").replace(/&lt;\/em&gt;/g,"</em>");
+const okUrl=u=>/^https:\/\//.test(u||"");
+const $=id=>document.getElementById(id);
+const AS=p=>{try{const q=location.search;return q&&!/[?]/.test(p)?p+q:p}catch(e){return p}};
+window.imgFix=im=>{if(im.dataset.fx)return;im.dataset.fx=1;const u=new URL(im.getAttribute("src"),location.href).href;fetch(u,{credentials:"include"}).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{im.src=URL.createObjectURL(b)}).catch(()=>{})};
+let caps={},imgs={},db=null,dl=null,cm=null,scanAnchor=null,resave={},over={},batches=[],dec={},saved={},posts={},reqs=[],tiktok={},fCh="all";
+let pick={bds:{on:true,n:2,t:["Hạ Long – Quảng Ninh","Lãi suất vay mua nhà"],kw:""},phongthuy:{on:true,n:2,t:["Hướng nhà, bố trí nhà"],kw:""},oto:{on:true,n:2,t:["Giá xe, khuyến mãi"],kw:""}};
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600)};
+const FOLLOW={bds:"Follow để nhận bản tin nhà đất mỗi sáng",phongthuy:"Follow để xem phần tiếp và ngày đẹp mỗi tuần",oto:"Follow để cập nhật giá và ưu đãi xe sang"};
+const fol=(st,i,n)=>i===n-1?`<div class="fol"><i>+</i><span>${esc(FOLLOW[st.channel]||"")}</span></div>`:"";
+const cardOto=(st,s,i,n)=>{const im=/^img\/[\w.-]+\.jpg$/.test(s.img||"");return `<article class="card oto ch-oto ${s.style==="end"||s.style==="cover"?s.style:""}"><div class="photo">${im?`<img alt="" decoding="async" src="${esc(AS(s.img))}" onerror="imgFix(this)">`:""}</div>${im&&s.credit?`<span class="ocred">Ảnh: ${esc(s.credit)}</span>`:""}<div class="otop"><span>Chuyện <b>xe sang</b></span></div>${s.model?`<div class="model">${esc(s.model)}</div>`:""}<div class="body"><span class="otag">${esc(s.tag)}</span><h2 class="oh">${head(s.h)}</h2>${s.spec?`<div class="spec">${s.spec.slice(0,3).map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}${s.big?`<div class="obig">${esc(s.big)}</div>${s.bigl?`<div class="obigl">${esc(s.bigl)}</div>`:""}`:""}${s.lead?`<p class="olead">${esc(s.lead)}</p>`:""}${s.li?`<ul class="oul">${s.li.map(([k,t])=>`<li><b>${esc(k)}</b> ${esc(t)}</li>`).join("")}</ul>`:""}${s.note?`<div class="noi">${esc(s.note)}</div>`:""}${fol(st,i,n)}<div class="foot"><span class="ohook">${esc(i===n-1&&/theo dõi/i.test(s.hook||"")?"":(s.hook||""))}</span>${i<n-1?'<span class="onext">Lướt tiếp ›</span>':""}</div></div></article>`};
+const card=(st,s,i,n)=>st.channel==="oto"?cardOto(st,s,i,n):`<article class="card ch-${esc(st.channel)} ${s.style==="cover"||s.style==="end"?s.style:""}"><div class="top"><span>Chuyện <b>${esc(CHL[st.channel]||"")}</b></span></div><span class="tag">${esc(s.tag)}</span><h2>${head(s.h)}</h2>${/^img\/[\w.-]+\.jpg$/.test(s.img||"")?`<div class="pic photo"><img alt="" decoding="async" src="${esc(AS(s.img))}" onerror="imgFix(this)">${s.credit?`<span class="cred">Ảnh: ${esc(s.credit)}</span>`:""}</div>`:""}${!s.img&&ILL[s.pic]?`<div class="pic">${ILL[s.pic]}</div>`:""}${s.big?`<div class="big">${esc(s.big)}</div>${s.bigl?`<div class="bigl">${esc(s.bigl)}</div>`:""}`:""}${s.lead?`<p class="lead">${esc(s.lead)}</p>`:""}${s.li?`<ul>${s.li.map(([k,t])=>`<li><b>${esc(k)}</b> ${esc(t)}</li>`).join("")}</ul>`:""}<div style="flex:1"></div>${s.hook&&!(i===n-1&&/theo dõi/i.test(s.hook))?`<p class="hook">${esc(s.hook)}</p>`:""}${fol(st,i,n)}${i<n-1?'<span class="next">Lướt tiếp →</span>':""}</article>`;
+const thumb=(it)=>`<button class="thumb" data-open="${esc(it.key)}" aria-label="Xem ${esc(it.st.title)}">${card(it.st,it.st.slides[0],0,it.st.slides.length)}</button>`;
+function items(){const out=[];for(const b of batches)(b.stories||[]).forEach((st0,i)=>{const st1={...(over[b.id+"_"+(i+1)]||st0),...(caps[b.id+"_"+(i+1)]||{})},im=imgs[b.id+"_"+(i+1)];const st=im&&im.s&&st1&&st1.slides?{...st1,slides:st1.slides.map((s,j)=>im.s[j]?{...s,...im.s[j]}:s)}:st1;if(st&&st.slides&&st.slides.length)out.push({key:b.id+"_"+(i+1),b,k:i+1,st})});return out}
+const stOf=it=>dec[it.key]?.state||"";
+function fitThumbs(){document.querySelectorAll(".thumb").forEach(t=>{const c=t.firstElementChild;if(c)c.style.transform=`scale(${t.clientWidth/360})`})}
+new ResizeObserver(fitThumbs).observe(document.body);
+// ---- Quét tin
+function renderScan(){
+ $("chgrid").innerHTML=CHS.map(c=>{const p=pick[c.id];return `<div class="ch ${p.on?"on":"off"}"><div class="chh"><h3>${c.name}</h3><label class="sw"><input type="checkbox" data-on="${c.id}" ${p.on?"checked":""} aria-label="Bật kênh ${c.name}"><span></span></label></div>
+ <div class="body" style="display:grid;gap:14px"><div><p class="lab">Số tin</p><div class="seg" role="group" aria-label="Số tin">${[1,2].map(n=>`<button data-n="${c.id}:${n}" aria-pressed="${p.n===n}">${n}</button>`).join("")}</div></div>
+ <div><p class="lab">Chủ đề (chọn một hoặc nhiều)</p><div class="chips">${c.topics.map(t=>`<button class="chip" data-tp="${c.id}" data-v="${esc(t)}" aria-pressed="${p.t.includes(t)}">${esc(t)}</button>`).join("")}</div></div>
+ <div><p class="lab">Chủ đề riêng (không bắt buộc)</p><input type="text" data-kw="${c.id}" value="${esc(p.kw)}" maxlength="100" placeholder="Ví dụ: ${c.id==="bds"?"giá biệt thự Hạ Long":c.id==="oto"?"Lexus LX 600":"tuổi Ngọ 2027"}"></div></div></div>`}).join("");
+ sum()}
+function sum(){const on=CHS.filter(c=>pick[c.id].on);const tot=on.reduce((a,c)=>a+pick[c.id].n,0);$("sum").textContent=on.length?`Sẽ quét ${tot} tin: `+on.map(c=>`${c.name} (${pick[c.id].n})`).join(", "):"Chưa bật kênh nào";$("startScan").disabled=!on.length}
+$("chgrid").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.n){const[c,n]=b.dataset.n.split(":");pick[c].n=+n;renderScan()}
+ else if(b.dataset.tp){const p=pick[b.dataset.tp],v=b.dataset.v;p.t=p.t.includes(v)?p.t.filter(x=>x!==v):[...p.t,v];b.setAttribute("aria-pressed",p.t.includes(v))}});
+$("chgrid").addEventListener("change",e=>{const c=e.target.dataset.on;if(c){pick[c].on=e.target.checked;renderScan()}});
+$("chgrid").addEventListener("input",e=>{const c=e.target.dataset.kw;if(c)pick[c].kw=e.target.value});
+const payload=()=>({channels:CHS.filter(c=>pick[c.id].on).map(c=>({id:c.id,n:pick[c.id].n,topics:pick[c.id].t,keyword:pick[c.id].kw.trim().slice(0,100)}))});
+$("startScan").onclick=async()=>{if(!db)return toast("Chưa kết nối được dữ liệu, anh nhắn “quét ngay” trong chat nhé");
+ const now=Date.now(),rid="r"+now,pl=payload();let sent=null;
+ if(cm&&scanAnchor){const txt="Quét tin ngay ("+rid+"): "+pl.channels.map(c=>`${CHN[c.id]} ${c.n} tin${c.keyword?", từ khoá “"+c.keyword+"”":""}${c.topics.length?", chủ đề: "+c.topics.join(", "):""}`).join("; ");
+  try{sent=cm.sendToClaude({anchor:scanAnchor,text:txt.slice(0,900)})}catch(e){sent=null}}
+ $("startScan").disabled=true;try{await db.doc("requests/"+rid).set({...pl,state:"cho",at:now,instant:!!sent});
+  let ok=false;if(sent){try{await sent;ok=true}catch(e){}}
+  toast(ok?"Đã gửi, Claude bắt tay làm ngay (khoảng 5–10 phút)":"Đã gửi yêu cầu. Cần gấp thì nhắn “quét ngay” trong chat")}catch(e){toast("Gửi chưa được, anh thử lại")}sum()};
+async function dgSend(text){if(!db)return toast("Chưa kết nối được dữ liệu, anh nhắn trong chat nhé");const now=Date.now(),rid="r"+now;let sent=null;if(cm&&scanAnchor){try{sent=cm.sendToClaude({anchor:scanAnchor,text:("Đoán giá ("+rid+"): "+text).slice(0,900)})}catch(e){sent=null}}try{await db.doc("requests/"+rid).set({type:"doangia",text,channels:[{id:"bds",n:1}],state:"cho",at:now,instant:!!sent});let ok=false;if(sent){try{await sent;ok=true}catch(e){}}toast(ok?"Đã gửi, Claude làm bài đoán giá ngay (khoảng 5–10 phút)":"Đã gửi yêu cầu, tool làm trong vòng 1 giờ")}catch(e){toast("Gửi chưa được, anh thử lại")}}
+$("dgGo").onclick=()=>{const t=$("dgText").value.trim();if(!t)return toast("Anh gõ mã căn hoặc mô tả căn trước nhé");dgSend(t);$("dgText").value=""};
+$("dgHot").onclick=()=>dgSend("Tự chọn 1 căn HOT (nhãn đỏ) ở Hạ Long Xanh trên quycan.com");
+$("saveDef").onclick=async()=>{if(!db)return;try{await db.doc("settings/default").set({...payload(),at:Date.now()});toast("Đã lưu làm mặc định cho 8h sáng")}catch(e){toast("Lưu chưa được")}};
+function renderReqs(){const waiting=reqs.some(r=>r.state==="cho"&&!r.instant);$("reqs").innerHTML=(waiting?`<div class="row" style="display:block;background:#FFF6E0;border-color:#F1D79A"><b>Cần gấp?</b> Nhắn <b>“quét ngay”</b> trong chat với Claude, em làm liền và xong trong khoảng 5–10 phút. Không nhắn thì tool tự quét trong vòng 1 giờ (7h–24h).</div>`:"")+reqs.slice(0,5).map(r=>{const s=r.state==="xong"?["p-ok","Xong, xem tab Chờ duyệt"]:r.state==="dang"?["p-wait","Đang quét"]:["p-wait",r.instant?"Đã nhận, sắp làm":"Đang chờ (trong vòng 1 giờ)"];
+ const ch=r.type==="doangia"?"Đoán giá: "+(r.text||""):(r.channels||[]).map(c=>typeof c==="string"?CHN[c]:`${CHN[c.id]||""} (${c.n||""})`).join(", ");
+ return `<div class="req"><span>${esc(ch)} · ${new Date(r.at).toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"})}</span><span class="pill ${s[0]}">${s[1]}</span></div>`}).join("")}
+// ---- Chờ duyệt
+function renderWait(){const all=items().filter(it=>!stOf(it));
+ const cnt=id=>all.filter(i=>id==="all"||i.st.channel===id).length;
+ $("fWait").innerHTML=[["all","Tất cả"],...CHS.map(c=>[c.id,c.name])].map(([id,n])=>`<button class="chip" data-f="${id}" aria-pressed="${fCh===id}">${n} (${cnt(id)})</button>`).join("");
+ const list=all.filter(i=>fCh==="all"||i.st.channel===fCh);
+ $("gWait").innerHTML=list.length?list.map(it=>`<div class="tile">${thumb(it)}<div class="tinfo"><span class="meta">${esc(CHN[it.st.channel])} · ${esc(it.b.label||it.b.id)}</span><h4>${esc(it.st.title)}</h4></div>
+ <div class="tact"><button class="btn ok" data-dec="${esc(it.key)}" data-v="duyet">Duyệt</button><button class="btn ghost" data-dec="${esc(it.key)}" data-v="bo">Bỏ</button></div></div>`).join(""):`<div class="empty" style="grid-column:1/-1">Không còn bài nào chờ duyệt. Sang tab Quét tin để lấy bài mới.</div>`;
+ $("bWait").textContent=all.length;$("sWait").textContent=all.length;fitThumbs()}
+$("fWait").onclick=e=>{const b=e.target.closest("[data-f]");if(b){fCh=b.dataset.f;renderWait()}};
+// ---- Đã duyệt
+function renderDone(){const ok=items().filter(it=>stOf(it)==="duyet");$("sOk").textContent=ok.length;
+ $("rDone").innerHTML=ok.length?ok.map(it=>{const sv=saved[it.key],p=posts[it.key];
+  return `<div class="row">${thumb(it)}<div><h4>${esc(it.st.title)}</h4><div class="sub">${esc(CHN[it.st.channel])} · ${esc(it.b.label||it.b.id)}</div>
+  <div class="ract">${sv&&sv.files?`<button class="btn ok" data-ttp="${esc(it.key)}">Đăng TikTok ảnh cuộn</button>`:""}${sv?"":`<span class="pill p-wait">Đang chuẩn bị bài</span>`}${sv&&sv.tiktok&&sv.tiktok.id?`<span class="pill p-ok">Đã gửi vào Hộp thư TikTok: mở Hộp thư, bấm thông báo, chọn nhạc rồi đăng</span>`:sv?`<button class="btn ok" data-ttnow="${esc(it.key)}">Gửi vào Hộp thư TikTok ngay</button>`:""}${sv&&sv.files&&sv.files.length&&dl?`<button class="btn primary" data-dl="${esc(it.key)}">Tải về máy</button>`:""}<button class="btn ghost" data-undo="${esc(it.key)}">Huỷ duyệt</button></div></div>${sv&&sv.files?ttPanel(it,sv):""}</div>`}).join(""):`<div class="empty">Chưa có bài nào được duyệt.</div>`;fitThumbs()}
+// ---- TikTok
+function renderTT(){const c=tiktok.connected;
+ $("conn").innerHTML=c?`<b style="color:var(--green)">Đã kết nối TikTok${tiktok.account?": "+esc(tiktok.account):""}</b><p class="muted" style="margin:0">Bài trong hàng chờ sẽ tự đăng đúng giờ hẹn (em kiểm tra mỗi giờ). Bài đăng có gắn nhãn nội dung AI.</p>`
+ :`<b>Anh tự đăng bằng app TikTok</b><p class="muted" style="margin:0">Hẹn giờ ở đây để có lịch đăng. Đến giờ, anh bấm “Tải về máy” lấy ảnh của bài, đăng các ảnh theo thứ tự slide-01, 02… dưới dạng ảnh lướt (photo), dán nội dung file caption.txt, bật nhãn “Nội dung do AI tạo”, rồi bấm “Đã đăng xong” ở đây.</p>`;
+ const ps=items().filter(it=>posts[it.key]).sort((a,b)=>(posts[a.key].when||"")<(posts[b.key].when||"")?-1:1);
+ const n=ps.filter(it=>posts[it.key].state!=="da").length;$("bPost").textContent=n;$("sPost").textContent=n;
+ $("rPost").innerHTML=ps.length?ps.map(it=>{const p=posts[it.key];const s=p.state==="da"?["p-ok","Đã đăng"]:p.state==="loi"?["p-red","Lỗi: "+(p.err||"")]:[c?"p-wait":"p-wait",c?"Đã hẹn":"Chờ anh đăng"];
+  return `<div class="row">${thumb(it)}<div><h4>${esc(it.st.title)}</h4><div class="sub">${p.when?esc(new Date(p.when).toLocaleString("vi-VN",{weekday:"short",hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"})):""} · ${p.mode==="tay"?"Anh tự đăng":p.mode==="nhap"?"Lưu nháp TikTok":"Đăng công khai"}</div>
+  <div class="ract"><span class="pill ${s[0]}">${esc(s[1])}</span>${p.state==="da"?"":`${c?"":`<button class="btn ok" data-posted="${esc(it.key)}">Đã đăng xong</button>`}<button class="btn ghost" data-sch="${esc(it.key)}">Đổi giờ</button><button class="btn ghost" data-unpost="${esc(it.key)}">Huỷ hẹn</button>`}</div></div></div>`}).join(""):`<div class="empty">Chưa có bài nào trong hàng chờ. Vào tab Đã duyệt và bấm “Hẹn đăng TikTok”.</div>`;fitThumbs()}
+// ---- dialog
+function openStory(key){const it=items().find(i=>i.key===key);if(!it)return;const st=it.st,n=st.slides.length,d=stOf(it);
+ const src=(st.sources||[]).filter(([,u])=>okUrl(u)).map(([x,u])=>`<a href="${esc(u)}">${esc(x)}</a>`).join(" · ");
+ $("dTitle").textContent=st.title;
+ $("dContent").innerHTML=`<div class="strip" tabindex="0">${st.slides.map((s,i)=>card(st,s,i,n)).join("")}</div><div class="dbody"><p class="lab">Lời đọc</p><ol>${st.slides.map((s,i)=>`<li><b>${i+1}/${n}</b> ${esc(s.v)}</li>`).join("")}</ol><p style="white-space:pre-line"><b>Caption:</b>
+${esc(st.caption)}
+${esc((st.hashtags||[]).join(" "))}</p><p><b>Nguồn:</b> ${src||"Nội dung kiến thức, không trích báo"}</p></div>
+ ${d?"":`<div class="dfoot"><button class="btn ok" data-dec="${esc(key)}" data-v="duyet">Duyệt bài này</button><button class="btn ghost" data-dec="${esc(key)}" data-v="bo">Bỏ</button></div>`}`;
+ $("dlg").showModal()}
+function openSched(key){const it=items().find(i=>i.key===key);if(!it)return;const p=posts[key]||{};
+ const def=new Date(Date.now()+864e5);def.setHours(19,30,0,0);const v=p.when?new Date(p.when):def;
+ const loc=new Date(v.getTime()-v.getTimezoneOffset()*6e4).toISOString().slice(0,16);
+ $("dTitle").textContent="Hẹn đăng TikTok";
+ $("dContent").innerHTML=`<form class="sched" id="schF"><p style="margin:0"><b>${esc(it.st.title)}</b></p><label>Thời gian đăng<br><input type="datetime-local" id="schW" value="${loc}" required></label>
+ <label>Cách đăng<br><select id="schM"><option value="tay" selected>Anh tự đăng bằng app TikTok</option></select></label>
+ <p class="muted" style="margin:0">Gợi ý giờ vàng: 11:30–12:30 hoặc 19:30–21:00. TikTok cho tối đa 15 bài mỗi ngày.</p>
+ <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" type="submit">Lưu lịch đăng</button><button class="btn ghost" type="button" id="schC">Huỷ</button></div></form>`;
+ $("dlg").showModal();$("schC").onclick=()=>$("dlg").close();
+ $("schF").onsubmit=async e=>{e.preventDefault();const w=new Date($("schW").value);if(isNaN(w)||w<Date.now())return toast("Anh chọn thời gian trong tương lai nhé");
+  try{await db.doc("posts/"+key).set({when:w.toISOString(),mode:$("schM").value,state:"cho",at:Date.now()});$("dlg").close();toast("Đã thêm vào lịch đăng")}catch(err){toast("Lưu chưa được")}}}
+$("dClose").onclick=()=>$("dlg").close();
+document.addEventListener("click",async e=>{const t=e.target.closest("[data-open],[data-dec],[data-sch],[data-undo],[data-unpost],[data-posted],[data-dl],[data-resave],[data-ttnow]");if(!t)return;
+ if(t.dataset.open)return openStory(t.dataset.open);
+ if(t.dataset.dl)return downloadZip(t.dataset.dl,t);
+ if(t.dataset.sch)return openSched(t.dataset.sch);
+ if(!db)return toast("Chưa kết nối được dữ liệu");
+ try{if(t.dataset.dec){const[b,k]=t.dataset.dec.split(/_(?=\d+$)/);await db.doc("decisions/"+t.dataset.dec).set({state:t.dataset.v,batch:b,k:+k,at:Date.now()});if($("dlg").open)$("dlg").close();if(t.dataset.v==="duyet"){const ok=wakeClaude("Duyệt bài "+t.dataset.dec+": gửi vào Hộp thư TikTok ngay");toast(ok?"Đã duyệt. Bài đang gửi vào Hộp thư TikTok, khoảng 1–2 phút":"Đã duyệt. Chưa gọi được ngay, bài sẽ vào Hộp thư TikTok trong vòng 1 giờ")}else toast("Đã bỏ bài")}
+  else if(t.dataset.ttnow){const ok=wakeClaude("Gửi Hộp thư TikTok ngay bài "+t.dataset.ttnow);toast(ok?"Đang gửi vào Hộp thư TikTok, khoảng 1–2 phút":"Chưa gọi được, bài sẽ gửi trong vòng 1 giờ")}
+  else if(t.dataset.undo){await db.doc("decisions/"+t.dataset.undo).delete();toast("Đã đưa bài về Chờ duyệt")}
+  else if(t.dataset.posted){const p=posts[t.dataset.posted]||{};await db.doc("posts/"+t.dataset.posted).set({...p,state:"da",doneAt:Date.now()});toast("Đã đánh dấu đăng xong")}
+  else if(t.dataset.resave){await db.doc("resave/"+t.dataset.resave).set({at:Date.now()});toast("Đã ghi yêu cầu, bài sẽ được lưu lại vào Desktop\\BanTin trong vòng 1 giờ")}
+  else if(t.dataset.unpost){await db.doc("posts/"+t.dataset.unpost).delete();toast("Đã huỷ hẹn đăng")}}catch(err){toast("Chưa lưu được, anh thử lại")}});
+// ---- tải zip
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function makeZip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+ for(const f of files){const name=enc.encode(f.name),d=f.data,crc=crc32(d);
+  const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint32(14,crc,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,name.length,true);
+  parts.push(new Uint8Array(h.buffer),name,d);
+  const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint32(16,crc,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,name.length,true);c.setUint32(42,off,true);
+  cen.push(new Uint8Array(c.buffer),name);off+=30+name.length+d.length}
+ const cs=cen.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+ const all=[...parts,...cen,new Uint8Array(e.buffer)],out=new Uint8Array(all.reduce((a,b)=>a+b.length,0));let p=0;for(const a of all){out.set(a,p);p+=a.length}return out}
+async function downloadZip(key,btn){const sv=saved[key];if(!dl||!sv||!sv.files)return toast("Chưa tải được bài này");
+ const folder=sv.folder||key;btn.disabled=true;const old=btn.textContent;btn.textContent="Đang chuẩn bị…";
+ try{const files=[];for(const f of sv.files){const r=await fetch(new URL(AS(f),location.href));if(!r.ok)throw new Error(f);files.push({name:folder+"/"+f.split("/").pop(),data:new Uint8Array(await r.arrayBuffer())})}
+  const zip=makeZip(files),fn=(sv.zip||key)+".zip";
+  try{await dl.save({filename:fn,data:new Blob([zip],{type:"application/zip"})})}catch(e1){if(e1&&/declin|cancel|denied|abort/i.test(String(e1.code||e1.message||e1)))throw e1;await dl.save({filename:fn,data:zip})}
+  toast("Đã tải "+fn+". Anh giải nén ra là có đủ ảnh và caption")}
+ catch(err){toast(/declin|cancel|denied|abort/i.test(String(err&&(err.code||err.message)))?"Anh đã huỷ tải":"Chưa tải được, anh thử lại")}
+ finally{btn.disabled=false;btn.textContent=old}}
+
+// ---- Đăng TikTok ảnh cuộn (miễn phí, anh tự đăng trong app)
+let nhac=null;
+const songs=(it,sv)=>{const k=it.st.channel;const own=sv&&sv.nhac;if(own&&own.length)return own;return (nhac&&nhac[k])||[]};
+const musLine=(it,sv)=>{const L=songs(it,sv);return L.length?`<div class="musl"><b>🎵 Nhạc gợi ý (đang hot):</b> ${L.map(m=>`<span>${esc(m.t||m)}</span>`).join("")}<small>Trong app: Thêm âm thanh → gõ tên bài → chọn</small></div>`:""};
+const MUS={bds:["piano sang trọng","nhạc không lời nhẹ nhàng","luxury piano"],phongthuy:["nhạc thiền","sáo trúc","nhạc Tết không lời"],oto:["luxury car","deep house","phonk nhẹ"]};
+const capOf=it=>[(it.st.caption||"").trim(),(it.st.hashtags||[]).join(" ")].filter(Boolean).join("\n\n");
+const pngs=sv=>(sv.files||[]).filter(f=>/\.(png|jpe?g)$/i.test(f));
+const ttPanel=(it,sv)=>`<div class="ttp" id="ttp-${esc(it.key)}" hidden><ol>
+<li><b>Lưu ảnh vào điện thoại.</b> Bấm nút dưới (lưu cả bộ). Nếu máy không lưu được, anh chạm giữ từng ảnh, chọn “Lưu ảnh”.<div class="shots">${pngs(sv).map(f=>`<img alt="Trang ${esc(f.slice(-6,-4))}" src="${esc(AS(f))}" onerror="imgFix(this)" decoding="async">`).join("")}</div><button class="btn primary" data-saveimg="${esc(it.key)}">Lưu ${pngs(sv).length} ảnh</button></li>
+<li><b>Chép caption.</b><textarea readonly id="cap-${esc(it.key)}">${esc(capOf(it))}</textarea><button class="btn primary" data-copy="${esc(it.key)}">Chép caption</button></li>
+<li><b>Mở TikTok:</b> bấm dấu +, chọn “Tải lên”, chọn các ảnh theo đúng thứ tự trang 1 → ${pngs(sv).length}, bấm Tiếp.</li>
+<li><b>Thêm nhạc:</b> bấm “Thêm âm thanh” và chọn bài anh thích.</li>
+<li><b>Dán caption</b> vào ô mô tả, kiểm tra đúng nick ${esc(CHN[it.st.channel]||"")}, rồi bấm Đăng.</li></ol></div>`;
+async function saveImgs(key,btn){const sv=saved[key];const fs=pngs(sv||{});if(!fs.length)return;btn.disabled=true;const old=btn.textContent;btn.textContent="Đang chuẩn bị…";
+ try{const files=[];for(const f of fs){const r=await fetch(new URL(AS(f),location.href));if(!r.ok)throw new Error(f);files.push(new File([await r.blob()],(sv.folder||key)+"-"+f.split("/").pop(),{type:/\.png$/i.test(f)?"image/png":"image/jpeg"}))}
+  let ok=false;try{if(navigator.canShare&&navigator.canShare({files})){await navigator.share({files});ok=true}}catch(e){if(e&&e.name==="AbortError"){toast("Anh đã huỷ");return}}
+  if(!ok&&dl){for(const f of files){await dl.save({filename:f.name,data:f})}ok=true}
+  toast(ok?"Đã lưu ảnh. Anh mở TikTok để đăng":"Máy chưa lưu được, anh chạm giữ từng ảnh để lưu")}
+ catch(err){toast(/declin|cancel|denied|abort/i.test(String(err&&(err.code||err.message||err.name)))?"Anh đã huỷ":"Chưa lưu được, anh chạm giữ từng ảnh để lưu")}
+ finally{btn.disabled=false;btn.textContent=old}}
+async function copyCap(key){const ta=document.getElementById("cap-"+key);if(!ta)return;
+ try{await navigator.clipboard.writeText(ta.value);toast("Đã chép caption")}catch(e){ta.focus();ta.select();try{document.execCommand("copy");toast("Đã chép caption")}catch(e2){toast("Anh chạm giữ ô chữ để chép")}}}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-ttp],[data-saveimg],[data-copy]");if(!t)return;
+ if(t.dataset.ttp){const p=document.getElementById("ttp-"+t.dataset.ttp);if(p){p.hidden=!p.hidden;if(!p.hidden)p.scrollIntoView({behavior:"smooth",block:"nearest"})}}
+ if(t.dataset.saveimg)saveImgs(t.dataset.saveimg,t);
+ if(t.dataset.copy)copyCap(t.dataset.copy)});
+function wakeClaude(txt){if(!cm||!scanAnchor)return false;try{cm.sendToClaude({anchor:scanAnchor,text:txt.slice(0,900)});return true}catch(e){return false}}
+// ---- tabs
+document.querySelector(".tabbar").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;document.querySelectorAll(".tabbar button").forEach(x=>x.setAttribute("aria-selected",x===b));document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+b.dataset.t));fitThumbs()};
+const all=()=>{renderWait();renderDone();renderTT()};
+renderScan();all();
+(async()=>{if(window.claude)claude.use("comments").then(async x=>{cm=x;if(cm){try{scanAnchor=await cm.anchorFor($("startScan"))}catch(e){}}}).catch(()=>{});if(window.claude)claude.use("downloads").then(x=>{dl=x;all()}).catch(()=>{});db=window.claude?await claude.use("db"):null;if(!db){$("gWait").innerHTML=`<div class="empty" style="grid-column:1/-1">Trang cần đăng nhập Claude để xem bài.</div>`;return}
+ const on=(c,f)=>db.collection(c).onSnapshot(s=>{f(s.docs);all()},()=>{});
+ on("batches",d=>{batches=d.map(x=>({id:x.id,...x.data()})).sort((a,b)=>a.id<b.id?1:-1)});
+ on("stories",d=>{over={};d.forEach(x=>over[x.id]=x.data())});
+ on("imgs",d=>{imgs={};d.forEach(x=>imgs[x.id]=x.data())});
+ on("caps",d=>{caps={};d.forEach(x=>caps[x.id]=x.data())});
+ on("decisions",d=>{dec={};d.forEach(x=>dec[x.id]=x.data())});
+ on("saved",d=>{saved={};d.forEach(x=>saved[x.id]=x.data())});
+ on("resave",d=>{resave={};d.forEach(x=>resave[x.id]=x.data())});
+ on("posts",d=>{posts={};d.forEach(x=>posts[x.id]=x.data())});
+ on("settings",d=>{d.forEach(x=>{if(x.id==="tiktok")tiktok=x.data();if(x.id==="nhac")nhac=x.data();if(x.id==="default"&&!pick._loaded){const v=x.data();pick._loaded=1;for(const c of CHS){const f=(v.channels||[]).find(y=>y.id===c.id);pick[c.id]=f?{on:true,n:f.n||2,t:f.topics||[],kw:f.keyword||""}:{...pick[c.id],on:false}}renderScan()}})});
+ db.collection("requests").onSnapshot(s=>{reqs=s.docs.map(x=>x.data()).sort((a,b)=>b.at-a.at);renderReqs()},()=>{});
+})();
+}
+</script></body></html>

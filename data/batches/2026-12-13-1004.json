@@ -1,0 +1,350 @@
+{
+ "id": "2026-12-13-1004",
+ "label": "Quét tay 10:04 13/12",
+ "date": "13/12/2026",
+ "stories": [
+  {
+   "id": "bds-vaynha-codinh-dainhat",
+   "channel": "bds",
+   "title": "Vay mua nhà tháng 12: gói nào giữ lãi cố định lâu nhất?",
+   "caption": "Vay mua nhà tháng 12: có gói giữ lãi 6,5% suốt 5 năm 🏦\nỞ VietinBank, giữ lãi cố định 36 tháng thì lãi 7,3%; nhiều gói khác chỉ giữ 12 tháng rồi thả nổi. Lướt xem từng gói (theo báo 13/12, tham khảo).\nAnh chị chọn lãi thấp ngắn hạn (A) hay cố định lâu (B)? Comment A hoặc B.",
+   "hashtags": [
+    "#vaymuanha",
+    "#laisuat",
+    "#batdongsan",
+    "#muanha",
+    "#taichinh"
+   ],
+   "sources": [
+    [
+     "Dân Việt 13/12/2026",
+     "https://danviet.vn/vay-mua-nha-thang-12-2026-ngan-hang-nao-dang-dua-ra-lai-suat-thap-nhat-d1480656.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Vay mua nhà: gói nào <em>cố định lâu nhất</em>?",
+     "lead": "Lãi ưu đãi thấp thường chỉ giữ 12 tháng.",
+     "v": "Vay mua nhà cuối năm, điều cần xem không chỉ là lãi thấp mà còn là giữ được bao lâu. Lướt tiếp nhé.",
+     "q": "luxury house keys",
+     "img": "img/2026-12-13-1004__bds-vaynha-codinh-dainhat-3.jpg",
+     "credit": "Firmbee / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bookkeeping-accounting-taxes-615384/"
+    },
+    {
+     "tag": "Cố định 5 năm",
+     "big": "6,5%",
+     "bigl": "Agribank, khách dưới 35 tuổi",
+     "h": "Giữ lãi <em>5 năm đầu</em>",
+     "li": [
+      [
+       "Sau 5 năm:",
+       "7,5%/năm trong 10 năm tiếp theo"
+      ],
+      [
+       "Khoản vay thường:",
+       "từ 7,8%/năm"
+      ]
+     ],
+     "hook": "Còn ngân hàng nào?",
+     "v": "Agribank có gói 6 phẩy 5 phần trăm cố định 5 năm đầu cho khách dưới 35 tuổi, sau đó 7 phẩy 5 phần trăm trong 10 năm tiếp theo.",
+     "q": "modern bank building",
+     "img": "img/2026-12-13-1004__bds-vaynha-codinh-dainhat-4.jpg",
+     "credit": "cskkkk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/city-sunset-seoul-buildings-7241725/"
+    },
+    {
+     "tag": "Chọn kỳ hạn",
+     "h": "VietinBank: <em>giữ càng lâu</em>, lãi càng cao",
+     "spec": [
+      [
+       "5,8%",
+       "cố định 12 tháng"
+      ],
+      [
+       "6,5%",
+       "cố định 24 tháng"
+      ],
+      [
+       "7,3%",
+       "cố định 36 tháng"
+      ]
+     ],
+     "hook": "Gói 12 tháng thì sao?",
+     "v": "VietinBank: cố định 12 tháng 5 phẩy 8 phần trăm, 24 tháng 6 phẩy 5, 36 tháng 7 phẩy 3 phần trăm.",
+     "q": "calculator documents desk",
+     "img": "img/2026-12-12-2250__bds-hlx-tangvon-528k-2.jpg",
+     "credit": "rauschenberger / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sunset-cranes-construction-site-4034688/"
+    },
+    {
+     "tag": "Kỳ ngắn",
+     "h": "Nhiều gói chỉ giữ <em>12 tháng</em>",
+     "li": [
+      [
+       "SeABank:",
+       "khoảng 6,5%, sau đó thả nổi biên độ 3,35%"
+      ],
+      [
+       "ACB:",
+       "8,3% kỳ 12 tháng, 8,8% kỳ 24 tháng"
+      ]
+     ],
+     "hook": "Nhóm lãi cao?",
+     "v": "SeABank khoảng 6 phẩy 5 phần trăm trong 12 tháng, sau đó thả nổi cộng biên độ khoảng 3 phẩy 35. ACB 8 phẩy 3 phần trăm kỳ 12 tháng, 8 phẩy 8 kỳ 24 tháng.",
+     "q": "city apartment skyline evening",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-1.jpg",
+     "credit": "jeanvdmeulen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dining-room-living-room-modern-3108037/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Hết ưu đãi là <em>thả nổi</em>",
+     "li": [
+      [
+       "Nên hỏi:",
+       "lãi sau ưu đãi, phí trả trước hạn"
+      ],
+      [
+       "Lưu ý:",
+       "số liệu theo báo, tham khảo"
+      ]
+     ],
+     "v": "Ưu đãi thường chỉ 12 đến 36 tháng, sau đó thả nổi. Anh chị hỏi kỹ lãi sau ưu đãi và phí trả trước hạn. Theo dõi kênh để cập nhật lãi vay mỗi tháng.",
+     "q": "luxury villa twilight",
+     "img": "img/2026-12-12-0947__bds-thuake-tangcho-12600m2-5.jpg",
+     "credit": "safary248 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-luxury-exterior-twilight-10488110/"
+    }
+   ]
+  },
+  {
+   "id": "pt-beca-phongkhach",
+   "channel": "phongthuy",
+   "title": "Bể cá trong nhà: 4 điều người xưa hay dặn",
+   "caption": "Bể cá trong nhà: 4 điều người xưa dặn để giữ tài lộc 🐟\nVị trí, kích thước, số cá và chuyện có nên đậy nắp. Lướt xem từng điều (văn hoá dân gian, tham khảo).\nNhà anh chị có nuôi cá không? Lưu lại khi bày trí phòng khách.",
+   "hashtags": [
+    "#phongthuy",
+    "#becacanh",
+    "#phongkhach",
+    "#tailoc",
+    "#bietthu"
+   ],
+   "sources": [
+    [
+     "CafeF 02/12/2026",
+     "https://cafef.vn/loi-khuyen-cho-gia-dinh-de-be-ca-trong-phong-khach-188261202060545526.chn"
+    ],
+    [
+     "Tin nhanh chứng khoán",
+     "https://www.tinnhanhchungkhoan.vn/be-ca-trong-phong-thuy-post184392.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Bể cá trong nhà: <em>4 điều</em> người xưa dặn",
+     "lead": "Theo quan niệm xưa, nước gắn với tài vận.",
+     "v": "Người xưa quan niệm nước gắn với tài vận, nên bể cá trong nhà có vài điều cần để ý. Lướt tiếp nhé.",
+     "q": "aquarium living room",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-4.jpg",
+     "credit": "ClickerHappy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/underwater-aquarium-fish-goldfish-3154726/"
+    },
+    {
+     "tag": "Điều 1",
+     "h": "Đặt nơi <em>thoáng, đủ sáng</em>",
+     "li": [
+      [
+       "Nên:",
+       "góc phòng khách, khoảng tường trống"
+      ],
+      [
+       "Tránh:",
+       "nắng chiếu trực tiếp, sát loa, tivi"
+      ]
+     ],
+     "hook": "Bể to có tốt hơn?",
+     "v": "Bể cá nên đặt nơi thoáng, đủ sáng như góc phòng khách. Tránh nắng chiếu lâu, tránh sát loa, tivi và lối đi chật.",
+     "q": "aquarium fish tank home",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-2.jpg",
+     "credit": "Aqe / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/fish-platy-aquarium-underwater-4718919/"
+    },
+    {
+     "tag": "Điều 2",
+     "h": "Bể <em>vừa với phòng</em>, đừng quá lớn",
+     "li": [
+      [
+       "Lý do:",
+       "Thuỷ quá vượng thì mất cân bằng"
+      ],
+      [
+       "Nên:",
+       "chọn bể hợp tỷ lệ nội thất"
+      ]
+     ],
+     "hook": "Nuôi bao nhiêu con?",
+     "v": "Không nên chọn bể quá lớn so với phòng. Quan niệm xưa cho rằng Thuỷ quá vượng làm không gian mất cân bằng.",
+     "q": "fish tank interior design",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-3.jpg",
+     "credit": "joshuaclifford123 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/aquarium-fish-pet-betta-5650174/"
+    },
+    {
+     "tag": "Điều 3",
+     "h": "Số cá hay chọn: <em>3, 6, 8, 11</em>",
+     "li": [
+      [
+       "Cùng một màu:",
+       "nuôi 3, 6, 8 hoặc 11 con"
+      ],
+      [
+       "Màu hay chọn:",
+       "đen, vàng, trắng"
+      ]
+     ],
+     "hook": "Có nên đậy nắp?",
+     "v": "Nuôi cùng một màu, người ta hay chọn 3, 6, 8 hoặc 11 con. Cá đen, vàng, trắng được nhiều người ưa chuộng.",
+     "q": "goldfish aquarium",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-1.jpg",
+     "credit": "jeanvdmeulen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dining-room-living-room-modern-3108037/"
+    },
+    {
+     "tag": "Điều 4",
+     "h": "<em>Không đậy kín</em> nắp bể",
+     "li": [
+      [
+       "Quan niệm:",
+       "để nước thoáng, lộ ra"
+      ],
+      [
+       "Lưu ý:",
+       "văn hoá dân gian, tham khảo"
+      ]
+     ],
+     "v": "Quan niệm xưa khuyên không đậy kín nắp bể để nước được thoáng. Đây là văn hoá dân gian, chỉ để tham khảo. Theo dõi kênh để xem thêm cách bày trí nhà.",
+     "q": "aquarium plants water",
+     "img": "img/2026-12-13-1004__pt-beca-phongkhach-5.jpg",
+     "credit": "solaymanhaider / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/abstract-aquarium-aquatic-5214770/"
+    }
+   ]
+  },
+  {
+   "id": "pt-nha-huong-song-bien",
+   "channel": "phongthuy",
+   "title": "Nhà nhìn ra sông, biển: điều tốt và 3 điều cần tránh",
+   "caption": "Nhà nhìn ra sông, biển: 1 điều tốt và 3 điều người xưa dặn tránh 🌊\nVì sao nhà view nước thường đắt hơn, và thế nước nào bị coi là xấu. Lướt xem (văn hoá dân gian, tham khảo).\nAnh chị thích nhà view biển hay view núi? Lưu lại khi chọn đất.",
+   "hashtags": [
+    "#phongthuy",
+    "#nhaviewbien",
+    "#bietthu",
+    "#chondat",
+    "#halong"
+   ],
+   "sources": [
+    [
+     "VnExpress",
+     "https://vnexpress.net/nha-huong-song-2935464.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Mở đầu",
+     "h": "Nhà nhìn ra <em>sông, biển</em>: tốt hay xấu?",
+     "lead": "Nhà view nước thường có giá cao hơn.",
+     "v": "Nhà nhìn ra sông, biển thường có giá cao hơn. Người xưa xem thế nước thế nào? Lướt tiếp nhé.",
+     "q": "Halong Bay Vietnam",
+     "img": "img/2026-12-13-1004__pt-nha-huong-song-bien-1.jpg",
+     "credit": "ThinhLa / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/h%E1%BA%A1-long-v%E1%BB%8Bnh-h%E1%BA%A1-long-vietnam-halong-4364342/"
+    },
+    {
+     "tag": "Điều tốt",
+     "h": "Nước trước nhà là <em>minh đường</em>",
+     "li": [
+      [
+       "Quan niệm:",
+       "đón sáng, đón sinh khí"
+      ],
+      [
+       "Thế đẹp:",
+       "núi tròn, nước uốn quanh"
+      ]
+     ],
+     "hook": "Thế nước nào xấu?",
+     "v": "Sông, nước trước nhà được xem là minh đường tốt, thoáng, đón sáng và sinh khí. Thế đẹp là núi tròn, nước uốn lượn quanh.",
+     "q": "river bend landscape",
+     "img": "img/2026-12-12-2250__bds-hlx-tangvon-528k-5.jpg",
+     "credit": "phongnguyenhuy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/water-panoramic-nature-reflection-3265036/"
+    },
+    {
+     "tag": "Tránh 1",
+     "h": "Nước <em>chảy xiết, thẳng</em> hay quẹo gấp",
+     "li": [
+      [
+       "Quan niệm:",
+       "dòng thẳng, xiết bị xem là thế xấu"
+      ],
+      [
+       "Nên:",
+       "chọn dòng nước hiền, uốn lượn"
+      ]
+     ],
+     "hook": "Còn nền đất?",
+     "v": "Nhà sát sông lớn, nước chảy xiết, dòng thẳng hay khúc quẹo gấp bị người xưa xem là thế xấu.",
+     "q": "river rapids",
+     "img": "img/2026-12-13-1004__pt-nha-huong-song-bien-3.jpg",
+     "credit": "15079075 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mckenzie-river-central-oregon-forest-5129717/"
+    },
+    {
+     "tag": "Tránh 2 · 3",
+     "h": "Nền <em>kém vững</em>, dễ <em>ngập</em>",
+     "li": [
+      [
+       "Nền đất:",
+       "ven sông dễ lún, xói lở"
+      ],
+      [
+       "Nước lên:",
+       "triều cường, ngập lụt"
+      ]
+     ],
+     "hook": "Khắc phục thế nào?",
+     "v": "Đất ven sông thường kém vững hơn đất gò đồi, dễ xói lở, ngập khi triều cường.",
+     "q": "riverside house",
+     "img": "img/2026-12-13-1004__pt-nha-huong-song-bien-4.jpg",
+     "credit": "12019 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dinant-houses-waterfront-river-2220459/"
+    },
+    {
+     "tag": "Cách làm",
+     "h": "Lùi nhà, <em>tôn nền</em>, trồng cây",
+     "li": [
+      [
+       "Xây:",
+       "khảo sát nền, móng chắc, kè bờ"
+      ],
+      [
+       "Lưu ý:",
+       "văn hoá dân gian, tham khảo"
+      ]
+     ],
+     "v": "Nên khảo sát nền, làm móng chắc, tôn nền, lùi nhà khỏi mép nước và trồng cây chắn gió. Đây là văn hoá dân gian, chỉ để tham khảo. Theo dõi kênh để xem thêm khi chọn đất.",
+     "q": "luxury villa garden trees",
+     "img": "img/2026-12-13-1004__pt-nha-huong-song-bien-5.jpg",
+     "credit": "cstekelenburg / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pool-garden-tree-green-nature-958429/"
+    }
+   ]
+  }
+ ]
+}

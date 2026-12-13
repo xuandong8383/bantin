@@ -1,6 +1,27 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kết nối TikTok</title></head>
-<body style="font:18px/1.6 Arial;max-width:640px;margin:40px auto;padding:0 16px">
-<h1>Đã kết nối</h1><p>Anh bấm nút dưới để chép mã, rồi dán vào chat cho Claude.</p>
-<textarea id="c" readonly style="width:100%;height:120px;font:15px monospace"></textarea>
-<button onclick="c.select();navigator.clipboard.writeText(c.value)" style="font-size:18px;padding:10px 18px">Chép mã</button>
-<script>const p=new URLSearchParams(location.search);c.value=p.get("code")?("code="+p.get("code")+"&state="+(p.get("state")||"")):("Lỗi: "+(p.get("error_description")||p.get("error")||"không có mã"))</script></body></html>
+<body style="font:18px/1.6 Arial,sans-serif;max-width:640px;margin:40px auto;padding:0 16px">
+<h1 id="h">Đang nối nick…</h1><p id="m">Anh chờ khoảng 30 giây.</p>
+<p><a href="app/" style="display:inline-block;background:#8B1A2B;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700">Về trang tool</a></p>
+<details id="d" style="margin-top:24px"><summary>Mã dự phòng</summary><textarea id="c" readonly style="width:100%;height:100px;font:14px monospace"></textarea></details>
+<script>
+const p=new URLSearchParams(location.search),code=p.get("code"),st=p.get("state")||"",PAT=localStorage.getItem("bt_pat");
+const N={bds:"Tin tức BĐS",phongthuy:"Phong thuỷ",oto:"Ô tô"};
+c.value=code?("code="+code+"&state="+st):("Lỗi: "+(p.get("error_description")||p.get("error")||"không có mã"));
+const say=(a,b)=>{h.textContent=a;m.textContent=b};
+(async()=>{
+ if(!code)return say("Chưa nối được","TikTok báo: "+(p.get("error_description")||p.get("error")||"không có mã")+". Anh về trang tool bấm Nối lại.");
+ if(!N[st])return say("Thiếu thông tin kênh","Anh về trang tool, bấm Nối nick ở đúng kênh.");
+ if(!PAT)return say("Chưa có khoá GitHub","Anh mở trang tool, tab Cài đặt, lưu khoá GitHub trước rồi bấm Nối nick lại.");
+ const H={Accept:"application/vnd.github+json",Authorization:"Bearer "+PAT};
+ const A="https://api.github.com/repos/xuandong8383/bantin";
+ const t0=Date.now();
+ const r=await fetch(A+"/actions/workflows/noi.yml/dispatches",{method:"POST",headers:H,body:JSON.stringify({ref:"main",inputs:{kenh:st,code}})});
+ if(!r.ok)return say("Chưa gửi được","GitHub báo lỗi "+r.status+". Anh thử bấm Nối nick lại.");
+ say("Đang nối nick kênh "+N[st]+"…","Khoảng 30–60 giây. Có thể đóng trang này.");
+ for(let i=0;i<30;i++){await new Promise(x=>setTimeout(x,6000));
+  try{const j=await (await fetch(A+"/contents/data/nick/"+st+".json?ref=main",{headers:H,cache:"no-store"})).json();
+   const v=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,"")))));
+   if(v.at>t0-60000){if(v.ok)return say("Đã nối: "+(v.name||"nick TikTok"),"Kênh "+N[st]+" sẽ nhận bài vào nick này. Nếu sai nick, anh đăng xuất TikTok trên trình duyệt, đăng nhập đúng nick rồi bấm Nối lại.");
+    return say("Chưa nối được",v.err||"lỗi")}}catch(e){}}
+ say("Vẫn đang chờ","Anh về trang tool, mục Cài đặt sẽ hiện tên nick khi xong.")})();
+</script></body></html>
