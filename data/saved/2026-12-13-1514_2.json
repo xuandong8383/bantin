@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797164105079,
+ "state": "xong",
+ "step": "",
+ "at": 1797164453636,
  "files": [
   "anh/2026-12-13-1514/tin-2-bds/slide-01-2b0e7f.jpg",
   "anh/2026-12-13-1514/tin-2-bds/slide-02-da3fa2.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1514/tin-2-bds/caption.txt",
   "anh/2026-12-13-1514/tin-2-bds/nguon.txt"
  ],
- "caption": "BĐS chiếm 25,6% tổng dư nợ, WB cảnh báo bài toán dòng tiền 📊\nLướt xem biến động thị trường và chiến lược giữ vốn (theo báo 13/12, tham khảo).\nAnh chị có đang ưu tiên giữ tiền mặt giai đoạn này? Comment CÓ hoặc KHÔNG.\n\n#batdongsan #dongtien #taichinh #doanhnhan #secondhome"
+ "caption": "BĐS chiếm 25,6% tổng dư nợ, WB cảnh báo bài toán dòng tiền 📊\nLướt xem biến động thị trường và chiến lược giữ vốn (theo báo 13/12, tham khảo).\nAnh chị có đang ưu tiên giữ tiền mặt giai đoạn này? Comment CÓ hoặc KHÔNG.\n\n#batdongsan #dongtien #taichinh #doanhnhan #secondhome",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7718762281513027590",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
