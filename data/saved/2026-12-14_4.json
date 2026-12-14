@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797262115456,
+ "state": "xong",
+ "step": "",
+ "at": 1797262180920,
  "files": [
   "anh/2026-12-14/tin-4-phongthuy/slide-01-d76088.jpg",
   "anh/2026-12-14/tin-4-phongthuy/slide-02-72e0dd.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-14/tin-4-phongthuy/caption.txt",
   "anh/2026-12-14/tin-4-phongthuy/nguon.txt"
  ],
- "caption": "Bố trí phòng thờ biệt thự: 4 điều người xưa dặn để tụ phúc an gia 🙏\nLướt xem vị trí tầng, hướng bàn thờ và cách đón ánh sáng (tham khảo).\nLưu lại để hoàn thiện tổ ấm trang nghiêm.\n\n#phongthuy #phongtho #thietkenoithat #bietthu #nhadep"
+ "caption": "Bố trí phòng thờ biệt thự: 4 điều người xưa dặn để tụ phúc an gia 🙏\nLướt xem vị trí tầng, hướng bàn thờ và cách đón ánh sáng (tham khảo).\nLưu lại để hoàn thiện tổ ấm trang nghiêm.\n\n#phongthuy #phongtho #thietkenoithat #bietthu #nhadep",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719182030663059463",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
