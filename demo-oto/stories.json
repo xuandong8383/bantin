@@ -2,108 +2,17 @@
  "date": "14/12/2026",
  "stories": [
   {
-   "id": "porsche-cayenne-xang-hay-dien",
+   "id": "suv-nhat-bon-ty-quyen-luc-ngam",
    "channel": "oto",
-   "angle": "So sánh tầm tiền & gu",
-   "title": "Mua Porsche bạc tỷ: chọn máy xăng hay xe điện?",
-   "cta": "Anh chị chuộng tiếng gầm máy xăng hay sự êm ái của xe điện?",
-   "caption": "Porsche Cayenne: cùng tầm tiền, anh chị chọn xăng hay điện? 🏎️\nLướt xem 3 điều quyết định gu chọn xe của người kỹ tính.\nAnh chị chuộng tiếng gầm máy xăng hay sự êm ái của xe điện?",
+   "angle": "Tâm lý & vị thế người giàu",
+   "title": "SUV cỡ lớn Nhật tầm bốn tỷ: Vị thế ngầm của người kín tiếng",
+   "cta": "Giữa thương hiệu quen và gu riêng, anh chị sẽ chọn chiếc SUV nào?",
+   "caption": "SUV cỡ lớn bốn tỷ rưỡi: vị thế ngầm của người kín tiếng 🚙\nLướt xem 3 điều người có tiền cân nhắc khi chọn xe.\nGiữa thương hiệu quen và gu riêng, anh chị sẽ chọn chiếc SUV nào?",
    "hashtags": [
     "#xesang",
-    "#porschecayenne",
-    "#suvthethao",
-    "#doanhnhan"
-   ],
-   "sources": [
-    [
-     "Thanh Niên 12/12/2026",
-     "https://thanhnien.vn/porsche-cayenne-3-he-truyen-dong-3-lua-chon-cho-nguoi-me-suv-the-thao-185261212112222033.htm"
-    ]
-   ],
-   "slides": [
-    {
-     "style": "cover",
-     "h": "Mua Porsche bạc tỷ: <em>chọn xăng hay điện</em>?",
-     "lead": "Cùng một tầm tiền, gu chọn xe nói lên lối sống.",
-     "v": "Cùng một tầm tiền cho chiếc Porsche, người chọn máy xăng và người chọn xe điện có phong cách sống rất khác nhau.",
-     "anh": "Porsche Cayenne sang trọng đỗ trước biệt thự hiện đại, góc chụp ngang sắc nét",
-     "q": "luxury suv villa driveway",
-     "tag": "Tầm tiền & gu",
-     "img": "img/demo-oto__porsche-cayenne-xang-hay-dien-1.jpg",
-     "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/house-garage-driveway-architecture-1867187/"
-    },
-    {
-     "tag": "Gu máy xăng",
-     "h": "Tiếng động cơ là <em>cảm xúc không thể số hóa</em>",
-     "lead": "Chân ga phản hồi cơ học và sự tự do trên những hành trình xa không lo sạc.",
-     "hook": "Còn người chọn điện?",
-     "v": "Máy xăng vẫn giữ chân người thích cảm xúc cơ học thuần túy, cùng sự tự do trên những chặng đường dài mà không bận tâm tìm trạm sạc.",
-     "anh": "Cận cảnh khoang lái Porsche bọc da cao cấp với vô lăng và đồng hồ thể thao",
-     "q": "luxury car cockpit leather",
-     "img": "img/demo-oto__porsche-cayenne-xang-hay-dien-2.jpg",
-     "credit": "VariousPhotography / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-interior-vehicle-auto-1744903/"
-    },
-    {
-     "tag": "Gu xe điện",
-     "h": "Sự êm ái và <em>công nghệ cho người đi trước</em>",
-     "lead": "Tăng tốc tức thì, tĩnh lặng trong đô thị và thói quen cắm sạc tại garage nhà.",
-     "hook": "Lựa chọn ở giữa thì sao?",
-     "v": "Xe điện mang lại sự tĩnh lặng tuyệt đối khi dạo phố và cảm giác công nghệ mới, phù hợp người có garage riêng tại nhà.",
-     "anh": "Xe SUV cao cấp màu đen đang cắm sạc trong garage biệt thự sang trọng",
-     "q": "electric car charging home garage",
-     "img": "img/demo-oto__porsche-cayenne-xang-hay-dien-3.jpg",
-     "credit": "AKrebs60 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/charging-station-e-mobility-5212924/"
-    },
-    {
-     "tag": "Giải pháp lai",
-     "h": "Bản hybrid: <em>dung hòa giữa hai thế giới</em>",
-     "li": [
-      [
-       "Trong phố:",
-       "chạy điện êm ái, yên tĩnh mỗi sáng"
-      ],
-      [
-       "Đường dài:",
-       "động cơ xăng tiếp sức, không âu lo"
-      ]
-     ],
-     "hook": "Rốt cuộc xe nói lên điều gì?",
-     "v": "Phiên bản hybrid là nước đi thực tế: vừa êm ái đi phố mỗi ngày, vừa đủ yên tâm cho những chuyến công tác xa đột xuất.",
-     "anh": "Chiếc SUV thể thao cao cấp lướt trên cung đường ven biển lúc hoàng hôn",
-     "q": "luxury suv coastal drive",
-     "img": "img/demo-oto__porsche-cayenne-xang-hay-dien-4.jpg",
-     "credit": "jwvein / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/the-vehicle-suv-mud-help-car-8534622/"
-    },
-    {
-     "tag": "Góc nhìn",
-     "h": "Xe sang là <em>phục vụ lối sống</em> của riêng mình",
-     "lead": "Anh chị chuộng tiếng gầm máy xăng hay sự êm ái của xe điện?",
-     "v": "Ở tầm xe này, công nghệ nào không quan trọng bằng việc chiếc xe khớp với nhịp sống của anh chị.",
-     "anh": "Doanh nhân đứng bên cạnh chiếc SUV cao cấp trước cổng khu biệt thự",
-     "q": "businessman luxury car modern villa",
-     "img": "img/demo-oto__porsche-cayenne-xang-hay-dien-5.jpg",
-     "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-chrysler-automobile-automotive-1851299/"
-    }
-   ],
-   "_tin_goc": "Porsche Cayenne: 3 hệ truyền động, 3 lựa chọn cho người mê SUV thể thao",
-   "_loi": []
-  },
-  {
-   "id": "suv-nhat-bon-ty-ruoi",
-   "channel": "oto",
-   "angle": "So sánh tầm tiền & gu",
-   "title": "Bốn tỷ rưỡi mua SUV Nhật: Vị thế ngầm hay chuộng hào nhoáng?",
-   "cta": "Cùng tầm giá này, anh chị chọn sự kín tiếng hay hào nhoáng của xe Đức?",
-   "caption": "Tầm tiền xe sang: người chọn SUV Nhật cỡ lớn tìm kiếm điều gì? 🚘\nLướt xem 3 điều tạo nên vị thế của dòng xe này.\nCùng tầm giá này, anh chị chọn sự kín tiếng hay hào nhoáng của xe Đức?",
-   "hashtags": [
-    "#xesang",
-    "#suv",
+    "#suvcolong",
     "#landcruiser",
+    "#patrol",
     "#doanhnhan"
    ],
    "sources": [
@@ -115,71 +24,166 @@
    "slides": [
     {
      "style": "cover",
-     "h": "Bốn tỷ rưỡi: chọn <em>ngầm hay sang</em>?",
-     "lead": "SUV Nhật cỡ lớn luôn có một nhóm khách rất riêng.",
-     "v": "Cầm hơn bốn tỷ đi mua xe, chọn một chiếc SUV Nhật to bản lầm lì hay một chiếc xe Đức bóng bẩy?",
-     "anh": "Chiếc SUV cỡ lớn màu đen sang trọng đỗ trước cổng biệt thự hiện đại, góc chụp ngang uy nghiêm",
-     "q": "black full size suv villa",
-     "tag": "Tầm tiền & gu",
-     "img": "img/demo-oto__suv-nhat-bon-ty-ruoi-1.jpg",
+     "h": "SUV cỡ lớn Nhật: <em>quyền lực ngầm</em> của ai?",
+     "lead": "Tầm bốn tỷ năm, họ không chọn xe Đức để khoe mẽ.",
+     "v": "Ở tầm giá bốn tỷ rưỡi, người chọn SUV cỡ lớn của Nhật thường có vị thế rất riêng.",
+     "anh": "Chiếc SUV đen cỡ lớn đỗ trước sảnh khu đô thị cao cấp, góc chụp ngang uy nghiêm",
+     "q": "black full size luxury suv",
+     "tag": "Tâm lý & vị thế",
+     "img": "img/demo-oto__suv-nhat-bon-ty-quyen-luc-ngam-1.jpg",
+     "credit": "ArjunMJ / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/umbrella-people-vehicle-car-rain-7867543/"
+    },
+    {
+     "tag": "Vị thế ngầm",
+     "h": "Sang trọng nằm ở <em>sự kín đáo</em>",
+     "lead": "Đi dự án hay gặp đối tác, một chiếc SUV to bản tạo sự nể trọng tự nhiên.",
+     "hook": "Khác biệt ở đâu?",
+     "v": "Không hào nhoáng như xe châu Âu, nhưng sự đồ sộ và điềm đạm lại tạo ra vị thế ngầm mà người trong nghề đều hiểu.",
+     "anh": "Doanh nhân bước xuống từ chiếc SUV đen sang trọng trước cổng công ty",
+     "q": "businessman exiting black suv car",
+     "img": "img/demo-oto__suv-nhat-bon-ty-quyen-luc-ngam-2.jpg",
      "credit": "Pexels / Pixabay",
      "imgsrc": "https://pixabay.com/photos/snow-road-suv-winter-car-vehicle-1281636/"
     },
     {
-     "tag": "Vị thế ngầm",
-     "h": "Không phô trương nhưng <em>luôn được nể</em>",
-     "lead": "Đi gặp đối tác, một chiếc SUV cỡ lớn lầm lì tạo sự tin cậy rất khác.",
-     "hook": "Bên trong cabin thì sao?",
-     "v": "Người ngoài nhìn vào thấy thô ráp, nhưng đối tác làm ăn lâu năm nhìn vào lại thấy sự thực chất và kín kẽ.",
-     "anh": "SUV cỡ lớn màu đen lướt trên đường đô thị, phản chiếu kính tòa nhà văn phòng cao cấp",
-     "q": "luxury black suv city"
-    },
-    {
-     "tag": "Không gian",
-     "h": "Giá trị nằm ở <em>sự rộng rãi</em>",
+     "tag": "Hai lựa chọn",
+     "h": "Chọn <em>sự an toàn</em> hay gu khác biệt?",
      "li": [
       [
-       "SUV cỡ lớn:",
-       "khoang thoáng đãng, ngồi xa không mỏi"
+       "Land Cruiser:",
+       "an toàn quen thuộc, giữ giá bền bỉ"
       ],
       [
-       "SUV bóng bẩy:",
-       "nhiều màn hình nhưng ngồi sau chật hơn"
+       "Patrol:",
+       "khoang sau rộng hơn, ít bị đụng hàng"
       ]
      ],
-     "hook": "Đi đường dài thế nào?",
-     "v": "Xe sang cỡ vừa có thể lấp lánh công nghệ, nhưng không gian để cả gia đình duỗi chân thoải mái mới là thứ xa xỉ thực sự.",
-     "anh": "Khoang nội thất xe SUV bọc da cao cấp hàng ghế sau rộng rãi, ánh sáng ấm cúng",
-     "q": "suv interior leather spacious",
-     "img": "img/demo-oto__suv-nhat-bon-ty-ruoi-3.jpg",
-     "credit": "pixel2013 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-classic-vintage-retro-4190813/"
+     "hook": "Còn đường dài thì sao?",
+     "v": "Một bên là biểu tượng an toàn quen thuộc, một bên là không gian rộng rãi vượt trội cho người thích gu khác biệt.",
+     "anh": "Hai chiếc SUV cỡ lớn màu đen và trắng đỗ cạnh nhau trong bãi xe biệt thự",
+     "q": "luxury suv car parked",
+     "img": "img/demo-oto__suv-nhat-bon-ty-quyen-luc-ngam-3.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-auto-vehicle-automobile-2272458/"
     },
     {
-     "tag": "Độ bền bỉ",
-     "h": "Chiếc xe để <em>phục vụ người lái</em>",
-     "lead": "Khung gầm rời nuốt trọn đường xấu, nhiều năm sau vẫn giữ được độ lì lợm.",
-     "hook": "Vậy gu của anh chị là gì?",
-     "v": "Khung gầm rời và cỗ máy khỏe khoắn sinh ra để phục vụ chủ nhân đến tận cùng, từ phố thị đến những công trường khắc nghiệt nhất.",
-     "anh": "SUV cỡ lớn chạy qua cung đường đèo núi hùng vĩ trong buổi hoàng hôn",
-     "q": "large suv mountain road",
-     "img": "img/demo-oto__suv-nhat-bon-ty-ruoi-4.jpg",
-     "credit": "Simoooooooonn / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/road-fog-mountains-austria-7504719/"
+     "tag": "Giá trị thực",
+     "h": "Khung gầm rời cho <em>chuyến đi xa</em>",
+     "lead": "Nuốt trọn đường xấu êm ru, hàng ghế sau thoải mái suốt hành trình dài.",
+     "hook": "Đâu là cốt lõi?",
+     "v": "Khung gầm rời và hệ dẫn động hai cầu sinh ra để đi tỉnh, công trường hay xuyên Việt cùng gia đình mà không mỏi mệt.",
+     "anh": "Khoang sau SUV cao cấp với ghế da rộng rãi và cửa sổ lớn",
+     "q": "suv rear seat interior leather",
+     "img": "img/demo-oto__suv-nhat-bon-ty-quyen-luc-ngam-4.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099622/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Đẳng cấp là <em>sự điềm đạm</em>",
-     "lead": "Cùng tầm giá này, anh chị chọn sự kín tiếng hay hào nhoáng của xe Đức?",
-     "v": "Sang trọng thật sự không cần cố chứng minh với ai. Cùng tầm giá này, anh chị chọn sự kín tiếng hay vẻ hào nhoáng của xe Đức?",
-     "anh": "Chủ xe trung niên phong thái đĩnh đạc đứng cạnh chiếc SUV đen trong sân nhà biệt thự",
-     "q": "businessman standing luxury suv",
-     "img": "img/demo-oto__suv-nhat-bon-ty-ruoi-5.jpg",
-     "credit": "makunin / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/desert-sand-rally-dunes-landscape-123978/"
+     "h": "Đẳng cấp không cần <em>chứng minh với ai</em>",
+     "lead": "Giữa thương hiệu quen và gu riêng, anh chị sẽ chọn chiếc SUV nào?",
+     "v": "Người chọn dòng xe này mua sự tin cậy và tiện nghi cho mình, chứ không cần chứng minh điều gì với người ngoài.",
+     "anh": "SUV cỡ lớn chạy điềm tĩnh trên cung đường ngoại ô ven biển buổi hoàng hôn",
+     "q": "luxury suv driving road sunset",
+     "img": "img/demo-oto__suv-nhat-bon-ty-quyen-luc-ngam-5.jpg",
+     "credit": "jwvein / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/the-vehicle-suv-mud-help-car-8534622/"
     }
    ],
    "_tin_goc": "Nissan Việt Nam xác nhận sắp bán Patrol, thêm đối thủ cho Land Cruiser",
+   "_loi": []
+  },
+  {
+   "id": "xe-sang-hybrid-hay-dien",
+   "channel": "oto",
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Xe sang chuyển sang hybrid và điện: Gu chọn xe của người kỹ tính",
+   "cta": "Anh chị chọn xe sang vì tiếng gầm động cơ hay vì sự tĩnh lặng tuyệt đối?",
+   "caption": "Xe sang chuyển dần sang hybrid và thuần điện: Lựa chọn của sự tĩnh lặng. 🌿\nLướt xem 3 điều người kỹ tính cân nhắc khi đổi xe.\nAnh chị chọn xe sang vì tiếng gầm động cơ hay vì sự tĩnh lặng tuyệt đối?",
+   "hashtags": [
+    "#xesang",
+    "#lexus",
+    "#hybrid",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Dân trí 09/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/lexus-es-va-nx-the-he-moi-chi-co-ban-hybrid-va-thuan-dien-20261208225023095.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe sang bỏ máy xăng: <em>Tiến hóa hay bỏ lỡ</em>?",
+     "lead": "Khi những dòng xe quen thuộc chỉ còn bản hybrid và điện.",
+     "v": "Khi những dòng xe sang quen thuộc lần lượt bỏ máy xăng để chuyển sang hybrid và điện, người mua xe lâu năm sẽ chọn gì?",
+     "anh": "Nội thất xe sang hiện đại với ánh đèn ambient nhẹ nhàng, ảnh chụp thật",
+     "q": "luxury car interior lighting",
+     "tag": "Tầm tiền & gu",
+     "img": "img/demo-oto__xe-sang-hybrid-hay-dien-1.jpg",
+     "credit": "LeeRosario / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-luxury-car-interior-sports-car-5859942/"
+    },
+    {
+     "tag": "Sự tĩnh lặng",
+     "h": "Sự sang trọng nằm ở <em>khoang cabin tĩnh lặng</em>",
+     "lead": "Không tiếng động cơ gầm rú, chỉ còn sự thư thái khi di chuyển phố.",
+     "hook": "Động cơ nào hợp gu?",
+     "v": "Sự xa xỉ đôi khi không phải là sức mạnh vượt trội, mà là khoang lái tĩnh lặng tuyệt đối khi rời phố thị.",
+     "anh": "Góc nhìn từ hàng ghế sau xe sang ra đường phố đô thị lúc chiều tối",
+     "q": "luxury car rear seat view",
+     "img": "img/demo-oto__xe-sang-hybrid-hay-dien-2.jpg",
+     "credit": "18193486 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-auto-automobile-5548242/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Giữa <em>Hybrid thực tế</em> và <em>Xe điện tương lai</em>",
+     "li": [
+      [
+       "Hybrid:",
+       "linh hoạt đường dài, không lo trạm sạc"
+      ],
+      [
+       "Thuần điện:",
+       "êm ái tối đa, trải nghiệm công nghệ mới"
+      ]
+     ],
+     "hook": "Thói quen nào thay đổi?",
+     "v": "Người thực tế chuộng hybrid vì sự linh hoạt đường dài. Người thích trải nghiệm mới lại ưu tiên xe thuần điện.",
+     "anh": "Vô lăng xe sang bọc da cao cấp và màn hình trung tâm tối giản",
+     "q": "luxury car steering wheel leather",
+     "img": "img/demo-oto__xe-sang-hybrid-hay-dien-3.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-interior-vehicle-auto-1744903/"
+    },
+    {
+     "tag": "Trải nghiệm",
+     "h": "Chuyển động mượt mà hơn <em>mỗi khi tắc đường</em>",
+     "lead": "Động cơ chuyển đổi mượt mà giúp những cú nhích ga giờ cao điểm nhẹ nhàng hơn.",
+     "hook": "Góc nhìn cuối cùng?",
+     "v": "Cảm giác giật cục khi sang số ở dải tốc độ thấp dần biến mất, nhường chỗ cho sự mượt mà khó nhận biết.",
+     "anh": "Xe sang màu tối đỗ trước sảnh biệt thự cao cấp",
+     "q": "luxury suv driveway villa",
+     "img": "img/demo-oto__xe-sang-hybrid-hay-dien-4.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-house-park-trees-2590044/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Công nghệ phục vụ <em>sự thoải mái của chủ nhân</em>",
+     "lead": "Anh chị chọn xe sang vì tiếng gầm động cơ hay vì sự tĩnh lặng tuyệt đối?",
+     "v": "Suy cho cùng, công nghệ đổi mới chỉ để phục vụ sự thư thái tối đa cho người ngồi bên trong. Anh chị chọn xe sang vì tiếng gầm động cơ hay vì sự tĩnh lặng tuyệt đối?",
+     "anh": "Doanh nhân bước lên xe sang từ cửa chính biệt thự",
+     "q": "chauffeur opening car door luxury",
+     "img": "img/demo-oto__xe-sang-hybrid-hay-dien-5.jpg",
+     "credit": "alandsmann / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sports-car-luxury-car-classic-car-10229948/"
+    }
+   ],
+   "_tin_goc": "Lexus ES và NX thế hệ mới chỉ có bản hybrid và thuần điện",
    "_loi": []
   }
  ],
