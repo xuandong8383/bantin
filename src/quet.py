@@ -59,6 +59,7 @@ CẤU TRÚC 5 thẻ (slides):
 - Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên (số đọc thành chữ).
 - Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt cần dùng (xe thật/nội thất/hàng ghế sau/garage biệt thự/sảnh khách sạn/phong cách sống sang trọng, rõ nét). Không phong cảnh mờ, không ảnh minh hoạ lạc đề, không hình vẽ.
 - Mỗi thẻ: "q" = 2–5 từ khoá TIẾNG ANH để tìm đúng ảnh đó trên Pixabay (vd "luxury car rear seat", "black suv villa driveway", "chauffeur opening car door", "car interior leather"). Từ khoá PHẢI có chữ "car" hoặc "suv" (hoặc tên hãng khi thẻ nói đúng hãng đó), không tìm nhà, phong cảnh, người không có xe.
+- "xe" = 1–2 tên mẫu xe TIẾNG ANH mà bài đang bàn (vd ["toyota land cruiser","lexus lx"], ["mercedes s class"]); bài bàn chung thì ghi 2 mẫu tiêu biểu đúng phân khúc. Dùng để tìm ảnh đúng mẫu.
 - "angle" = 1 trong 4 góc ở trên (ghi đúng chữ). "cta" = câu hỏi thảo luận ≤ 90 ký tự, mở (không phải CÓ/KHÔNG), kéo người đúng tệp vào tranh luận (vd "Anh chị chọn xe cho mình lái hay cho mình ngồi sau?").
 - CHỈ dùng sự thật có trong bài nguồn hoặc kiến thức phổ thông chắc chắn đúng; không bịa số, không bịa giá. Trải nghiệm thì viết dạng quan sát chung ("nhiều chủ xe kể…", "ngồi sau 2 tiếng mới thấy…").
 - "caption" = đúng 3 dòng nối bằng \\n: (1) câu móc góc nhìn ≤ 80 ký tự có từ khoá khách hay tìm (tên dòng xe hoặc "xe sang"), có thể 1 emoji cuối, không giật tít; (2) lý do lướt ("Lướt xem 3 điều …"); (3) đúng câu "cta".

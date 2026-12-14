@@ -1,0 +1,27 @@
+name: Thu anh (demo, xoa truoc khi gop)
+on:
+  push:
+    branches: [claude/project-thread-xkav9u]
+    paths: [".github/workflows/thu-anh.yml", "demo-anh/chay.txt"]
+permissions: {contents: write}
+jobs:
+  thu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-xkav9u, fetch-depth: 1}
+      - run: pip install -q pillow
+      - name: Chon lai anh
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: python src/thu_anh.py 2>&1 | tee demo-anh/log.txt
+      - name: Ve the PNG
+        run: python src/render.py demo-anh/stories.json demo-anh/moi --png || true
+      - name: Day ket qua len nhanh
+        run: |
+          git config user.name "bantin-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A demo-anh img
+          git commit -qm "Demo chọn ảnh ô tô: kết quả chạy thử" || exit 0
+          git push -q origin HEAD:claude/project-thread-xkav9u
