@@ -13,11 +13,11 @@ KEYF = os.path.expanduser("~/.config/bantin/pixabay-key")
 BRANDS = ["toyota", "lexus", "mercedes", "bmw", "audi", "porsche", "ferrari", "lamborghini", "bentley", "rolls", "land rover", "range rover", "volvo", "hyundai", "kia", "mazda", "honda", "ford", "tesla", "vinfast", "mg ", "haval", "subaru", "nissan", "mitsubishi", "volkswagen", "vw", "jeep", "chevrolet", "peugeot", "maserati", "mini", "jaguar", "cadillac", "byd", "gwm", "great wall"]
 # --- 14/12 chọn ảnh ô tô: nhiều từ khoá/thẻ, loại ảnh lạc đề, chấm điểm xe sang ---
 XE = ("car", "suv", "auto", "vehicle", "automobile", "sedan", "limousine", "interior", "steering", "dashboard", "cockpit", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
-XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "exhibition", "motor show", "auto show", "salon", "gt3", "hotel sign", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
+XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "exhibition", "motor show", "auto show", "salon", "gt3", "hotel sign", "engine", "motor", "hood", "stance", "tuning", "rims", "show", "parts", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
 SANG = ("luxury", "luxurious", "premium", "elegant", "limousine", "leather", "mercedes", "benz", "maybach", "bmw", "audi", "lexus", "bentley", "rolls", "range rover", "land rover", "land cruiser", "porsche", "black car", "black suv", "chauffeur", "villa", "mansion", "hotel", "night")
 TRONG = ("interior", "seat", "steering", "dashboard", "cockpit", "cabin", "leather")
 CHU_DE = [  # (chữ trong mô tả ảnh tiếng Việt, từ khoá Pixabay dự phòng, cần tag nội thất?)
-    (("ghế sau", "hàng ghế sau", "khoang sau", "băng sau"), ["luxury car rear seat", "car back seat leather"], True),
+    (("ghế sau", "hàng ghế sau", "khoang sau", "băng sau"), ["luxury car rear seat", "limousine interior rear", "car back seat leather"], True),
     (("vô lăng",), ["luxury car steering wheel", "car steering wheel leather"], True),
     (("nội thất", "cabin", "khoang lái", "taplo", "màn hình", "ghế da"), ["luxury car interior", "car interior leather"], True),
     (("biệt thự", "garage", "nhà xe", "sảnh", "khách sạn", "cổng"), ["luxury car villa", "luxury car mansion", "black car hotel"], False),
@@ -44,11 +44,11 @@ def _khoa_oto(st, s):
         if xe: qs += xe[:2]
     qs.insert(0 if not xe else len(qs) // 2, s["q"])
     suv = "suv" in txt or "gầm cao" in txt
-    qs = qs[:4] + xe[:2] + ["black luxury suv" if suv else "black luxury sedan"] + qs[4:]
+    qs = qs[:4] + xe[:2] + (["black suv", "luxury suv"] if suv else ["black luxury sedan"]) + qs[4:]
     out = []
     for q in qs:
         if q and q not in out: out.append(q)
-    out = out[:7]
+    out = out[:8]
     can = SAU if any(t in mo for t in ("ghế sau", "khoang sau", "băng sau")) else LAI if "vô lăng" in mo else () if noi else GAM if suv else ()
     return out, noi, xe, can
 
