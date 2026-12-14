@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797262110448,
+ "state": "xong",
+ "step": "",
+ "at": 1797262180708,
  "files": [
   "anh/2026-12-13-1915/tin-1-oto/slide-01-2a6d03.jpg",
   "anh/2026-12-13-1915/tin-1-oto/slide-02-403b07.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1915/tin-1-oto/caption.txt",
   "anh/2026-12-13-1915/tin-1-oto/nguon.txt"
  ],
- "caption": "G 63 mạ 12 cây vàng độc bản từng gây sốt nay bán lại hơn 6 tỷ 🚗\nLướt xem chi tiết gói độ và góc nhìn khấu hao xe sang (theo báo 12/12, tham khảo).\nAnh chị mua xe sang chuộng NGUYÊN BẢN hay ĐỘ? Comment BẢN hoặc ĐỘ.\n\n#xesang #mercedesamg #g63amg #doanhnhan"
+ "caption": "G 63 mạ 12 cây vàng độc bản từng gây sốt nay bán lại hơn 6 tỷ 🚗\nLướt xem chi tiết gói độ và góc nhìn khấu hao xe sang (theo báo 12/12, tham khảo).\nAnh chị mua xe sang chuộng NGUYÊN BẢN hay ĐỘ? Comment BẢN hoặc ĐỘ.\n\n#xesang #mercedesamg #g63amg #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719181981497575431",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
