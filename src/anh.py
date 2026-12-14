@@ -13,7 +13,7 @@ KEYF = os.path.expanduser("~/.config/bantin/pixabay-key")
 BRANDS = ["toyota", "lexus", "mercedes", "bmw", "audi", "porsche", "ferrari", "lamborghini", "bentley", "rolls", "land rover", "range rover", "volvo", "hyundai", "kia", "mazda", "honda", "ford", "tesla", "vinfast", "mg ", "haval", "subaru", "nissan", "mitsubishi", "volkswagen", "vw", "jeep", "chevrolet", "peugeot", "maserati", "mini", "jaguar", "cadillac", "byd", "gwm", "great wall"]
 # --- 14/12 chọn ảnh ô tô: nhiều từ khoá/thẻ, loại ảnh lạc đề, chấm điểm xe sang ---
 XE = ("car", "suv", "auto", "vehicle", "automobile", "sedan", "limousine", "interior", "steering", "dashboard", "cockpit", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
-XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
+XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "exhibition", "motor show", "auto show", "salon", "gt3", "hotel sign", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
 SANG = ("luxury", "luxurious", "premium", "elegant", "limousine", "leather", "mercedes", "benz", "maybach", "bmw", "audi", "lexus", "bentley", "rolls", "range rover", "land rover", "land cruiser", "porsche", "black car", "black suv", "chauffeur", "villa", "mansion", "hotel", "night")
 TRONG = ("interior", "seat", "steering", "dashboard", "cockpit", "cabin", "leather")
 CHU_DE = [  # (chữ trong mô tả ảnh tiếng Việt, từ khoá Pixabay dự phòng, cần tag nội thất?)
@@ -44,10 +44,11 @@ def _khoa_oto(st, s):
         if xe: qs += xe[:2]
     qs.insert(0 if not xe else len(qs) // 2, s["q"])
     suv = "suv" in txt or "gầm cao" in txt
-    qs += ["black luxury suv" if suv else "black luxury sedan", "luxury car"]
+    qs = qs[:4] + xe[:2] + ["black luxury suv" if suv else "black luxury sedan"] + qs[4:]
     out = []
     for q in qs:
         if q and q not in out: out.append(q)
+    out = out[:7]
     can = SAU if any(t in mo for t in ("ghế sau", "khoang sau", "băng sau")) else LAI if "vô lăng" in mo else () if noi else GAM if suv else ()
     return out[:5], noi, xe, can
 
@@ -55,16 +56,16 @@ SAU = ("rear", "back seat", "backseat", "limousine", "s-class", "maybach", "roll
 LAI = ("steering", "dashboard", "cockpit")
 GAM = ("suv", "land cruiser", "range rover", "land rover", "jeep", "4x4", "lexus", "x5", "x7", "gls", "g-class", "q7", "q8", "cayenne", "volvo")
 
-def _diem(h, ws, xe, noi, can=(), chat=True):
+def _diem(h, ws, xe, noi, can=(), muc=2, den=False):
+    """muc 2: chặt (xe là chủ thể ở 2 tag đầu + đúng loại thẻ); 1: bỏ yêu cầu đúng loại; 0: xe trong 3 tag đầu."""
     t = h.get("tags", "").lower(); tg = [x.strip() for x in t.split(",")]
     if not any(x in t for x in XE) or any(x in t for x in XAU) or "limo" in tg: return None
     if noi and not any(x in t for x in TRONG): return None
-    if chat:  # lượt chặt: ảnh ngoài xe phải có xe là chủ thể (tag đầu); thẻ ghế sau/vô lăng/SUV phải đúng loại
-        if not noi and not any(x in ", ".join(tg[:2]) for x in XE): return None
-        if can and not any(x in t for x in can): return None
-    return (sum(w in t for w in ws) * 10 + sum(x in t for x in SANG) * 6
-            + sum(any(p in t for p in m.split()[-1:]) for m in xe) * 15
-            + min(h.get("likes", 0), 300) / 60 + (h.get("imageWidth", 0) >= 1600) * 2)
+    if not noi and not any(x in ", ".join(tg[:2 if muc else 3]) for x in XE): return None
+    if muc == 2 and can and not any(x in t for x in can): return None
+    mau = sum((" ".join(m.split()[1:]) in t) * 15 + (m.split()[0] in t) * 5 for m in xe if " " in m)
+    return (sum(w in t for w in ws) * 10 + sum(x in t for x in SANG) * 6 + mau
+            + (den and "black" in t) * 8 + min(h.get("likes", 0), 300) / 60 + (h.get("imageWidth", 0) >= 1600) * 2)
 
 def pixabay(data, b, only=None):
     """Cách nhanh (anh chọn 09/12): cloud tự tìm + tải ảnh Pixabay bằng key của anh. Không in key."""
@@ -109,8 +110,10 @@ def pixabay(data, b, only=None):
             txt = (json.dumps(s, ensure_ascii=False) + " " + st.get("title", "") + " " + " ".join(xe)).lower()
             cand = [h for h in cand if not any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)]
             ws = [w for w in " ".join(qs[:3]).lower().split() if len(w) > 2]
-            sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can)] if d is not None]
-            if not sc: sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can, False)] if d is not None]
+            den = "đen" in s.get("anh", "").lower()
+            for muc in (2, 1, 0):
+                sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can, muc, den)] if d is not None]
+                if sc: break
             h = max(sc, key=lambda x: x[0])[1] if sc else None
         else:
             ws = [w for w in s["q"].lower().split() if len(w) > 2]
