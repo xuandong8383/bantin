@@ -11,7 +11,7 @@ import kho
 VN = timezone(timedelta(hours=7))
 NOW = datetime.now(VN)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"] if m]  # 14/12: 2.5/2.0-flash Google đã tắt
 
 FEEDS = {
     "bds": ["https://vnexpress.net/rss/bat-dong-san.rss", "https://dantri.com.vn/rss/bat-dong-san.rss", "https://cafef.vn/bat-dong-san.rss",
@@ -37,9 +37,53 @@ QUY TẮC:
 - "title" = tiêu đề bài ≤ 70 ký tự. "id" = chữ thường không dấu nối gạch, ≤ 40 ký tự.
 Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu được yêu cầu nhiều bài thì bọc trong {"bai":[...]}.""",
     "bds": "Kênh BĐS: ưu tiên Hạ Long/Quảng Ninh, Vinhomes Global Gate Hạ Long (tên pháp lý KĐT Hạ Long Xanh), second home, BĐS hàng hiệu, hạ tầng, lãi suất, dòng tiền, pháp lý.",
-    "oto": "Kênh 'Chuyện xe sang': CHỈ xe sang/siêu sang (Lexus, Land Cruiser, Mercedes, Maybach, BMW, Audi, Porsche, Range Rover, Rolls-Royce, Bentley...). Có thông số thì thêm \"spec\" = tối đa 3 cặp [\"giá trị\", \"nhãn\"] vào 1 thẻ, và \"model\" (tên đời xe) chỉ khi chắc.",
+    "oto": "",  # kênh ô tô dùng LUAT_OTO riêng (14/12 anh duyệt: bàn luận góc nhìn, không đưa tin)
     "phongthuy": "Kênh 'Chuyện Phong Thuỷ': kiến thức VĂN HOÁ dân gian (nhà ở, biệt thự, văn phòng, ngày lễ, mệnh ngũ hành, vật phẩm). Không phán vận hạn, không doạ, không bán dịch vụ tâm linh, ghi 'tham khảo' khi cần. Không cần nguồn báo: \"sources\": []. Caption dòng 3 thường là \"Lưu lại ...\".",
 }
+
+# 14/12: kênh "Chuyện xe sang" đổi từ ĐƯA TIN sang BÀN LUẬN GÓC NHÌN. Tin báo chỉ là cái cớ/chất liệu.
+GOC = ["So sánh tầm tiền & gu", "Tâm lý & vị thế người giàu", "Chi phí & trải nghiệm thực tế", "Lối sống & không gian đỗ/sống"]
+GOC_NGAN = {GOC[0]: "Tầm tiền & gu", GOC[1]: "Tâm lý & vị thế", GOC[2]: "Chi phí thật", GOC[3]: "Lối sống"}
+CAM = ["bảng giá", "giá mới nhất", "mới nhất", "hot", "tậu", "đại gia", "kỷ lục", "gây sốt", "choáng", "sốc", "khủng", "đỉnh chóp",
+       "rẻ bất ngờ", "giảm sốc", "chốt đơn", "ưu đãi", "khuyến mãi", "siêu phẩm", "cực phẩm", "xôn xao", "náo loạn", "dân mạng"]
+LUAT_OTO = """Bạn là người viết kênh TikTok ảnh cuộn "Chuyện xe sang" (carousel dọc 9:16, tiếng Việt).
+NGƯỜI ĐỌC: chủ doanh nghiệp, nhà đầu tư, người giàu 35–60 tuổi (tệp mua biệt thự, liền kề). Họ KHÔNG quan tâm tin giật gân, drama, bảng giá niêm yết kiểu báo mạng. Họ quan tâm: vị thế ngầm, sự kín tiếng, trải nghiệm thực tế, độ bền và giá trị sử dụng, sự thoải mái cho gia đình và hàng ghế sau, góc nhìn sắc sảo, đồng cảm.
+TƯ DUY: KHÔNG ĐƯA TIN mà BÀN LUẬN GÓC NHÌN. Tin báo (nếu có) chỉ là cái cớ. Đặt câu hỏi góc nhìn, so sánh 2 trường phái, chỉ ra nghịch lý, hoặc kể trải nghiệm thực tế khiến người có tiền thấy "đúng mình" hoặc muốn vào phản biện.
+GIỌNG: điềm tĩnh, sắc sảo, thực tế, tôn trọng gu người đọc. Không sáo rỗng, không phô trương rẻ tiền, không dạy đời, không chê hay hạ thấp hãng/nước nào để nâng lựa chọn kia. Xưng "anh chị" khi hỏi.
+CẤM: kiểu "Bảng giá mới nhất...", "Hot: đại gia tậu...", "Kỷ lục đấu giá...", "giá sốc", "siêu phẩm", "gây sốt", "dân mạng xôn xao". Không nêu tên người thật (đại gia, ca sĩ) trên thẻ hay caption. Không liệt kê thông số khô khan; tối đa 1 con số trên cả bài và chỉ khi nó phục vụ luận điểm.
+CHỌN ĐÚNG 1 GÓC "angle" trong 4 góc: "So sánh tầm tiền & gu" | "Tâm lý & vị thế người giàu" | "Chi phí & trải nghiệm thực tế" | "Lối sống & không gian đỗ/sống".
+CẤU TRÚC 5 thẻ (slides):
+- Thẻ 1 (style "cover"): "h" = HOOK tối đa 10 chữ (đếm cả chữ trong <em>), gây tò mò hoặc tạo đối lập rõ (vd "Đi Maybach hay đi Land Cruiser: ai kín hơn?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự đặt vấn đề.
+- Thẻ 2–4: mỗi thẻ MỘT luận điểm rõ. "tag" = 2–3 chữ tên luận điểm (vd "Hàng ghế sau", "Giữ giá", "Chỗ đỗ"); "h" ≤ 48 ký tự là câu luận điểm, có <em>; thêm "lead" (1 câu ≤ 80 ký tự, trải nghiệm thật, chi tiết đời thường) HOẶC "li" = 2 cặp ["Nhãn:", "nội dung ≤ 45 ký tự"] (dùng cho so sánh 2 trường phái, vd ["Trường phái A:", "..."],["Trường phái B:", "..."]). Thẻ 2–4 có "hook" (≤ 28 ký tự, gợi lướt tiếp).
+- Thẻ 5 (chốt): "tag" "Góc nhìn"; "h" = câu chốt quan điểm ≤ 48 ký tự; "lead" = CÂU HỎI THẢO LUẬN ngắn (= "cta"). Không "follow đi", không hook.
+- Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên (số đọc thành chữ).
+- Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt cần dùng (xe thật/nội thất/hàng ghế sau/garage biệt thự/sảnh khách sạn/phong cách sống sang trọng, rõ nét). Không phong cảnh mờ, không ảnh minh hoạ lạc đề, không hình vẽ.
+- Mỗi thẻ: "q" = 2–5 từ khoá TIẾNG ANH để tìm đúng ảnh đó trên Pixabay (vd "luxury car rear seat", "black suv villa driveway", "chauffeur opening car door", "car interior leather"). Từ khoá PHẢI có chữ "car" hoặc "suv" (hoặc tên hãng khi thẻ nói đúng hãng đó), không tìm nhà, phong cảnh, người không có xe.
+- "angle" = 1 trong 4 góc ở trên (ghi đúng chữ). "cta" = câu hỏi thảo luận ≤ 90 ký tự, mở (không phải CÓ/KHÔNG), kéo người đúng tệp vào tranh luận (vd "Anh chị chọn xe cho mình lái hay cho mình ngồi sau?").
+- CHỈ dùng sự thật có trong bài nguồn hoặc kiến thức phổ thông chắc chắn đúng; không bịa số, không bịa giá. Trải nghiệm thì viết dạng quan sát chung ("nhiều chủ xe kể…", "ngồi sau 2 tiếng mới thấy…").
+- "caption" = đúng 3 dòng nối bằng \\n: (1) câu móc góc nhìn ≤ 80 ký tự có từ khoá khách hay tìm (tên dòng xe hoặc "xe sang"), có thể 1 emoji cuối, không giật tít; (2) lý do lướt ("Lướt xem 3 điều …"); (3) đúng câu "cta".
+- "hashtags" = 4–5 cái: #xesang + 2 đúng ngách (dòng xe/chủ đề) + 1 theo tệp (#doanhnhan, #nguoithanhdat, #bietthu...). Không #fyp.
+- "title" = tiêu đề bài ≤ 70 ký tự theo kiểu góc nhìn (không phải tít báo). "id" = chữ thường không dấu nối gạch, ≤ 40 ký tự.
+Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu được yêu cầu nhiều bài thì bọc trong {"bai":[...]}."""
+
+
+def loi_oto(st):
+    """Kiểm bài ô tô theo luật 14/12. Trả về danh sách lỗi (rỗng = đạt)."""
+    loi = []
+    if not isinstance(st, dict) or not isinstance(st.get("slides"), list) or not st["slides"]:
+        return ["sai cấu trúc"]
+    if st.get("angle") not in GOC:
+        loi.append("angle phải là 1 trong 4 góc")
+    hook = re.sub(r"<[^>]+>", "", st["slides"][0].get("h", ""))
+    if len(hook.split()) > 10:
+        loi.append(f"hook {len(hook.split())} chữ, tối đa 10")
+    chu = unicodedata.normalize("NFC", " ".join([st.get("title", ""), st.get("caption", "")] + [re.sub(r"<[^>]+>", "", x.get("h", "") + " " + x.get("lead", "")) for x in st["slides"]])).lower()
+    bad = [w for w in CAM if re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", chu)]  # so có dấu: "tậu" khác "tàu", "khủng" khác "khung"
+    if bad:
+        loi.append("có chữ kiểu báo mạng: " + ", ".join(bad))
+    if not st.get("cta"):
+        loi.append("thiếu cta")
+    return loi
 
 
 def bo_dau(s):
@@ -148,6 +192,15 @@ def ung_vien(ch, kw, links):
 
 def chon(ch, n, topics, kw, cands, titles):
     lst = "\n".join(f"{k}. [{i['d']:%d/%m}] {i['t']} — {i['m'][:160]}" for k, i in enumerate(cands))
+    if ch == "oto":
+        pr = f"""{LUAT_OTO}
+Chủ đề anh muốn: {", ".join(topics) or "tuỳ chọn"}. {"Từ khoá ưu tiên: " + kw if kw else ""}
+Bài đã làm gần đây (KHÔNG chọn tin trùng ý): {"; ".join(titles[-25:])}
+Danh sách tin mới:
+{lst}
+Chọn tối đa {n} tin làm CHẤT LIỆU tốt nhất để BÀN LUẬN GÓC NHÌN theo 1 trong 4 góc (so sánh 2 lựa chọn, trải nghiệm dùng xe, chi phí giữ xe, lối sống). Ưu tiên tin về mẫu xe sang/SUV lớn có chất liệu trải nghiệm, so sánh, độ bền, giữ giá, hàng ghế sau. Bỏ qua tin drama, tai nạn, vi phạm, tin chỉ có bảng giá trơn. Các tin khác nhau. Không đủ tin tốt thì chọn ít hơn. Trả JSON: {{"chon":[số thứ tự,...]}}"""
+        r = gemini(pr)
+        return [cands[k] for k in r.get("chon", []) if isinstance(k, int) and 0 <= k < len(cands)][:n]
     pr = f"""{LUAT[ch]}
 Chủ đề anh muốn: {", ".join(topics) or "tuỳ chọn"}. {"Từ khoá ưu tiên: " + kw if kw else ""}
 Bài đã làm gần đây (KHÔNG chọn tin trùng ý): {"; ".join(titles[-25:])}
@@ -159,6 +212,23 @@ Chọn tối đa {n} tin HAY NHẤT cho khách giàu 35–60 (có số liệu c�
 
 
 def viet(ch, mau, extra):
+    if ch == "oto":
+        pr = f"""{LUAT_OTO}
+VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép nội dung):
+{json.dumps(mau[ch], ensure_ascii=False)}
+{extra}"""
+        for lan in range(2):
+            st = gemini(pr)
+            if isinstance(st, dict) and "bai" in st:
+                return st  # nhiều bài: kiểm từng bài ở main
+            if isinstance(st, list):
+                st = st[0]
+            loi = loi_oto(st)
+            if not loi:
+                return st
+            print("Ô tô viết lại:", loi)
+            pr += "\nBẢN TRƯỚC SAI LUẬT (" + "; ".join(loi) + "). Viết lại cho đúng."
+        return st
     pr = f"""{LUAT["chung"]}
 {LUAT[ch]}
 VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép nội dung):
@@ -186,6 +256,19 @@ def hop_le(st, ch):
         for f in ("li", "spec"):
             if f in s and not (isinstance(s[f], list) and all(isinstance(x, list) and len(x) == 2 for x in s[f])):
                 s.pop(f)
+    if ch == "oto":
+        if st.get("angle") not in GOC:
+            st["angle"] = GOC[0]
+        st["slides"][0]["tag"] = GOC_NGAN[st["angle"]]
+        for s in st["slides"]:
+            s.pop("spec", None)  # 14/12: bỏ ô thông số khô khan
+            s.pop("model", None)
+        bigs = [s for s in st["slides"] if s.get("big")]
+        for s in bigs[1:]:  # tối đa 1 con số lớn cả bài
+            s.pop("big", None); s.pop("bigl", None)
+        st["slides"][-1].pop("hook", None)
+        if st.get("cta") and not st["slides"][-1].get("lead"):
+            st["slides"][-1]["lead"] = st["cta"]
     st["caption"] = "\n".join(l.strip() for l in str(st.get("caption", "")).split("\n") if l.strip())[:600]
     st["hashtags"] = [h if h.startswith("#") else "#" + h for h in st.get("hashtags", [])][:5]
     st.setdefault("sources", [])
@@ -228,6 +311,32 @@ Trả về JSON {{"bai":[object bài 1, ...]}}."""
                         stories.append(st)
                 continue
             cands = ung_vien(ch, kw, links)
+            if ch == "oto":
+                chon_ = chon(ch, n, topics, kw, cands, titles.get(ch, [])) if cands else []
+                for it in chon_:
+                    body = bai_viet(it["u"]) or it["m"]
+                    lab = f"{TEN.get(it['src'].split('.')[0], it['src'].split('.')[0].capitalize())} {it['d']:%d/%m/%Y}"
+                    pr = f"""CHẤT LIỆU (tin {lab}, chỉ là cái cớ để bàn luận, KHÔNG viết lại thành tin): {it['t']}
+{body}
+Viết 1 bài GÓC NHÌN từ chất liệu trên. "sources": [["{lab}", "{it['u']}"]]."""
+                    st = hop_le(viet(ch, mau, pr), ch)
+                    if st and not loi_oto(st):
+                        st["sources"] = [[lab, it["u"]]]
+                        stories.append(st)
+                con = n - len([x for x in stories if x["channel"] == "oto"])
+                if con > 0:  # thiếu tin hợp -> viết bài góc nhìn không cần tin (không số liệu cụ thể)
+                    pr = f"""Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin báo, KHÔNG nêu giá hay số liệu cụ thể. Chủ đề anh chọn: {", ".join(topics) or "xe sang cho doanh nhân"}. {"Từ khoá: " + kw if kw else ""}
+Mỗi bài một góc khác nhau trong 4 góc. Không trùng ý các bài đã làm: {"; ".join(titles.get("oto", [])[-30:])}
+Trả về JSON {{"bai":[object bài 1, ...]}}, "sources": []."""
+                    r = viet(ch, mau, pr)
+                    for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:con]:
+                        st = hop_le(st, ch)
+                        if st and not loi_oto(st):
+                            st["sources"] = []
+                            stories.append(st)
+                if not any(x["channel"] == "oto" for x in stories):
+                    ghichu.append("Ô tô: chưa có bài đạt luật góc nhìn")
+                continue
             if not cands:
                 ghichu.append(f"{kho.KENH[ch]}: không có tin mới"); continue
             for it in chon(ch, n, topics, kw, cands, titles.get(ch, [])):

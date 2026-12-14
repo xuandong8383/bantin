@@ -42,6 +42,9 @@ def pixabay(data, b, only=None):
             txt = json.dumps(s, ensure_ascii=False).lower()
             other = lambda h: any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)
             cand = [h for h in cand if not other(h)]
+        if st["channel"] == "oto":  # 14/12: ảnh ô tô phải có xe/nội thất xe thật, không lấy nhà, phong cảnh
+            XE = ("car", "suv", "auto", "vehicle", "automobile", "jeep", "sedan", "limousine", "interior", "steering", "dashboard", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
+            cand = [h for h in cand if any(x in h.get("tags", "").lower() for x in XE)]
         h = max(cand, key=sc) if cand else None
         if h: used.add(h["id"]); picks.append((st, k, s, h))
     def get(p):
@@ -53,6 +56,13 @@ def pixabay(data, b, only=None):
     def safe(p):
         try: get(p)
         except Exception as e: print("tải lỗi", name(b, p[0], p[1]), type(e).__name__)
+    if any(st["channel"] == "oto" for st, k, s in jobs):  # thẻ ô tô chưa có ảnh: tìm lại bằng từ khoá ngắn "<2 chữ đầu> car"
+        lo = [(st, k, s) for st, k, s in jobs if st["channel"] == "oto" and not any(p[0] is st and p[1] == k for p in picks)]
+        for (st, k, s) in lo:
+            q0 = s["q"]; s["q"] = " ".join([w for w in q0.split() if w.lower() not in ("car", "suv")][:2] + ["car"])
+            hits = search((st, k, s)); s["q"] = q0
+            cand = [h for h in hits if h["id"] not in used and any(x in h.get("tags", "").lower() for x in ("car", "suv", "auto", "vehicle", "interior"))]
+            if cand: used.add(cand[0]["id"]); picks.append((st, k, s, cand[0]))
     with ThreadPoolExecutor(8) as ex: list(ex.map(safe, picks))
     print(f"ảnh Pixabay: {len(picks)}/{len(jobs)}")
 
