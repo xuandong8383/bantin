@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797262070684,
+ "state": "xong",
+ "step": "",
+ "at": 1797262181551,
  "files": [
   "anh/2026-12-13-2059/tin-1-bds/slide-01-72b111.jpg",
   "anh/2026-12-13-2059/tin-1-bds/slide-02-2c2664.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-2059/tin-1-bds/caption.txt",
   "anh/2026-12-13-2059/tin-1-bds/nguon.txt"
  ],
- "caption": "3.790 căn Thủ Thiêm chốt giá hơn 18.313 tỷ sau 4 lần đấu giá bất thành 🏢\nLướt xem chi tiết gói tài sản và góc nhìn thị trường (theo báo 13/12, tham khảo).\nAnh chị thấy thương vụ này hời hay rủi ro? Comment HỜI hoặc RỦI RO.\n\n#batdongsan #thuthiem #dautubds #daugia #doanhnhan"
+ "caption": "3.790 căn Thủ Thiêm chốt giá hơn 18.313 tỷ sau 4 lần đấu giá bất thành 🏢\nLướt xem chi tiết gói tài sản và góc nhìn thị trường (theo báo 13/12, tham khảo).\nAnh chị thấy thương vụ này hời hay rủi ro? Comment HỜI hoặc RỦI RO.\n\n#batdongsan #thuthiem #dautubds #daugia #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719182091367303176",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
