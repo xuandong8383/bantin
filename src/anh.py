@@ -6,11 +6,68 @@
   python3 -I anh.py apply <stories.json> <batchId> <thư_mục_ảnh_đã_stage>
       -> nén ảnh vào img/<batchId>__<id>-<k>.jpg (rộng ≤1280), ghi img/credit/imgsrc vào stories.json
 """
-import json, os, sys
+import json, os, re, sys
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # gốc kho bantin (img/ nằm ở đó)
 def name(b, st, k): return f"{b}__{st['id']}-{k}"
 KEYF = os.path.expanduser("~/.config/bantin/pixabay-key")
 BRANDS = ["toyota", "lexus", "mercedes", "bmw", "audi", "porsche", "ferrari", "lamborghini", "bentley", "rolls", "land rover", "range rover", "volvo", "hyundai", "kia", "mazda", "honda", "ford", "tesla", "vinfast", "mg ", "haval", "subaru", "nissan", "mitsubishi", "volkswagen", "vw", "jeep", "chevrolet", "peugeot", "maserati", "mini", "jaguar", "cadillac", "byd", "gwm", "great wall"]
+# --- 14/12 chọn ảnh ô tô: nhiều từ khoá/thẻ, loại ảnh lạc đề, chấm điểm xe sang ---
+XE = ("car", "suv", "auto", "vehicle", "automobile", "sedan", "limousine", "interior", "steering", "dashboard", "cockpit", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
+XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "exhibition", "motor show", "auto show", "salon", "gt3", "hotel sign", "engine", "motor", "hood", "stance", "tuning", "rims", "show", "parts", "sports", "posing", "legs", "beauty", "long hair", "chassis", "female", "woman", "girl", "dodge", "challenger", "mustang", "camaro", "corvette", "yellow", "orange", "green car", "pink", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
+SANG = ("luxury", "luxurious", "premium", "elegant", "limousine", "leather", "mercedes", "benz", "maybach", "bmw", "audi", "lexus", "bentley", "rolls", "range rover", "land rover", "land cruiser", "porsche", "black car", "black suv", "chauffeur", "villa", "mansion", "hotel", "night")
+TRONG = ("interior", "seat", "steering", "dashboard", "cockpit", "cabin", "leather")
+CHU_DE = [  # (chữ trong mô tả ảnh tiếng Việt, từ khoá Pixabay dự phòng, cần tag nội thất?)
+    (("ghế sau", "hàng ghế sau", "khoang sau", "băng sau"), ["luxury car rear seat", "limousine interior rear", "car back seat leather", "rear seat"], True),
+    (("vô lăng",), ["luxury car steering wheel", "car steering wheel leather"], True),
+    (("nội thất", "cabin", "khoang lái", "taplo", "màn hình", "ghế da"), ["luxury car interior", "car interior leather"], True),
+    (("biệt thự", "garage", "nhà xe", "sảnh", "khách sạn", "cổng"), ["luxury car villa", "luxury car mansion", "black car hotel"], False),
+    (("tài xế", "bước xuống", "bước lên", "mở cửa", "doanh nhân"), ["chauffeur car door", "businessman luxury car"], False),
+    (("đèn",), ["luxury car headlights night"], False),
+    (("chạy", "cung đường", "đường", "cao tốc", "ven biển"), ["luxury suv road", "luxury car driving highway"], False),
+]
+MAU = {"land cruiser": "toyota land cruiser", "lx": "lexus lx", "lexus": "lexus", "maybach": "mercedes maybach", "s-class": "mercedes s class", "s class": "mercedes s class", "g63": "mercedes g class", "g-class": "mercedes g class", "gls": "mercedes gls", "mercedes": "mercedes benz", "range rover": "range rover", "x7": "bmw x7", "7 series": "bmw 7 series", "bmw": "bmw", "q7": "audi q7", "q8": "audi q8", "a8": "audi a8", "audi": "audi", "cayenne": "porsche cayenne", "porsche": "porsche", "bentley": "bentley", "rolls": "rolls royce", "volvo": "volvo"}
+
+def _khoa_oto(st, s):
+    """Danh sách từ khoá thử lần lượt cho 1 thẻ ô tô (đúng mẫu xe trước, rồi từ khoá Gemini, rồi chủ đề)."""
+    txt = (s.get("anh", "") + " " + s.get("h", "") + " " + st.get("title", "")).lower()
+    mo = (s.get("anh", "") + " " + re.sub(r"<[^>]+>", "", s.get("h", ""))).lower()
+    qs, noi = [], False
+    xe = [x.lower() for x in st.get("xe", []) if isinstance(x, str)]
+    for k, v in MAU.items():
+        if k in txt and v not in xe: xe.append(v)
+    for tu, kws, nt in CHU_DE:
+        if any(t in mo for t in tu):
+            noi = noi or nt
+            if xe and not nt: qs.append(f"{xe[0]} {kws[0].replace('luxury car', '').replace('luxury suv', '').strip()}".strip())
+            qs += kws; break
+    else:
+        if xe: qs += xe[:2]
+    qs.insert(0 if not xe else len(qs) // 2, s["q"])
+    suv = "suv" in txt or "gầm cao" in txt
+    qs = qs[:4] + xe[:2] + (["black suv", "luxury suv"] if suv else ["black luxury sedan"]) + qs[4:]
+    out = []
+    for q in qs:
+        if q and q not in out: out.append(q)
+    out = out[:8]
+    can = SAU if any(t in mo for t in ("ghế sau", "khoang sau", "băng sau")) else LAI if "vô lăng" in mo else () if noi else GAM if suv else ()
+    return out, noi, xe, can
+
+SAU = ("rear", "back seat", "backseat", "limousine", "s-class", "maybach", "rolls")
+LAI = ("steering", "dashboard", "cockpit")
+GAM = ("suv", "land cruiser", "range rover", "land rover", "jeep", "4x4", "lexus", "x5", "x7", "gls", "g-class", "q7", "q8", "cayenne", "volvo")
+
+def _diem(h, ws, xe, noi, can=(), muc=2, den=False):
+    """muc 2: chặt (xe là chủ thể ở 2 tag đầu + đúng loại thẻ); 1: bỏ yêu cầu đúng loại; 0: xe trong 3 tag đầu."""
+    t = h.get("tags", "").lower(); tg = [x.strip() for x in t.split(",")]
+    if not any(x in t for x in XE) or any(x in t for x in XAU) or "limo" in tg: return None
+    if noi and not any(x in t for x in TRONG): return None
+    if not noi and not any(x in ", ".join(tg[:2 if muc else 3]) for x in XE): return None
+    if not noi and any(x in ", ".join(tg[:2]) for x in TRONG + LAI + ("console",)): return None  # thẻ ngoại thất không lấy ảnh nội thất
+    if muc == 2 and can and not any(x in t for x in can): return None
+    mau = sum((" ".join(m.split()[1:]) in t) * 15 + (m.split()[0] in t) * 5 for m in xe if " " in m)
+    return (sum(w in t for w in ws) * 10 + sum(x in t for x in SANG) * 6 + mau
+            + (den and "black" in t) * 8 + min(h.get("likes", 0), 300) / 60 + (h.get("imageWidth", 0) >= 1600) * 2)
+
 def pixabay(data, b, only=None):
     """Cách nhanh (anh chọn 09/12): cloud tự tìm + tải ảnh Pixabay bằng key của anh. Không in key."""
     import urllib.request, urllib.parse, io
@@ -25,27 +82,46 @@ def pixabay(data, b, only=None):
         if only and st["id"] not in only: continue
         for k, s in enumerate(st["slides"], 1):
             if s.get("q") and not (s.get("img") and os.path.exists(os.path.join(BASE, s["img"]))): jobs.append((st, k, s))
-    def search(j):
-        q = j[2]["q"]; extra = {"category": "transportation"} if j[0]["channel"] == "oto" else {}
-        u = "https://pixabay.com/api/?" + urllib.parse.urlencode({**extra, "key": key, "q": q[:100], "image_type": "photo", "orientation": "horizontal", "safesearch": "true", "per_page": 20, "order": "popular"})
+    def search(qc):
+        q, cat = qc; extra = {"category": "transportation"} if cat else {}
+        u = "https://pixabay.com/api/?" + urllib.parse.urlencode({**extra, "key": key, "q": q[:100], "image_type": "photo", "orientation": "horizontal", "safesearch": "true", "per_page": 50 if cat else 20, "order": "popular"})
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return json.load(r).get("hits", [])
         except urllib.error.HTTPError as e:
             print("Pixabay lỗi", e.code); return []
-    with ThreadPoolExecutor(8) as ex: res = list(ex.map(search, jobs))
+        except Exception as e:
+            print("Pixabay lỗi", type(e).__name__); return []
+    # mỗi thẻ: danh sách từ khoá; ô tô thử nhiều từ khoá (đúng mẫu xe → Gemini → chủ đề → xe sang chung)
+    plan = []
+    for st, k, s in jobs:
+        if st["channel"] == "oto": qs, noi, xe, can = _khoa_oto(st, s)
+        else: qs, noi, xe, can = [s["q"]], False, [], ()
+        plan.append((qs, noi, xe, can))
+    keys = sorted({(q, st["channel"] == "oto") for (st, k, s), (qs, *_) in zip(jobs, plan) for q in qs})
+    with ThreadPoolExecutor(8) as ex: cache = dict(zip(keys, ex.map(search, keys)))
     picks = []
-    for (st, k, s), hits in zip(jobs, res):
-        ws = [w for w in s["q"].lower().split() if len(w) > 2]
-        sc = lambda h: sum(w in h.get("tags", "").lower() for w in ws) * 10 + (h.get("imageWidth", 0) >= 1200)
+    for (st, k, s), (qs, noi, xe, can) in zip(jobs, plan):
+        oto = st["channel"] == "oto"
+        hits, seen = [], set()
+        for q in qs:
+            for h in cache.get((q, oto), []):
+                if h["id"] not in seen: seen.add(h["id"]); hits.append(h)
         cand = [h for h in hits if h["id"] not in used]
-        if st["channel"] == "oto":  # 10/12 anh: ảnh phải đúng hãng; loại ảnh có hãng xe KHÁC với chữ trên thẻ
-            txt = json.dumps(s, ensure_ascii=False).lower()
-            other = lambda h: any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)
-            cand = [h for h in cand if not other(h)]
-        if st["channel"] == "oto":  # 14/12: ảnh ô tô phải có xe/nội thất xe thật, không lấy nhà, phong cảnh
-            XE = ("car", "suv", "auto", "vehicle", "automobile", "jeep", "sedan", "limousine", "interior", "steering", "dashboard", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
-            cand = [h for h in cand if any(x in h.get("tags", "").lower() for x in XE)]
-        h = max(cand, key=sc) if cand else None
+        if oto:  # 10/12 anh: ảnh phải đúng hãng; loại ảnh có hãng xe KHÁC với chữ trên thẻ
+            txt = (json.dumps(s, ensure_ascii=False) + " " + st.get("title", "") + " " + " ".join(xe)).lower()
+            cand = [h for h in cand if not any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)]
+            ws = [w for w in " ".join(qs[:3]).lower().split() if len(w) > 2]
+            den = "đen" in s.get("anh", "").lower()
+            for muc in (2, 1, 0):
+                sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can, muc, den)] if d is not None]
+                if sc: break
+            if os.environ.get("ANH_DEBUG"):
+                print("DBG", st["id"], k, "muc", muc, len(hits), [(round(d), x["id"], x["tags"]) for d, x in sorted(sc, key=lambda y: -y[0])[:3]])
+            h = max(sc, key=lambda x: x[0])[1] if sc else None
+        else:
+            ws = [w for w in s["q"].lower().split() if len(w) > 2]
+            sc = lambda h: sum(w in h.get("tags", "").lower() for w in ws) * 10 + (h.get("imageWidth", 0) >= 1200)
+            h = max(cand, key=sc) if cand else None
         if h: used.add(h["id"]); picks.append((st, k, s, h))
     def get(p):
         st, k, s, h = p; n = name(b, st, k)
@@ -56,13 +132,6 @@ def pixabay(data, b, only=None):
     def safe(p):
         try: get(p)
         except Exception as e: print("tải lỗi", name(b, p[0], p[1]), type(e).__name__)
-    if any(st["channel"] == "oto" for st, k, s in jobs):  # thẻ ô tô chưa có ảnh: tìm lại bằng từ khoá ngắn "<2 chữ đầu> car"
-        lo = [(st, k, s) for st, k, s in jobs if st["channel"] == "oto" and not any(p[0] is st and p[1] == k for p in picks)]
-        for (st, k, s) in lo:
-            q0 = s["q"]; s["q"] = " ".join([w for w in q0.split() if w.lower() not in ("car", "suv")][:2] + ["car"])
-            hits = search((st, k, s)); s["q"] = q0
-            cand = [h for h in hits if h["id"] not in used and any(x in h.get("tags", "").lower() for x in ("car", "suv", "auto", "vehicle", "interior"))]
-            if cand: used.add(cand[0]["id"]); picks.append((st, k, s, cand[0]))
     with ThreadPoolExecutor(8) as ex: list(ex.map(safe, picks))
     print(f"ảnh Pixabay: {len(picks)}/{len(jobs)}")
 
