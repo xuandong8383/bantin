@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797252961802,
+ "state": "xong",
+ "step": "",
+ "at": 1797253405841,
  "files": [
   "anh/2026-12-14/tin-1-bds/slide-01-b41684.jpg",
   "anh/2026-12-14/tin-1-bds/slide-02-25a985.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-14/tin-1-bds/caption.txt",
   "anh/2026-12-14/tin-1-bds/nguon.txt"
  ],
- "caption": "3 ngân hàng hạ lãi suất về 6,5%, tỷ giá USD hạ nhiệt cuối năm 📉\nLướt xem biến động lãi suất và tỷ giá (theo báo 13/12, tham khảo).\nLãi suất giảm, anh chị chọn gửi tiếp hay mua BĐS? Comment GỬI hoặc BĐS.\n\n#batdongsan #taichinh #laisuat #bietthu #dautu"
+ "caption": "3 ngân hàng hạ lãi suất về 6,5%, tỷ giá USD hạ nhiệt cuối năm 📉\nLướt xem biến động lãi suất và tỷ giá (theo báo 13/12, tham khảo).\nLãi suất giảm, anh chị chọn gửi tiếp hay mua BĐS? Comment GỬI hoặc BĐS.\n\n#batdongsan #taichinh #laisuat #bietthu #dautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719144054910453781",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
