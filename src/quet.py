@@ -11,7 +11,7 @@ import kho
 VN = timezone(timedelta(hours=7))
 NOW = datetime.now(VN)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"] if m]  # 14/12: 2.5/2.0-flash Google đã tắt
 
 FEEDS = {
     "bds": ["https://vnexpress.net/rss/bat-dong-san.rss", "https://dantri.com.vn/rss/bat-dong-san.rss", "https://cafef.vn/bat-dong-san.rss",
