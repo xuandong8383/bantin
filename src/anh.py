@@ -50,7 +50,7 @@ def _khoa_oto(st, s):
         if q and q not in out: out.append(q)
     out = out[:7]
     can = SAU if any(t in mo for t in ("ghế sau", "khoang sau", "băng sau")) else LAI if "vô lăng" in mo else () if noi else GAM if suv else ()
-    return out[:5], noi, xe, can
+    return out, noi, xe, can
 
 SAU = ("rear", "back seat", "backseat", "limousine", "s-class", "maybach", "rolls")
 LAI = ("steering", "dashboard", "cockpit")
