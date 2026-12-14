@@ -1,0 +1,25 @@
+Gemini: gemini-flash-latest HTTP 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+SUV cỡ lớn Nhật tầm bốn tỷ: Vị thế ngầm của người kín tiếng ['toyota land cruiser', 'lexus lx']
+   ['toyota land cruiser villa', 'luxury car villa', 'black full size luxury suv', 'luxury car mansion', 'black car hotel']
+   ['toyota land cruiser villa', 'luxury car villa', 'businessman exiting black suv car', 'luxury car mansion', 'black car hotel']
+   ['toyota land cruiser villa', 'luxury car villa', 'luxury suv car parked', 'luxury car mansion', 'black car hotel']
+   ['luxury car rear seat', 'suv rear seat interior leather', 'car back seat leather', 'black luxury suv', 'luxury car']
+   ['toyota land cruiser road', 'luxury suv driving road sunset', 'luxury suv road', 'luxury car driving highway', 'black luxury suv']
+Gemini: gemini-flash-latest HTTP 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+Xe sang chuyển sang hybrid và điện: Gu chọn xe của người kỹ tính ['porsche cayenne hybrid', 'mercedes s-class']
+   ['luxury car interior', 'luxury car interior lighting', 'car interior leather', 'black luxury sedan', 'luxury car']
+   ['luxury car rear seat', 'luxury car rear seat view', 'car back seat leather', 'black luxury sedan', 'luxury car']
+   ['luxury car steering wheel', 'luxury car steering wheel leather', 'car steering wheel leather', 'black luxury sedan', 'luxury car']
+   ['porsche cayenne hybrid villa', 'luxury car villa', 'luxury suv driveway villa', 'luxury car mansion', 'black car hotel']
+   ['porsche cayenne hybrid villa', 'luxury car villa', 'chauffeur opening car door luxury', 'luxury car mansion', 'black car hotel']
+ảnh Pixabay: 10/10
+https://pixabay.com/photos/car-vehicle-road-highway-5667107/
+https://pixabay.com/photos/villa-house-apartment-building-6482430/
+https://pixabay.com/photos/car-auto-vehicle-automobile-2272458/
+https://pixabay.com/photos/car-transportation-system-vehicle-3168762/
+https://pixabay.com/photos/casablanca-cars-luxury-cars-hassan2-1650772/
+https://pixabay.com/photos/mercedes-benz-automobile-car-gt-2498264/
+https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/
+https://pixabay.com/photos/car-interior-vehicle-auto-1744903/
+https://pixabay.com/photos/villa-home-dream-home-house-luxury-340451/
+https://pixabay.com/photos/limousine-car-luxury-limo-vehicle-601462/
