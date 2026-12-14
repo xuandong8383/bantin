@@ -13,7 +13,7 @@ for st in d["stories"]:
         except BaseException as e:
             print("gemini", e)
     print(st["title"], st.get("xe"))
-    for s in st["slides"]: print("  ", anh._khoa_oto(st, s)[0])
+    for s in st["slides"]: print("  ", anh._khoa_oto(st, s)[0::3])
 anh.pixabay(d, "demo-anh")
 kho.wj(kho.p("demo-anh", "stories.json"), d)
 for st in d["stories"]:

@@ -13,7 +13,7 @@ KEYF = os.path.expanduser("~/.config/bantin/pixabay-key")
 BRANDS = ["toyota", "lexus", "mercedes", "bmw", "audi", "porsche", "ferrari", "lamborghini", "bentley", "rolls", "land rover", "range rover", "volvo", "hyundai", "kia", "mazda", "honda", "ford", "tesla", "vinfast", "mg ", "haval", "subaru", "nissan", "mitsubishi", "volkswagen", "vw", "jeep", "chevrolet", "peugeot", "maserati", "mini", "jaguar", "cadillac", "byd", "gwm", "great wall"]
 # --- 14/12 chọn ảnh ô tô: nhiều từ khoá/thẻ, loại ảnh lạc đề, chấm điểm xe sang ---
 XE = ("car", "suv", "auto", "vehicle", "automobile", "sedan", "limousine", "interior", "steering", "dashboard", "cockpit", "porsche", "mercedes", "bmw", "audi", "lexus", "toyota", "land rover", "range rover", "bentley", "rolls", "maybach")
-XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
+XAU = ("umbrella", "rain", "snow", "winter", "mud", "dirt", "accident", "crash", "wreck", "rust", "abandoned", "oldtimer", "vintage", "classic", "retro", "antique", "toy", "miniature", "lego", "model car", "cushion", "accessories", "illustration", "drawing", "render", "3d", "cartoon", "police", "taxi", "truck", "bus", "tractor", "ambulance", "race", "racing", "rally", "tuning", "junk", "scrap", "broken", "repair", "mechanic", "tire", "wheel rim", "flood", "fire", "smoke", "camper", "caravan", "convertible", "cabrio", "roadster", "sports car", "supercar", "stretch", "wedding", "rendering", "architecture", "construction", "pickup", "van", "motorcycle", "bike", "parking lot", "traffic jam", "toddler", "child", "dog", "cat")
 SANG = ("luxury", "luxurious", "premium", "elegant", "limousine", "leather", "mercedes", "benz", "maybach", "bmw", "audi", "lexus", "bentley", "rolls", "range rover", "land rover", "land cruiser", "porsche", "black car", "black suv", "chauffeur", "villa", "mansion", "hotel", "night")
 TRONG = ("interior", "seat", "steering", "dashboard", "cockpit", "cabin", "leather")
 CHU_DE = [  # (chữ trong mô tả ảnh tiếng Việt, từ khoá Pixabay dự phòng, cần tag nội thất?)
@@ -48,12 +48,20 @@ def _khoa_oto(st, s):
     out = []
     for q in qs:
         if q and q not in out: out.append(q)
-    return out[:5], noi, xe
+    can = SAU if any(t in mo for t in ("ghế sau", "khoang sau", "băng sau")) else LAI if "vô lăng" in mo else () if noi else GAM if suv else ()
+    return out[:5], noi, xe, can
 
-def _diem(h, ws, xe, noi):
-    t = h.get("tags", "").lower()
-    if not any(x in t for x in XE) or any(x in t for x in XAU): return None
+SAU = ("rear", "back seat", "backseat", "limousine", "s-class", "maybach", "rolls")
+LAI = ("steering", "dashboard", "cockpit")
+GAM = ("suv", "land cruiser", "range rover", "land rover", "jeep", "4x4", "lexus", "x5", "x7", "gls", "g-class", "q7", "q8", "cayenne", "volvo")
+
+def _diem(h, ws, xe, noi, can=(), chat=True):
+    t = h.get("tags", "").lower(); tg = [x.strip() for x in t.split(",")]
+    if not any(x in t for x in XE) or any(x in t for x in XAU) or "limo" in tg: return None
     if noi and not any(x in t for x in TRONG): return None
+    if chat:  # lượt chặt: ảnh ngoài xe phải có xe là chủ thể (tag đầu); thẻ ghế sau/vô lăng/SUV phải đúng loại
+        if not noi and not any(x in ", ".join(tg[:2]) for x in XE): return None
+        if can and not any(x in t for x in can): return None
     return (sum(w in t for w in ws) * 10 + sum(x in t for x in SANG) * 6
             + sum(any(p in t for p in m.split()[-1:]) for m in xe) * 15
             + min(h.get("likes", 0), 300) / 60 + (h.get("imageWidth", 0) >= 1600) * 2)
@@ -84,13 +92,13 @@ def pixabay(data, b, only=None):
     # mỗi thẻ: danh sách từ khoá; ô tô thử nhiều từ khoá (đúng mẫu xe → Gemini → chủ đề → xe sang chung)
     plan = []
     for st, k, s in jobs:
-        if st["channel"] == "oto": qs, noi, xe = _khoa_oto(st, s)
-        else: qs, noi, xe = [s["q"]], False, []
-        plan.append((qs, noi, xe))
-    keys = sorted({(q, st["channel"] == "oto") for (st, k, s), (qs, _, _) in zip(jobs, plan) for q in qs})
+        if st["channel"] == "oto": qs, noi, xe, can = _khoa_oto(st, s)
+        else: qs, noi, xe, can = [s["q"]], False, [], ()
+        plan.append((qs, noi, xe, can))
+    keys = sorted({(q, st["channel"] == "oto") for (st, k, s), (qs, *_) in zip(jobs, plan) for q in qs})
     with ThreadPoolExecutor(8) as ex: cache = dict(zip(keys, ex.map(search, keys)))
     picks = []
-    for (st, k, s), (qs, noi, xe) in zip(jobs, plan):
+    for (st, k, s), (qs, noi, xe, can) in zip(jobs, plan):
         oto = st["channel"] == "oto"
         hits, seen = [], set()
         for q in qs:
@@ -101,7 +109,8 @@ def pixabay(data, b, only=None):
             txt = (json.dumps(s, ensure_ascii=False) + " " + st.get("title", "") + " " + " ".join(xe)).lower()
             cand = [h for h in cand if not any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)]
             ws = [w for w in " ".join(qs[:3]).lower().split() if len(w) > 2]
-            sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi)] if d is not None]
+            sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can)] if d is not None]
+            if not sc: sc = [(d, h) for h in cand for d in [_diem(h, ws, xe, noi, can, False)] if d is not None]
             h = max(sc, key=lambda x: x[0])[1] if sc else None
         else:
             ws = [w for w in s["q"].lower().split() if len(w) > 2]

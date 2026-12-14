@@ -92,7 +92,11 @@
     }
    ],
    "_tin_goc": "Nissan Việt Nam xác nhận sắp bán Patrol, thêm đối thủ cho Land Cruiser",
-   "_loi": []
+   "_loi": [],
+   "xe": [
+    "toyota land cruiser",
+    "lexus lx"
+   ]
   },
   {
    "id": "xe-sang-hybrid-hay-dien",
@@ -184,7 +188,11 @@
     }
    ],
    "_tin_goc": "Lexus ES và NX thế hệ mới chỉ có bản hybrid và thuần điện",
-   "_loi": []
+   "_loi": [],
+   "xe": [
+    "porsche cayenne hybrid",
+    "mercedes s-class"
+   ]
   }
  ],
  "log": [
