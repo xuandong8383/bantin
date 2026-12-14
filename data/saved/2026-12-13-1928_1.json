@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797262115050,
+ "state": "xong",
+ "step": "",
+ "at": 1797262182862,
  "files": [
   "anh/2026-12-13-1928/tin-1-oto/slide-01-22a921.jpg",
   "anh/2026-12-13-1928/tin-1-oto/slide-02-fa4b72.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-13-1928/tin-1-oto/caption.txt",
   "anh/2026-12-13-1928/tin-1-oto/nguon.txt"
  ],
- "caption": "Bugatti Tourbillon độc bản 1.775 mã lực: Có tiền cũng không mua được 🔥\nLướt xem kiệt tác V16 hút khí tự nhiên và gói Équipe Pur Sang (theo báo 11/12, tham khảo).\nAnh chị chọn siêu xe động cơ xăng thuần hay hybrid V16? Comment XĂNG hoặc HYBRID.\n\n#xesang #bugattitourbillon #sieuxe #hypercar #doanhnhan"
+ "caption": "Bugatti Tourbillon độc bản 1.775 mã lực: Có tiền cũng không mua được 🔥\nLướt xem kiệt tác V16 hút khí tự nhiên và gói Équipe Pur Sang (theo báo 11/12, tham khảo).\nAnh chị chọn siêu xe động cơ xăng thuần hay hybrid V16? Comment XĂNG hoặc HYBRID.\n\n#xesang #bugattitourbillon #sieuxe #hypercar #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719181940724910132",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
