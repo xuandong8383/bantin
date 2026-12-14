@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797262110269,
+ "state": "xong",
+ "step": "",
+ "at": 1797262177139,
  "files": [
   "anh/2026-12-12-2250/tin-3-phongthuy/slide-01-24b7ff.jpg",
   "anh/2026-12-12-2250/tin-3-phongthuy/slide-02-59cb34.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-12-2250/tin-3-phongthuy/caption.txt",
   "anh/2026-12-12-2250/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Nhà vệ sinh: 3 vị trí người xưa dặn tránh khi xây biệt thự 🏡\nTrên cửa chính, trên bếp, trên bàn thờ. Lướt xem cách xếp lại (văn hoá dân gian, tham khảo).\nNhà anh chị nhà vệ sinh đặt ở đâu? Lưu lại khi xây nhà.\n\n#phongthuy #xaynha #bietthu #nhadep #phongthuynhao"
+ "caption": "Nhà vệ sinh: 3 vị trí người xưa dặn tránh khi xây biệt thự 🏡\nTrên cửa chính, trên bếp, trên bàn thờ. Lướt xem cách xếp lại (văn hoá dân gian, tham khảo).\nNhà anh chị nhà vệ sinh đặt ở đâu? Lưu lại khi xây nhà.\n\n#phongthuy #xaynha #bietthu #nhadep #phongthuynhao",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719181761883965458",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
