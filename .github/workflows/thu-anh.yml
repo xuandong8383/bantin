@@ -16,6 +16,7 @@ jobs:
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          ANH_DEBUG: '1'
         run: python src/thu_anh.py 2>&1 | tee demo-anh/log.txt
       - name: Ve the PNG
         run: python src/render.py demo-anh/stories.json demo-anh/moi --png || true
