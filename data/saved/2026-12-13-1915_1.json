@@ -1,7 +1,7 @@
 {
  "state": "xong",
  "step": "",
- "at": 1797262180708,
+ "at": 1797262182051,
  "files": [
   "anh/2026-12-13-1915/tin-1-oto/slide-01-2a6d03.jpg",
   "anh/2026-12-13-1915/tin-1-oto/slide-02-403b07.jpg",
@@ -15,7 +15,7 @@
  "err": "",
  "tiktok": {
   "ok": true,
-  "id": "p_inbox_url~v2.7719181981497575431",
+  "id": "p_inbox_url~v2.7719181947939129345",
   "status": "SEND_TO_USER_INBOX"
  }
 }
