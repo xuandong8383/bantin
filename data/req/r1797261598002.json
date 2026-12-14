@@ -1,0 +1,46 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn",
+     "Hạ Long Xanh",
+     "Bất động sản hàng hiệu",
+     "Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)",
+     "Giữ tiền: vàng, đất hay gửi tiết kiệm",
+     "Thuế, pháp lý, thừa kế tài sản"
+    ],
+    "keyword": "Vin Olympic"
+   },
+   {
+    "id": "phongthuy",
+    "n": 2,
+    "topics": [
+     "Phong thuỷ biệt thự, nhà phố",
+     "Mệnh Kim, Mộc, Thuỷ, Hoả, Thổ nên có gì trong nhà",
+     "Năm Đinh Mùi 2027: tuổi nào thuận (tham khảo)",
+     "Nhân tướng học doanh nhân"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "Xe sang mới về Việt Nam",
+     "SUV cỡ lớn: Land Cruiser, Lexus LX, GLS",
+     "Giá lăn bánh, ưu đãi xe sang",
+     "Siêu xe, xe siêu sang",
+     "Xe điện cao cấp",
+     "Biển số đẹp, đấu giá biển số"
+    ],
+    "keyword": "Rx350"
+   }
+  ]
+ },
+ "at": 1797261615076
+}
