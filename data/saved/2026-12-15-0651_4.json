@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797299771577,
+ "state": "xong",
+ "step": "",
+ "at": 1797300123880,
  "files": [
   "anh/2026-12-15-0651/tin-4-oto/slide-01-747395.jpg",
   "anh/2026-12-15-0651/tin-4-oto/slide-02-d58e82.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-15-0651/tin-4-oto/caption.txt",
   "anh/2026-12-15-0651/tin-4-oto/nguon.txt"
  ],
- "caption": "Maserati cũ hay sedan mới: bài toán cảm xúc hay an toàn? 🏎️\nLướt xem 3 điều chỉ người từng chơi xe Ý mới thấm.\nAnh chị chọn cảm xúc khác biệt hay sự an tâm mỗi ngày?\n\n#xesang #maserati #quattroporte #doanhnhan"
+ "caption": "Maserati cũ hay sedan mới: bài toán cảm xúc hay an toàn? 🏎️\nLướt xem 3 điều chỉ người từng chơi xe Ý mới thấm.\nAnh chị chọn cảm xúc khác biệt hay sự an tâm mỗi ngày?\n\n#xesang #maserati #quattroporte #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719345134772701205",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
