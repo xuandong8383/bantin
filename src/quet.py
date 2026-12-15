@@ -109,7 +109,7 @@ Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu đ
 GOC_PT = ["Chọn thế đất & chọn căn", "Lưu ý từ bản vẽ", "Sân vườn, mặt nước & ánh sáng", "Gia đạo & không gian sinh hoạt", "Vượng khí làm ăn", "Chuẩn bị năm Đinh Mùi 2027"]
 CAM_PT = ["bùa", "bùa chú", "trấn yểm", "yểm", "đại kỵ", "đại hung", "rước họa", "rước hoạ", "tai họa", "tai hoạ", "xui xẻo", "xui", "tán gia bại sản",
           "phá sản", "mất của", "chết", "tử vong", "bệnh tật", "ly tán", "vận hạn", "giải hạn", "cúng giải", "kích tài lộc", "hút tài lộc", "tiền vào như nước",
-          "giàu sụ", "phát tài ngay", "đổi đời", "linh ứng", "thỉnh vật phẩm", "mua ngay", "liên hệ", "inbox", "zalo", "hotline", "sốc", "cấm kỵ", "tuyệt đối không được",
+          "giàu sụ", "phát tài ngay", "đổi đời", "linh ứng", "thỉnh vật phẩm", "mua ngay", "liên hệ", "inbox", "zalo", "hotline", "sốc", "cấm kỵ", "tuyệt đối không được", "người xưa dặn", "tụ lộc", "rước lộc",
           "kẻo", "coi chừng", "nguy hiểm"]
 LUAT_PT = """Bạn viết kênh TikTok ảnh cuộn "Chuyện Phong Thuỷ" (carousel dọc 9:16, tiếng Việt).
 NGƯỜI ĐỌC: người giàu, chủ doanh nghiệp, nhà đầu tư 35–60 tuổi đang có hoặc sắp mua biệt thự, liền kề, nhà có sân vườn/mặt nước. Họ quan tâm phong thuỷ dưới góc: vượng khí làm ăn, sự an tâm, gia đạo thuận hoà, kiến trúc – công năng thực tế, và tránh sai lầm tốn kém khi xây/sửa/chọn căn.
