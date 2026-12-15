@@ -1,0 +1,131 @@
+Gemini: gemini-flash-latest HTTP 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+phongthuy viết lại: ['bài 1: hook 13 chữ, tối đa 12']
+Gemini: gemini-flash-latest HTTP 429 b'{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'
+ảnh Pixabay: 10/10
+[
+ {
+  "id": "san-vuon-biet-thu-tu-khi",
+  "channel": "phongthuy",
+  "angle": "Sân vườn, mặt nước & ánh sáng",
+  "title": "Sân vườn biệt thự: 3 nguyên tắc người xưa dặn để tụ lộc",
+  "cta": "Khu vườn nhà anh chị, góc nào khiến gia đình cảm thấy bình yên nhất?",
+  "caption": "Sân vườn biệt thự: 3 nguyên tắc người xưa dặn để tụ lộc 🌳\nLướt xem 3 điều quan trọng trong quy hoạch không gian xanh.\nKhu vườn nhà anh chị, góc nào khiến gia đình cảm thấy bình yên nhất?",
+  "hashtags": [
+   "#phongthuy",
+   "#phongthuybietthu",
+   "#nhavuon",
+   "#kientruc",
+   "#bietthu"
+  ],
+  "sources": [],
+  "slides": [
+   {
+    "style": "cover",
+    "tag": "Sân vườn, mặt nước & ánh sáng",
+    "h": "Sân vườn biệt thự: <em>tụ khí</em> hay chỉ để đẹp?",
+    "lead": "Điều gia chủ cần cân nhắc khi quy hoạch không gian xanh.",
+    "v": "Sân vườn biệt thự rộng lớn, làm sao để tụ khí chứ không chỉ để ngắm? Lướt tiếp nhé.",
+    "anh": "Sân vườn biệt thự xanh mát, cây lớn và thảm cỏ",
+    "q": "luxury villa landscaped garden",
+    "img": "img/demo-pt__san-vuon-biet-thu-tu-khi-1.jpg",
+    "credit": "safary248 / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/villa-luxury-exterior-twilight-10488110/"
+   },
+   {
+    "tag": "Cây xanh",
+    "h": "Cây lớn trước nhà không che <em>tầm nhìn</em>",
+    "lead": "Quan niệm dân gian tránh cây to trước cửa chính để không cản sáng. Thực tế, tán cây quá rậm làm nhà thiếu nắng, ẩm thấp và khuất tầm nhìn ra ngoài.",
+    "hook": "Mặt nước thì sao?",
+    "v": "Cây lớn trước nhà không nên che khuất tầm nhìn và ánh sáng tự nhiên.",
+    "anh": "Cổng vào biệt thự thoáng đãng với cây xanh gọn gàng",
+    "q": "villa entrance driveway landscaping",
+    "img": "img/demo-pt__san-vuon-biet-thu-tu-khi-2.jpg",
+    "credit": "ArtisticOperations / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/gardening-garden-house-lawn-3248249/"
+   },
+   {
+    "tag": "Mặt nước",
+    "h": "Hồ nước gần nhà phải có <em>dòng chảy động</em>",
+    "lead": "Nước tù đọng dễ sinh muỗi và mùi ẩm. Dòng nước tuần hoàn nhẹ nhàng giúp điều hòa nhiệt độ, tăng độ ẩm vừa phải cho không gian sống.",
+    "hook": "Đường đi trong vườn?",
+    "v": "Hồ nước cần có dòng chảy tuần hoàn để không bị tù đọng và ẩm thấp.",
+    "anh": "Hồ cá koi hiện đại trong khuôn viên biệt thự",
+    "q": "modern villa koi pond water feature",
+    "img": "img/demo-pt__san-vuon-biet-thu-tu-khi-3.jpg",
+    "credit": "Lancier / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/koi-fish-fish-pond-water-koi-7071556/"
+   },
+   {
+    "tag": "Lối đi",
+    "h": "Đường dạo uốn lượn giúp <em>giữ nhịp</em>",
+    "lead": "Đường đi thẳng tắp khiến gió lùa mạnh vào nhà. Lối đi mềm mại uốn lượn quanh thảm cỏ giúp bước chân chậm lại, cảm giác thư thái hơn khi về nhà.",
+    "hook": "Góc nhìn tổng thể",
+    "v": "Đường dạo uốn lượn giúp nhịp bước chậm lại khi tiến về không gian chính.",
+    "anh": "Lối đi lát đá rợp bóng cây trong sân vườn biệt thự",
+    "q": "stone path in luxury garden",
+    "img": "img/demo-pt__san-vuon-biet-thu-tu-khi-4.jpg",
+    "credit": "kinkate / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/mountain-landscape-steps-stones-2031539/"
+   },
+   {
+    "tag": "Góc nhìn",
+    "h": "Khu vườn đẹp là nơi <em>nuôi dưỡng</em> tinh thần",
+    "lead": "Khu vườn nhà anh chị, góc nào khiến gia đình cảm thấy bình yên nhất?",
+    "v": "Khu vườn tốt là nơi nuôi dưỡng tinh thần sau ngày dài. Anh chị chia sẻ nhé.",
+    "anh": "Góc ngồi uống trà ngoài sân vườn biệt thự lúc hoàng hôn",
+    "q": "luxury patio seating garden sunset",
+    "img": "img/demo-pt__san-vuon-biet-thu-tu-khi-5.jpg",
+    "credit": "amazing_designs / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/outdoor-living-area-swimming-pool-10517292/"
+   }
+  ],
+  "_loi": []
+ },
+ {
+  "id": "cau-thang-biet-thu-giu-vuong-khi",
+  "channel": "phongthuy",
+  "angle": "Lưu ý từ bản vẽ",
+  "title": "Cầu thang biệt thự: 4 điều người xưa dặn để giữ vượng khí",
+  "cta": "Cầu thang nhà anh chị được bố trí ở vị trí nào để tiện sinh hoạt?",
+  "caption": "Cầu thang biệt thự: 4 điều cần lưu ý từ bản vẽ thiết kế 🏡\nLướt xem 4 điểm ảnh hưởng trực tiếp đến dòng khí trong nhà.\nCầu thang nhà anh chị được bố trí ở vị trí nào?",
+  "hashtags": [
+   "#phongthuy",
+   "#phongthuybietthu",
+   "#kientruc",
+   "#bietthu",
+   "#noithat"
+  ],
+  "sources": [],
+  "slides": [
+   {
+    "style": "cover",
+    "tag": "Lưu ý từ bản vẽ",
+    "h": "Cầu thang biệt thự: vì sao là <em>xương sống</em>?",
+    "lead": "Điểm kết nối các tầng ảnh hưởng lớn đến không gian.",
+    "v": "Cầu thang biệt thự không chỉ là lối đi mà còn là trục kết nối không gian. Lướt tiếp nhé.",
+    "anh": "Cầu thang xoắn ốc sang trọng trong biệt thự cao cấp",
+    "q": "luxury modern staircase interior",
+    "img": "img/demo-pt__cau-thang-biet-thu-giu-vuong-khi-1.jpg",
+    "credit": "5460160 / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/marble-chair-kitchen-modern-4062830/"
+   },
+   {
+    "tag": "Vị trí",
+    "h": "Không đặt chân cầu thang <em>đối diện cửa</em>",
+    "lead": "Quan niệm cho rằng khí xộc thẳng lên lầu. Thực tế, vừa mở cửa đã thấy ngay luồng di chuyển gấp gáp tạo cảm giác bất an cho người bước vào.",
+    "hook": "Độ dốc cầu thang?",
+    "v": "Chân cầu thang đối diện cửa chính tạo cảm giác bất an khi bước vào nhà.",
+    "anh": "Sảnh biệt thự rộng với cầu thang lệch sang một bên",
+    "q": "spacious villa foyer staircase",
+    "img": "img/demo-pt__cau-thang-biet-thu-giu-vuong-khi-2.jpg",
+    "credit": "Tama66 / Pixabay",
+    "imgsrc": "https://pixabay.com/photos/staircase-foyer-residence-stairs-3728350/"
+   },
+   {
+    "tag": "Độ dốc",
+    "h": "Cầu thang <em>êm chân</em> giữ an toàn",
+    "lead": "Bậc quá cao hoặc quá dốc khiến người lớn tuổi và trẻ nhỏ mệt mỏi. Độ cao vừa phải, mặt bậc rộng giúp mỗi bước di chuyển vững chãi, nhẹ nhàng.",
+    "hook": "Ánh sáng khu vực này?",
+    "v": "Cầu thang có độ dốc vừa phải giúp các thành viên di chuyển an toàn.",
+    "anh": "Cầu thang gỗ kính có đèn hắt bậc sáng sủa",
+    "q": "modern staircase warm lighti
