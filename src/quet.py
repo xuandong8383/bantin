@@ -71,14 +71,14 @@ Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu đ
 # 15/12 anh duyệt: kênh "Xuân Đông BĐS" viết theo góc nhìn CỐ VẤN TÀI SẢN cho người có 10–50 tỷ, không đưa tin thời sự.
 BDS_BO = ["nhà ở xã hội", "noxh", "nhà xã hội", "chung cư giá rẻ", "chung cư bình dân", "căn hộ giá rẻ", "nhà giá rẻ", "thu nhập thấp",
           "người thu nhập thấp", "công nhân", "nhà trọ", "phòng trọ", "ký túc xá", "vay mua nhà lần đầu", "gói vay 120", "gói 120.000",
-          "người trẻ mua nhà", "mua nhà dưới", "tranh chấp thừa kế", "chia thừa kế", "anh em", "ly hôn", "vợ chồng", "mẹ chồng", "con dâu",
+          "người trẻ mua nhà", "người trẻ", "mua nhà dưới", "voucher", "nội thất", "cây cảnh", "tái định cư", "tranh chấp thừa kế", "chia thừa kế", "anh em", "ly hôn", "vợ chồng", "mẹ chồng", "con dâu",
           "đánh nhau", "hàng xóm", "cưỡng chế", "lừa đảo", "bắt tạm giam", "khởi tố", "truy nã", "chết", "tử vong", "cháy", "sập",
           "nhà ống", "đất nền tỉnh lẻ", "chung cư mini", "sổ hồng chung cư cũ"]
 BDS_GIU = ["lãi suất", "tỷ giá", "tín dụng", "dòng tiền", "ngân hàng nhà nước", "trái phiếu", "lạm phát", "vàng", "chứng khoán", "fdi", "gdp",
            "cao tốc", "đường sắt", "metro", "sân bay", "cảng", "cây cầu", "cầu vượt", "vành đai", "hạ tầng", "quốc lộ 18", "hà nội - hải phòng", "hải phòng",
            "quảng ninh", "hạ long", "vân đồn", "quảng yên", "móng cái", "quy hoạch", "đại đô thị", "khu đô thị", "đô thị biển", "siêu dự án",
            "biệt thự", "liền kề", "shophouse", "thấp tầng", "nhà phố", "dinh thự", "nghỉ dưỡng", "second home", "ngôi nhà thứ hai", "resort",
-           "hàng hiệu", "branded", "vinhomes", "vingroup", "global gate", "hạ long xanh", "sun group", "masterise", "đấu giá đất", "đấu giá",
+           "hàng hiệu", "branded", "vinhomes", "vingroup", "tập đoàn", "tháp", "cao ốc", "văn phòng hạng a", "global gate", "hạ long xanh", "sun group", "masterise", "đấu giá đất", "đấu giá",
            "giá đất", "bảng giá đất", "thuế", "luật đất đai", "sổ đỏ", "pháp lý dự án", "khách nước ngoài", "người nước ngoài", "siêu giàu", "giới giàu"]
 GOC_BDS = ["Dòng tiền & lãi suất", "Hạ tầng & quy hoạch", "Chọn tài sản thấp tầng", "Second home & nghỉ dưỡng"]
 CAM_BDS = ["sốc", "gây sốt", "sốt đất", "cháy hàng", "hot", "chốt ngay", "chốt đơn", "mua ngay", "liên hệ", "inbox", "hotline", "zalo",
@@ -95,7 +95,7 @@ CẤU TRÚC 5 thẻ (slides):
 - Thẻ 2–4: mỗi thẻ MỘT luận điểm sắc bén (cơ hội / rủi ro / nguyên tắc chọn tài sản). "tag" = 2–3 chữ tên luận điểm (vd "Cơ hội", "Rủi ro", "Nguyên tắc"); "h" = câu luận điểm ≤ 55 ký tự, có <em>; "lead" = 1–2 câu phân tích. TỔNG chữ "h" + "lead" mỗi thẻ 30–45 chữ (đếm từng tiếng). Có thể thêm "big" + "bigl" (tối đa 1 con số cả bài, phải có NGUYÊN VĂN trong bài nguồn). Thẻ 2–4 có "hook" (≤ 28 ký tự, gợi lướt tiếp).
 - Thẻ 5 (chốt): "tag" "Góc nhìn"; "h" = 1 nhận định đắt giá ≤ 55 ký tự; "lead" = 1 CÂU HỎI MỞ tinh tế (= "cta") kéo nhà đầu tư vào bình luận tranh luận (không phải CÓ/KHÔNG, không mời mua). Không hook, không "follow".
 - Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên (số đọc thành chữ, vd "6 phẩy 5 phần trăm").
-- Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt (kiến trúc biệt thự, đô thị ven biển, vịnh Hạ Long, cảnh quan sang trọng, ánh sáng tự nhiên đẹp, hạ tầng thật như cầu/cao tốc khi thẻ nói về hạ tầng). Không hình vẽ, không người mẫu, không ảnh văn phòng chung chung.
+- Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt (kiến trúc biệt thự, đô thị ven biển, vịnh Hạ Long, cảnh quan sang trọng, ánh sáng tự nhiên đẹp, hạ tầng thật như cầu/cao tốc khi thẻ nói về hạ tầng). Không hình vẽ, không mô hình nhà/đồ chơi, không ảnh tiền, không người mẫu, không ảnh văn phòng chung chung, không ảnh quá tối.
 - Mỗi thẻ: "q" = 2–5 từ khoá TIẾNG ANH để tìm đúng ảnh đó trên Pixabay (vd "luxury villa exterior", "modern villa pool sunset", "coastal city aerial", "Halong Bay Vietnam", "highway bridge aerial").
 - "angle" = 1 trong 4 góc trên (đúng chữ). "cta" = câu hỏi mở ≤ 90 ký tự (vd "Với anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?").
 - CHỈ dùng số liệu có trong bài nguồn. Không bịa số, không bịa giá, không khẳng định giá sẽ tăng.
@@ -135,10 +135,11 @@ def loi_bds(st):
 
 def hop_tep_bds(i):
     """Lọc tin BĐS lệch tệp (15/12): bỏ NOXH, chung cư bình dân, vay thu nhập thấp, drama; chỉ giữ 5 nhóm tin."""
-    txt = bo_dau(i["t"] + " " + i["m"])
-    if any(bo_dau(w) in txt for w in BDS_BO):
+    txt = unicodedata.normalize("NFC", i["t"] + " " + i["m"]).lower()  # so CÓ DẤU, nguyên từ: "cảng" khác "càng", "sập" khác "sắp"
+    co = lambda w: re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", txt)
+    if any(co(w) for w in BDS_BO):
         return False
-    return any(bo_dau(w) in txt for w in BDS_GIU)
+    return any(co(w) for w in BDS_GIU)
 
 
 def loi_oto(st):
