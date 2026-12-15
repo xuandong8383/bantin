@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797299779368,
+ "state": "xong",
+ "step": "",
+ "at": 1797300124829,
  "files": [
   "anh/2026-12-15-0651/tin-2-phongthuy/slide-01-651ff1.jpg",
   "anh/2026-12-15-0651/tin-2-phongthuy/slide-02-85a27c.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-15-0651/tin-2-phongthuy/caption.txt",
   "anh/2026-12-15-0651/tin-2-phongthuy/nguon.txt"
  ],
- "caption": "Phòng làm việc doanh nhân: 4 điều người xưa dặn để tài lộc hanh thông 💼\nBàn hướng ra cửa, sau lưng vững chãi, không ngồi dưới xà... Lướt xem (văn hoá dân gian, tham khảo).\nPhòng làm việc của anh chị đã chuẩn chưa? Lưu lại để nhớ.\n\n#phongthuy #phongthuydoanhnhan #bietthu #doanhnhan #phonglamviec"
+ "caption": "Phòng làm việc doanh nhân: 4 điều người xưa dặn để tài lộc hanh thông 💼\nBàn hướng ra cửa, sau lưng vững chãi, không ngồi dưới xà... Lướt xem (văn hoá dân gian, tham khảo).\nPhòng làm việc của anh chị đã chuẩn chưa? Lưu lại để nhớ.\n\n#phongthuy #phongthuydoanhnhan #bietthu #doanhnhan #phonglamviec",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719345136227846151",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
