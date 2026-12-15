@@ -119,6 +119,9 @@ def pixabay(data, b, only=None):
                 print("DBG", st["id"], k, "muc", muc, len(hits), [(round(d), x["id"], x["tags"]) for d, x in sorted(sc, key=lambda y: -y[0])[:3]])
             h = max(sc, key=lambda x: x[0])[1] if sc else None
         else:
+            if st["channel"] == "bds":  # 15/12: BĐS chỉ ảnh chụp thật kiến trúc/cảnh quan, bỏ mô hình, đồ chơi, tiền, hình vẽ
+                XAU_BDS = ("miniature", "model", "toy", "3d", "render", "illustration", "drawing", "sketch", "piggy", "money", "coins", "dollar", "euro", "clipart", "puzzle", "monopoly")
+                cand = [h for h in cand if not any(x in h.get("tags", "").lower() for x in XAU_BDS)]
             ws = [w for w in s["q"].lower().split() if len(w) > 2]
             sc = lambda h: sum(w in h.get("tags", "").lower() for w in ws) * 10 + (h.get("imageWidth", 0) >= 1200)
             h = max(cand, key=sc) if cand else None

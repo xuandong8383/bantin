@@ -1,105 +1,63 @@
 {
  "bds": {
-  "id": "bds-hlx-tangvon-528k",
+  "id": "lai-suat-thap-tien-lon-nam-o-dau",
   "channel": "bds",
-  "title": "Hạ Long Xanh tăng vốn lên 528.480 tỷ: thêm hơn 71.800 tỷ",
-  "caption": "Hạ Long Xanh tăng vốn lên 528.480 tỷ, thêm hơn 71.800 tỷ 🏙️\n6.200 ha ở Hạ Long, Quảng Yên, dự kiến hơn 244.000 dân. Lướt xem con số (theo báo 12/12, tham khảo).\nAnh chị thấy Hạ Long sắp thành đô thị lớn chưa? Comment CÓ hoặc CHƯA.",
+  "angle": "Dòng tiền & lãi suất",
+  "title": "Lãi suất thấp kéo dài: người có 20 tỷ nên giữ tài sản ra sao?",
+  "cta": "Với anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
+  "caption": "Lãi suất thấp kéo dài, tiền lớn nên nằm ở biệt thự hay ngân hàng? 🌊\nLướt xem 3 nguyên tắc người giữ tài sản lâu năm hay dùng (theo báo 12/12).\nVới anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
   "hashtags": [
-   "#halongxanh",
-   "#vinhomesglobalgate",
    "#batdongsan",
+   "#bietthu",
+   "#laisuat",
    "#halong",
-   "#quangninh"
+   "#nhadautu"
   ],
-  "sources": [
-   [
-    "Dân trí 12/12/2026",
-    "https://dantri.com.vn/bat-dong-san/vingroup-dieu-chinh-tang-von-du-an-ha-long-xanh-20261212145207907.htm"
-   ]
-  ],
+  "sources": [],
   "slides": [
    {
     "style": "cover",
-    "tag": "Mở đầu",
-    "h": "Hạ Long Xanh <em>tăng vốn</em> lên 528.480 tỷ",
-    "lead": "Hội đồng quản trị Vingroup thông qua ngày 11/12.",
-    "v": "Dự án Hạ Long Xanh vừa được điều chỉnh tăng vốn lên 528 nghìn 480 tỷ đồng. Lướt tiếp nhé.",
-    "q": "Halong Bay Vietnam aerial"
+    "tag": "Dòng tiền & lãi suất",
+    "h": "Lãi suất thấp: <em>tiền lớn</em> nên nằm ở đâu?",
+    "lead": "Câu hỏi của người đang cầm 10–50 tỷ.",
+    "v": "Lãi suất thấp kéo dài, người đang cầm vài chục tỷ nên để tiền ở đâu? Lướt tiếp nhé.",
+    "anh": "Biệt thự ven biển lúc hoàng hôn, ánh sáng tự nhiên",
+    "q": "luxury villa sea sunset"
    },
    {
-    "tag": "Con số",
-    "big": "+71.800 tỷ",
-    "bigl": "so với công bố tháng 10/2025",
-    "h": "Vốn tăng qua <em>từng năm</em>",
-    "spec": [
-     [
-      "232.369 tỷ",
-      "năm 2020"
-     ],
-     [
-      "456.640 tỷ",
-      "tháng 10/2025"
-     ],
-     [
-      "528.480 tỷ",
-      "tháng 12/2026"
-     ]
-    ],
-    "hook": "Tiền đổ vào đâu?",
-    "v": "Năm 2020 vốn là 232 nghìn 369 tỷ. Tháng 10 năm 2025 khoảng 456 nghìn 640 tỷ. Nay lên 528 nghìn 480 tỷ, tăng hơn 71 nghìn 800 tỷ.",
-    "q": "city skyline construction cranes"
+    "tag": "Cơ hội",
+    "h": "Tiền gửi <em>mất sức</em> khi lãi suất đi ngang",
+    "lead": "Khi lãi tiết kiệm chỉ vừa bù lạm phát, tài sản thật có quỹ đất giới hạn bắt đầu được dòng tiền lớn chú ý trở lại.",
+    "hook": "Nhưng chọn gì?",
+    "v": "Khi lãi tiết kiệm chỉ vừa bù lạm phát, dòng tiền lớn thường tìm về tài sản thật có quỹ đất giới hạn.",
+    "anh": "Khu biệt thự thấp tầng nhìn từ trên cao",
+    "q": "villa neighborhood aerial"
    },
    {
-    "tag": "Hai phân khu",
-    "h": "<em>Quảng Yên</em> chiếm phần lớn vốn",
-    "li": [
-     [
-      "Quảng Yên:",
-      "332.515 tỷ vốn xây dựng"
-     ],
-     [
-      "Hạ Long:",
-      "113.527 tỷ vốn xây dựng"
-     ]
-    ],
-    "hook": "Quy mô bao nhiêu dân?",
-    "v": "Phân khu Quảng Yên có 332 nghìn 515 tỷ vốn xây dựng. Phân khu Hạ Long 113 nghìn 527 tỷ. Chưa gồm tiền đất và giải phóng mặt bằng.",
-    "q": "modern urban development aerial"
+    "tag": "Rủi ro",
+    "h": "Đòn bẩy cao là <em>con dao hai lưỡi</em>",
+    "lead": "Vay quá nửa giá trị tài sản khi lãi đang thấp dễ khiến dòng tiền chịu áp lực nếu chu kỳ lãi suất đảo chiều.",
+    "hook": "Vậy giữ thế nào?",
+    "v": "Vay quá nửa giá trị tài sản lúc lãi thấp dễ thành áp lực khi lãi suất đảo chiều.",
+    "anh": "Phòng khách biệt thự sang trọng, ánh sáng tự nhiên",
+    "q": "luxury living room natural light"
    },
    {
-    "tag": "Quy mô",
-    "big": "6.200 ha",
-    "bigl": "Tuần Châu và Hà An",
-    "h": "Hơn <em>244.000 dân</em> khi hoàn thành",
-    "li": [
-     [
-      "Tháng 4/2026:",
-      "2.343 căn đủ điều kiện bán"
-     ],
-     [
-      "Tháng 9/2026:",
-      "thêm hơn 3.200 căn thấp tầng"
-     ]
-    ],
-    "hook": "Ai nên để ý?",
-    "v": "Dự án rộng hơn 6 nghìn 200 héc ta, dự kiến hơn 244 nghìn dân. Tháng 4 có 2 nghìn 343 căn đủ điều kiện bán, tháng 9 thêm hơn 3 nghìn 200 căn thấp tầng.",
-    "q": "luxury villa exterior"
+    "tag": "Nguyên tắc",
+    "h": "Ưu tiên <em>pháp lý rõ</em> và hạ tầng đã chạy",
+    "lead": "Người giữ tài sản lâu năm thường chọn thấp tầng đã có sổ, hạ tầng hiện hữu, thay vì đặt cược vào lời hứa.",
+    "hook": "Điều cuối quan trọng nhất",
+    "v": "Người giữ tài sản lâu năm thường chọn thấp tầng pháp lý rõ, hạ tầng đã chạy, không đặt cược vào lời hứa.",
+    "anh": "Cao tốc ven biển dẫn vào đô thị mới",
+    "q": "coastal highway bridge aerial"
    },
    {
     "tag": "Góc nhìn",
-    "h": "Vốn lớn, <em>hạ tầng</em> theo sau",
-    "li": [
-     [
-      "Theo dõi:",
-      "tiến độ hạ tầng, tiện ích từng phân khu"
-     ],
-     [
-      "Lưu ý:",
-      "số liệu theo báo, tham khảo"
-     ]
-    ],
-    "v": "Vốn lớn thường kéo theo hạ tầng và tiện ích. Anh chị theo dõi tiến độ từng phân khu trước khi quyết định. Theo dõi kênh để cập nhật Hạ Long Xanh mỗi tuần.",
-    "q": "Halong Bay sunset"
+    "h": "Tài sản tốt là thứ <em>ngủ ngon</em> khi nắm giữ",
+    "lead": "Với anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
+    "v": "Tài sản tốt là thứ khiến mình ngủ ngon khi nắm giữ. Anh chị nghĩ sao?",
+    "anh": "Biệt thự có hồ bơi nhìn ra biển",
+    "q": "modern villa pool ocean"
    }
   ]
  },
@@ -202,7 +160,10 @@
  "oto": {
   "id": "ghe-lai-hay-ghe-sau",
   "channel": "oto",
-  "xe": ["mercedes s class", "lexus lx"],
+  "xe": [
+   "mercedes s class",
+   "lexus lx"
+  ],
   "angle": "Tâm lý & vị thế người giàu",
   "title": "Người có tiền thật thường ngồi ghế lái hay ghế sau?",
   "cta": "Anh chị mua xe để mình lái, hay để mình ngồi sau?",

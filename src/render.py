@@ -184,7 +184,7 @@ CSS = """
 
 """
 
-FOLLOW = {"bds": "Follow để nhận bản tin nhà đất mỗi sáng", "phongthuy": "Follow để xem phần tiếp và ngày đẹp mỗi tuần", "oto": "Follow để bàn tiếp chuyện xe sang, góc nhìn người dùng thật"}
+FOLLOW = {"bds": "Follow để đọc góc nhìn tài sản thấp tầng mỗi ngày", "phongthuy": "Follow để xem phần tiếp và ngày đẹp mỗi tuần", "oto": "Follow để bàn tiếp chuyện xe sang, góc nhìn người dùng thật"}
 def fol(st, i, n):
     return f'<div class="fol"><i>+</i><span>{html.escape(FOLLOW.get(st["channel"], ""))}</span></div>' if i == n - 1 else ""
 
