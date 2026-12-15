@@ -62,98 +62,73 @@
   ]
  },
  "phongthuy": {
-  "id": "pt-bep-kieng-ky",
+  "id": "biet-thu-rong-van-thieu-sinh-khi",
   "channel": "phongthuy",
-  "title": "Đặt bếp: 5 điều người xưa dặn tránh",
-  "caption": "Đặt bếp: 5 điều người xưa dặn tránh để giữ lửa ấm cho nhà 🔥\nBếp dưới xà ngang, đối diện nhà vệ sinh, sát chậu rửa... Lướt xem (văn hoá dân gian, tham khảo).\nBếp nhà anh chị có phạm điều nào không? Lưu lại để nhớ.",
+  "angle": "Gia đạo & không gian sinh hoạt",
+  "title": "Biệt thự rộng mà vẫn lạnh: 4 điểm khiến nhà thiếu sinh khí",
+  "cta": "Ngôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
+  "caption": "Phong thuỷ biệt thự: nhà càng rộng, vì sao càng dễ thấy lạnh? 🌿\nLướt xem 4 điểm nhiều gia chủ chỉ nhận ra sau khi dọn vào ở.\nNgôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
   "hashtags": [
    "#phongthuy",
-   "#phongthuynhabep",
-   "#bepnha",
-   "#nhadep",
-   "#phongthuynhao"
+   "#phongthuybietthu",
+   "#kientruc",
+   "#nhavuon",
+   "#bietthu"
   ],
-  "sources": [
-   [
-    "Diễn đàn Doanh nghiệp",
-    "https://diendandoanhnghiep.vn/nhung-kieng-ky-phong-thuy-nha-bep-10119474.html"
-   ]
-  ],
+  "sources": [],
   "slides": [
    {
     "style": "cover",
-    "tag": "Mở đầu",
-    "h": "Đặt bếp: <em>5 điều</em> người xưa dặn tránh",
-    "lead": "Bếp là nơi giữ lửa cho cả nhà.",
-    "v": "Người xưa coi bếp là nơi giữ lửa cho cả nhà. Có 5 điều hay được dặn tránh khi đặt bếp. Lướt tiếp nhé.",
-    "q": "luxury kitchen interior"
+    "tag": "Gia đạo & không gian sinh hoạt",
+    "h": "Biệt thự <em>càng rộng</em>, vì sao càng dễ thiếu sinh khí?",
+    "lead": "Điều nhiều gia chủ chỉ thấy sau khi dọn vào.",
+    "v": "Biệt thự càng rộng, vì sao nhiều nhà lại thấy lạnh và thiếu sinh khí? Lướt tiếp nhé.",
+    "anh": "Phòng khách biệt thự rộng, trần cao, nắng chiều chiếu vào",
+    "q": "luxury villa living room sunlight"
    },
    {
-    "tag": "Điều 1 · 2",
-    "h": "Tránh <em>xà ngang</em> và nhà vệ sinh",
-    "li": [
-     [
-      "Dưới xà ngang:",
-      "người xưa cho là hao tài"
-     ],
-     [
-      "Đối diện nhà vệ sinh:",
-      "không sạch sẽ, không hợp nơi nấu ăn"
-     ]
-    ],
-    "hook": "Còn chậu rửa?",
-    "v": "Thứ nhất, không đặt bếp ngay dưới xà ngang. Thứ hai, không đặt bếp đối diện nhà vệ sinh, vừa không sạch sẽ vừa không hợp.",
-    "q": "modern kitchen stove"
+    "tag": "Trục sinh hoạt",
+    "h": "Phòng khách cần <em>một điểm tụ</em> người",
+    "lead": "Không gian quá trải rộng khiến các thành viên ngồi xa nhau. Một bàn trà, một lò sưởi hay khoảng nhìn ra vườn giữ người ở lại, nên khí trong nhà cũng ấm hơn.",
+    "hook": "Còn ánh sáng?",
+    "v": "Phòng khách cần một điểm tụ để mọi người ngồi gần nhau, nhà sẽ ấm hơn.",
+    "anh": "Góc sofa quây quần nhìn ra vườn",
+    "q": "villa living room garden view"
    },
    {
-    "tag": "Điều 3",
-    "h": "<em>Nước</em> và <em>lửa</em> không sát nhau",
-    "li": [
-     [
-      "Chậu rửa:",
-      "không cao hơn bếp"
-     ],
-     [
-      "Khoảng cách:",
-      "cách bếp ít nhất 60 cm"
-     ]
-    ],
+    "tag": "Ánh sáng",
+    "h": "Nắng tự nhiên là <em>sinh khí</em> rẻ nhất",
+    "lead": "Phòng ít nắng dễ ẩm và bí. Giếng trời hay cửa kính lớn hướng vườn giúp nhà khô ráo, người ở thấy dễ chịu, đúng điều người xưa gọi là nhà có dương khí.",
     "hook": "Gió thì sao?",
-    "v": "Thứ ba, chậu rửa là nước, bếp là lửa. Chậu rửa không nên cao hơn bếp và nên cách bếp ít nhất 60 xăng ti mét.",
-    "q": "kitchen sink interior"
+    "v": "Nắng tự nhiên giúp nhà khô ráo, đó là điều người xưa gọi là dương khí.",
+    "anh": "Giếng trời đổ ánh sáng xuống cầu thang",
+    "q": "modern staircase skylight"
    },
    {
-    "tag": "Điều 4 · 5",
-    "h": "Tránh <em>gió lùa</em>, tránh lối đi",
-    "li": [
-     [
-      "Gió lùa:",
-      "lửa chập chờn, người xưa cho là hao tiền"
-     ],
-     [
-      "Phòng ngủ:",
-      "không đặt bếp sát hay đối diện phòng ngủ"
-     ]
-    ],
-    "hook": "Nên đặt ở đâu?",
-    "v": "Thứ tư, tránh gió lùa và lối đi. Thứ năm, không đặt bếp sát hay đối diện phòng ngủ vì khói và nóng.",
-    "q": "kitchen window light"
+    "tag": "Dòng khí",
+    "h": "Cửa chính <em>thẳng cửa sau</em> làm khí đi thẳng",
+    "lead": "Quan niệm dân gian cho là tán khí. Thực tế, gió lùa xuyên nhà làm nhiệt độ thất thường; một vách lửng hay chậu cây lớn giúp gió chậm lại.",
+    "hook": "Phòng nào hay bị bỏ quên?",
+    "v": "Cửa chính thẳng cửa sau làm gió lùa xuyên nhà, một vách lửng sẽ làm gió chậm lại.",
+    "anh": "Sảnh vào biệt thự có vách trang trí và cây xanh",
+    "q": "villa entrance hall plants"
    },
    {
-    "tag": "Nên làm",
-    "h": "Bếp ở <em>phía trong</em> nhà, sáng và thoáng",
-    "li": [
-     [
-      "Vị trí:",
-      "phía trong nhà, có máy hút mùi ngay trên bếp"
-     ],
-     [
-      "Không gian:",
-      "đủ sáng, thông thoáng"
-     ]
-    ],
-    "v": "Người xưa khuyên đặt bếp phía trong nhà, có hút mùi, đủ sáng và thoáng. Đây là văn hoá dân gian, chỉ để tham khảo. Theo dõi kênh để xem thêm cách bày trí nhà.",
-    "q": "bright luxury kitchen"
+    "tag": "Phòng ít dùng",
+    "h": "Phòng bỏ trống lâu ngày <em>kéo nhà lạnh</em> đi",
+    "lead": "Phòng đóng kín dễ ẩm mốc và tối. Thỉnh thoảng mở cửa, bật đèn, đặt cây, hoặc đổi công năng thành phòng đọc để cả nhà cùng dùng.",
+    "hook": "Điều cuối cùng",
+    "v": "Phòng bỏ trống lâu ngày dễ ẩm và tối, nên mở cửa và cho nó một công năng.",
+    "anh": "Phòng đọc sách sáng sủa trong biệt thự",
+    "q": "home library natural light"
+   },
+   {
+    "tag": "Góc nhìn",
+    "h": "Nhà có khí là nhà <em>có người muốn ở lại</em>",
+    "lead": "Ngôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
+    "v": "Nhà có sinh khí là nhà có người muốn ở lại. Anh chị chia sẻ góc nhà mình thích nhất nhé.",
+    "anh": "Sân vườn biệt thự có hồ nước lúc hoàng hôn",
+    "q": "villa garden pond sunset"
    }
   ]
  },

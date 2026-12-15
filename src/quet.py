@@ -105,6 +105,58 @@ CẤU TRÚC 5 thẻ (slides):
 Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu được yêu cầu nhiều bài thì bọc trong {"bai":[...]}."""
 
 
+# 15/12 anh duyệt: kênh "Chuyện Phong Thuỷ" = PHONG THUỶ THỰC TẾ & GÓC NHÌN KHÔNG GIAN SỐNG cho chủ biệt thự/liền kề 35–60.
+GOC_PT = ["Chọn thế đất & chọn căn", "Lưu ý từ bản vẽ", "Sân vườn, mặt nước & ánh sáng", "Gia đạo & không gian sinh hoạt", "Vượng khí làm ăn", "Chuẩn bị năm Đinh Mùi 2027"]
+CAM_PT = ["bùa", "bùa chú", "trấn yểm", "yểm", "đại kỵ", "đại hung", "rước họa", "rước hoạ", "tai họa", "tai hoạ", "xui xẻo", "xui", "tán gia bại sản",
+          "phá sản", "mất của", "chết", "tử vong", "bệnh tật", "ly tán", "vận hạn", "giải hạn", "cúng giải", "kích tài lộc", "hút tài lộc", "tiền vào như nước",
+          "giàu sụ", "phát tài ngay", "đổi đời", "linh ứng", "thỉnh vật phẩm", "mua ngay", "liên hệ", "inbox", "zalo", "hotline", "sốc", "cấm kỵ", "tuyệt đối không được", "người xưa dặn", "tụ lộc", "rước lộc",
+          "kẻo", "coi chừng", "nguy hiểm"]
+LUAT_PT = """Bạn viết kênh TikTok ảnh cuộn "Chuyện Phong Thuỷ" (carousel dọc 9:16, tiếng Việt).
+NGƯỜI ĐỌC: người giàu, chủ doanh nghiệp, nhà đầu tư 35–60 tuổi đang có hoặc sắp mua biệt thự, liền kề, nhà có sân vườn/mặt nước. Họ quan tâm phong thuỷ dưới góc: vượng khí làm ăn, sự an tâm, gia đạo thuận hoà, kiến trúc – công năng thực tế, và tránh sai lầm tốn kém khi xây/sửa/chọn căn.
+TƯ DUY: PHONG THUỶ THỰC TẾ & GÓC NHÌN KHÔNG GIAN SỐNG, KHÔNG liệt kê mẹo cũ. Mỗi nguyên tắc phải giải thích VÌ SAO nó có ý nghĩa thực tế: ánh sáng, gió/thông khí, nhiệt, độ ẩm, tiếng ồn, tầm nhìn, sự riêng tư, luồng di chuyển, cảm giác của người ở và khách. Ưu tiên: biệt thự, liền kề, sân vườn, hồ/mặt nước, không gian lớn, chọn căn/chọn thế đất (lô góc, mặt thoáng, hướng nhìn), lưu ý từ bản vẽ (cửa chính, cầu thang, bếp, phòng ngủ master, phòng thờ, phòng làm việc), chuẩn bị không gian/vận khí cho năm Đinh Mùi 2027 (dạng văn hoá, tham khảo).
+GIỌNG: điềm tĩnh, chín chắn, thấu hiểu, có chiều sâu. Không phán xét cực đoan, không doạ (cấm "đại kỵ", "rước hoạ", "xui xẻo", "tán gia bại sản", "coi chừng"...), không bùa chú, trấn yểm, giải hạn, không hứa "kích tài lộc/hút tài lộc/đổi đời", không bán vật phẩm hay dịch vụ, không số điện thoại. Không mẹo vặt rẻ tiền thiếu lập luận. Khi nói tới quan niệm dân gian thì ghi rõ là quan niệm, kèm lý giải thực tế.
+CHỌN ĐÚNG 1 GÓC "angle": "Chọn thế đất & chọn căn" | "Lưu ý từ bản vẽ" | "Sân vườn, mặt nước & ánh sáng" | "Gia đạo & không gian sinh hoạt" | "Vượng khí làm ăn" | "Chuẩn bị năm Đinh Mùi 2027".
+CẤU TRÚC 5–7 thẻ (slides):
+- Thẻ 1 (style "cover"): "h" = HOOK 8–12 chữ (đếm cả chữ trong <em>): vấn đề thực tế, nghịch lý hoặc câu hỏi chạm đúng người có nhà/đất lớn (vd "Biệt thự càng rộng, vì sao càng dễ thiếu sinh khí?", "Hồ cá trước nhà: tụ khí hay hút ẩm?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự.
+- Thẻ giữa (3–5 thẻ, mỗi thẻ 1 ý): "tag" = 2–3 chữ tên ý (vd "Mặt nước", "Cửa chính", "Cầu thang"); "h" = luận điểm ≤ 55 ký tự, có <em>; "lead" = 1–2 câu giải thích VÌ SAO trong sinh hoạt/dòng khí ngôi nhà. TỔNG chữ "h" + "lead" mỗi thẻ 25–45 chữ. Thẻ giữa có "hook" (≤ 28 ký tự, gợi lướt tiếp).
+- Thẻ cuối: "tag" "Góc nhìn"; "h" = câu chốt nhẹ nhàng, sâu sắc ≤ 55 ký tự; "lead" = CÂU HỎI gợi mở (= "cta") mời người đọc chia sẻ trải nghiệm/góc nhìn (không phải CÓ/KHÔNG). Không hook, không "follow".
+- Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên.
+- Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt sát nội dung thẻ: không gian biệt thự, kiến trúc ánh sáng, sân vườn, hồ/mặt nước, sảnh, cầu thang, nội thất sang trọng tinh tế. Không hình vẽ, không la bàn/bát quái minh hoạ, không tượng/vật phẩm bày bán, không người mẫu.
+- Mỗi thẻ: "q" = 2–5 từ khoá TIẾNG ANH tìm đúng ảnh đó trên Pixabay (vd "luxury villa garden pond", "villa entrance door", "modern staircase natural light", "living room skylight", "villa courtyard water feature").
+- "angle" = 1 trong 6 góc trên (đúng chữ). "cta" = câu hỏi ≤ 90 ký tự (vd "Ngôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?").
+- Không bịa số liệu, không bịa trích dẫn sách cổ. Năm 2027 là năm Đinh Mùi (âm lịch); chỉ nói ở mức văn hoá, tham khảo, không phán tuổi xấu.
+- "caption" = đúng 3 dòng nối bằng \\n: (1) câu móc ≤ 80 ký tự có từ khoá khách hay tìm (phong thuỷ biệt thự, nhà vườn, cửa chính…), có thể 1 emoji cuối, không doạ; (2) lý do lướt ("Lướt xem 4 điều …"); (3) đúng câu "cta".
+- "hashtags" = 4–5 cái: #phongthuy + 2 đúng ngách (#phongthuybietthu, #nhavuon, #kientruc…) + 1 theo tệp (#bietthu, #doanhnhan). Không #fyp.
+- "title" = tiêu đề ≤ 70 ký tự kiểu góc nhìn. "id" = chữ thường không dấu nối gạch, ≤ 40 ký tự. "sources": [].
+Trả về JSON đúng cấu trúc bài như ví dụ (không có img); nếu được yêu cầu nhiều bài thì bọc trong {"bai":[...]}."""
+
+
+def loi_pt(st):
+    """Kiểm bài phong thuỷ theo chuẩn 15/12. Trả về danh sách lỗi (rỗng = đạt)."""
+    if not isinstance(st, dict) or not isinstance(st.get("slides"), list) or len(st["slides"]) < 4:
+        return ["sai cấu trúc (cần 5–7 thẻ)"]
+    loi, sl = [], st["slides"]
+    if st.get("angle") not in GOC_PT:
+        loi.append("angle phải là 1 trong 6 góc")
+    if so_chu(sl[0].get("h")) > 12:
+        loi.append(f"hook {so_chu(sl[0].get('h'))} chữ, tối đa 12")
+    if not 3 <= len(sl) - 2 <= 5:
+        loi.append(f"{len(sl) - 2} ý giữa, cần 3–5")
+    for k, x in enumerate(sl[1:-1], 2):
+        c = so_chu(x.get("h")) + so_chu(x.get("lead")) + sum(so_chu(a) + so_chu(b) for a, b in x.get("li", []) if isinstance(a, str) and isinstance(b, str))
+        if not x.get("lead"):
+            loi.append(f"thẻ {k} thiếu câu giải thích vì sao")
+        elif not 20 <= c <= 50:
+            loi.append(f"thẻ {k} có {c} chữ, cần 25–45")
+    chu = unicodedata.normalize("NFC", " ".join([st.get("title", ""), st.get("caption", "")] + [re.sub(r"<[^>]+>", "", x.get("h", "") + " " + x.get("lead", "")) for x in sl])).lower()
+    bad = [w for w in CAM_PT if re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", chu)]
+    if bad:
+        loi.append("có chữ mê tín/doạ/bán hàng: " + ", ".join(bad))
+    if not st.get("cta"):
+        loi.append("thiếu cta")
+    return loi
+
+
 def so_chu(x):
     return len(re.sub(r"<[^>]+>", "", x or "").split())
 
@@ -298,8 +350,8 @@ Chọn tối đa {n} tin HAY NHẤT cho khách giàu 35–60 (có số liệu c�
 
 
 def viet(ch, mau, extra):
-    if ch in ("oto", "bds"):
-        luat, kiem = (LUAT_OTO, loi_oto) if ch == "oto" else (LUAT_BDS, loi_bds)
+    if ch in ("oto", "bds", "phongthuy"):
+        luat, kiem = {"oto": (LUAT_OTO, loi_oto), "bds": (LUAT_BDS, loi_bds), "phongthuy": (LUAT_PT, loi_pt)}[ch]
         pr = f"""{luat}
 VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép nội dung):
 {json.dumps(mau[ch], ensure_ascii=False)}
@@ -307,7 +359,14 @@ VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép n�
         for lan in range(2):
             st = gemini(pr)
             if isinstance(st, dict) and "bai" in st:
-                return st  # nhiều bài: kiểm từng bài ở main
+                if ch != "phongthuy" or lan:
+                    return st  # nhiều bài: kiểm từng bài ở main
+                loi = [f"bài {k}: " + "; ".join(kiem(hop_le(dict(b), ch) or {})) for k, b in enumerate(st.get("bai") or [], 1) if isinstance(b, dict) and kiem(hop_le(dict(b), ch) or {})]
+                if not loi:
+                    return st
+                print(ch, "viết lại:", loi)
+                pr += "\nBẢN TRƯỚC SAI LUẬT (" + " | ".join(loi) + "). Viết lại TẤT CẢ các bài cho đúng."
+                continue
             if isinstance(st, list):
                 st = st[0]
             loi = kiem(st)
@@ -332,7 +391,7 @@ def hop_le(st, ch):
         return None
     st["channel"] = ch
     st["id"] = re.sub(r"[^a-z0-9-]+", "-", bo_dau(st.get("id") or st.get("title", "bai")))[:40].strip("-") or "bai"
-    st["slides"] = [s for s in st["slides"] if isinstance(s, dict) and s.get("h")][:6]
+    st["slides"] = [s for s in st["slides"] if isinstance(s, dict) and s.get("h")][:7 if ch == "phongthuy" else 6]
     st["slides"][0]["style"] = "cover"
     for s in st["slides"][1:]:
         if s.get("style") == "cover":
@@ -354,6 +413,14 @@ def hop_le(st, ch):
         for s in bigs[1:]:  # tối đa 1 con số lớn cả bài
             s.pop("big", None); s.pop("bigl", None)
         st["slides"][-1].pop("hook", None)
+        if st.get("cta") and not st["slides"][-1].get("lead"):
+            st["slides"][-1]["lead"] = st["cta"]
+    if ch == "phongthuy":
+        if st.get("angle") not in GOC_PT:
+            st["angle"] = GOC_PT[0]
+        st["slides"][0]["tag"] = st["angle"]
+        st["slides"][-1].pop("hook", None)
+        st["slides"][-1]["tag"] = "Góc nhìn"
         if st.get("cta") and not st["slides"][-1].get("lead"):
             st["slides"][-1]["lead"] = st["cta"]
     if ch == "bds":
@@ -399,12 +466,14 @@ def main():
         topics, kw = c.get("topics", []), c.get("keyword", "")
         try:
             if ch == "phongthuy":
-                pr = f"""Viết {n} bài KHÁC NHAU. Chủ đề anh chọn: {", ".join(topics) or "phong thuỷ nhà ở, biệt thự, làm ăn"}. {"Từ khoá: " + kw if kw else ""}
+                pr = f"""Viết {n} bài KHÁC NHAU. Chủ đề anh chọn: {", ".join(topics) or "phong thuỷ biệt thự, liền kề, sân vườn, mặt nước"}. {"Từ khoá: " + kw if kw else ""}
 Hôm nay {NOW:%d/%m/%Y}. Không trùng ý các bài đã làm: {"; ".join(titles.get("phongthuy", [])[-30:])}
-Trả về JSON {{"bai":[object bài 1, ...]}}."""
+Mỗi bài một góc khác nhau trong 6 góc. Trả về JSON {{"bai":[object bài 1, ...]}}."""
                 r = viet(ch, mau, pr)
                 for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:n]:
                     st = hop_le(st, ch)
+                    if st and loi_pt(st):
+                        ghichu.append("Phong thuỷ: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_pt(st))[:80] + ")"); st = None
                     if st:
                         st["sources"] = []  # phong thuỷ viết từ kiến thức, không gắn link
                         stories.append(st)
