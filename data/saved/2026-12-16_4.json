@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797389374690,
+ "state": "xong",
+ "step": "",
+ "at": 1797389743185,
  "files": [
   "anh/2026-12-16/tin-4-phongthuy/slide-01-faff0b.jpg",
   "anh/2026-12-16/tin-4-phongthuy/slide-02-db9aaf.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-16/tin-4-phongthuy/caption.txt",
   "anh/2026-12-16/tin-4-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự lô góc: chọn căn và bố trí thế nào để tụ vượng khí? 🏡\nLướt xem 4 yếu tố thực tế gia chủ nên kiểm tra trên bản vẽ phân lô.\nKhi chọn lô góc, anh chị ưu tiên sự thoáng đãng hay độ riêng tư của gia đình?\n\n#phongthuy #phongthuybietthu #choncannha #kientruc #doanhnhan"
+ "caption": "Phong thuỷ biệt thự lô góc: chọn căn và bố trí thế nào để tụ vượng khí? 🏡\nLướt xem 4 yếu tố thực tế gia chủ nên kiểm tra trên bản vẽ phân lô.\nKhi chọn lô góc, anh chị ưu tiên sự thoáng đãng hay độ riêng tư của gia đình?\n\n#phongthuy #phongthuybietthu #choncannha #kientruc #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719729550506248200",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
