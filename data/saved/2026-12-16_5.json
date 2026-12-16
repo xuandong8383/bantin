@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797389405171,
+ "state": "xong",
+ "step": "",
+ "at": 1797389740037,
  "files": [
   "anh/2026-12-16/tin-5-oto/slide-01-f134e7.jpg",
   "anh/2026-12-16/tin-5-oto/slide-02-516e94.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-16/tin-5-oto/caption.txt",
   "anh/2026-12-16/tin-5-oto/nguon.txt"
  ],
- "caption": "Lexus GS và những chiếc xe sang cũ: gu chơi hay bài toán kinh tế? ⏳\nLướt xem 3 điều người từng nuôi xe sang đời sâu mới hiểu.\nAnh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?\n\n#xesang #lexus #lexusgs #doanhnhan #nguoithanhdat"
+ "caption": "Lexus GS và những chiếc xe sang cũ: gu chơi hay bài toán kinh tế? ⏳\nLướt xem 3 điều người từng nuôi xe sang đời sâu mới hiểu.\nAnh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?\n\n#xesang #lexus #lexusgs #doanhnhan #nguoithanhdat",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719729745382737940",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
