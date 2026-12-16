@@ -1,0 +1,541 @@
+{
+ "id": "2026-12-16",
+ "label": "Sáng 16/12",
+ "date": "16/12/2026",
+ "stories": [
+  {
+   "id": "lai-vay-kho-giam-co-cau-tai-san",
+   "channel": "bds",
+   "angle": "Dòng tiền & lãi suất",
+   "title": "Lãi vay khó giảm sâu: bài toán giữ vốn cho người có 10–50 tỷ",
+   "cta": "Giai đoạn này, anh chị ưu tiên giữ tiền mặt phòng thủ hay gom tài sản thấp tầng giá tốt?",
+   "caption": "Lãi vay neo cao, người cầm 10–50 tỷ nên cơ cấu tài sản thấp tầng ra sao? 🏛️\nLướt xem 3 góc nhìn giữ vốn an toàn (theo báo 16/12).\nGiai đoạn này, anh chị ưu tiên giữ tiền mặt phòng thủ hay gom tài sản thấp tầng giá tốt?",
+   "hashtags": [
+    "#batdongsan",
+    "#laisuat",
+    "#bietthu",
+    "#nhadautu",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "CafeF 16/12/2026",
+     "https://cafef.vn/ts-dinh-the-hien-muon-giam-lai-suat-cho-vay-ben-vung-can-dua-ngan-hang-thuong-mai-tro-ve-dung-vai-tro-188261215212708336.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Dòng tiền & lãi suất",
+     "h": "Lãi vay khó giảm sâu: <em>giữ tiền hay đất</em>?",
+     "lead": "Góc nhìn dòng tiền cho người có 10–50 tỷ.",
+     "v": "Lãi suất cho vay được dự báo khó giảm sâu. Người cầm vài chục tỷ nên ứng biến thế nào với tài sản thấp tầng? Lướt tiếp cùng Đông.",
+     "anh": "Toàn cảnh khu đô thị ven biển hiện đại với dãy biệt thự ven hồ lúc bình minh",
+     "q": "luxury waterfront villa aerial sunrise",
+     "img": "img/2026-12-16__lai-vay-kho-giam-co-cau-tai-san-1.jpg",
+     "credit": "jeanvdmeulen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/table-bay-harbour-cape-town-dawn-3541607/"
+    },
+    {
+     "tag": "Thực tế",
+     "h": "Chi phí vốn <em>neo cao</em> sàng lọc thị trường",
+     "big": "9-12%",
+     "bigl": "Lãi vay phổ biến ngân hàng thương mại",
+     "lead": "Khi mặt bằng lãi suất thương mại khó giảm sâu, nhóm lướt sóng dùng đòn bẩy buộc phải rút lui nhường chỗ cho dòng vốn tự có dài hạn.",
+     "hook": "Ai có lợi thế?",
+     "v": "Lãi vay thương mại neo từ chín đến mười hai phần trăm là bộ lọc tự nhiên, loại bỏ nhóm đầu cơ dùng đòn bẩy ngắn hạn.",
+     "anh": "Dãy biệt thự ven vịnh thanh bình với ánh sáng sớm mai dịu nhẹ",
+     "q": "coastal luxury villa morning light",
+     "img": "img/2026-12-16__lai-vay-kho-giam-co-cau-tai-san-2.jpg",
+     "credit": "Engin_Akyurt / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pool-house-luxury-swim-that-blue-5055009/"
+    },
+    {
+     "tag": "Cơ hội",
+     "h": "Tiền thịt nắm trọn <em>vị thế đàm phán</em>",
+     "lead": "Không chịu áp lực trả nợ ngân hàng, người sẵn 10 đến 50 tỷ dễ dàng chọn lọc những căn biệt thự vị trí đẹp với mức giá hợp lý từ chủ cũ ngộp vốn.",
+     "hook": "Chọn tài sản nào?",
+     "v": "Người có sẵn tiền tự có đang nắm thế thượng phong để đàm phán những căn biệt thự có vị trí hiếm với mức giá hợp lý.",
+     "anh": "Khu vườn biệt thự sang trọng tràn ngập cây xanh và hồ bơi riêng",
+     "q": "luxury villa private pool garden",
+     "img": "img/2026-12-16__lai-vay-kho-giam-co-cau-tai-san-3.jpg",
+     "credit": "safary248 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-luxury-exterior-twilight-10488110/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Chỉ chọn bất động sản <em>hạ tầng hiện hữu</em>",
+     "lead": "Tín dụng thắt chặt với đầu cơ, dòng tiền lớn chỉ nên đổ vào dự án pháp lý chuẩn và gắn liền đại hạ tầng đang thi công thực tế.",
+     "hook": "Lời giải dòng tiền?",
+     "v": "Khi tín dụng ưu tiên cho sản xuất, người mua thấp tầng cần kiên quyết bám lấy pháp lý sạch và hạ tầng đang thi công thực tế.",
+     "anh": "Cầu vượt biển và tuyến cao tốc hiện đại kết nối đô thị mới",
+     "q": "coastal bridge highway infrastructure aerial",
+     "img": "img/2026-12-16__lai-vay-kho-giam-co-cau-tai-san-4.jpg",
+     "credit": "csliaw / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/streets-night-lights-circle-2278471/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Lãi suất là <em>bộ lọc</em> sự thịnh vượng bền vững",
+     "lead": "Giai đoạn này, anh chị ưu tiên giữ tiền mặt phòng thủ hay gom tài sản thấp tầng giá tốt?",
+     "v": "Thị trường thắt chặt luôn là thời điểm tốt nhất để tái cấu trúc danh mục tài sản lớn. Anh chị đang ưu tiên phương án nào?",
+     "anh": "Kiến trúc biệt thự hiện đại đón ánh hoàng hôn ấm áp",
+     "q": "modern luxury architecture villa sunset",
+     "img": "img/2026-12-16__lai-vay-kho-giam-co-cau-tai-san-5.jpg",
+     "credit": "amazing_designs / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/outdoor-living-area-swimming-pool-10517292/"
+    }
+   ]
+  },
+  {
+   "id": "tin-hieu-dac-khu-van-don-bai-toan-giu-da",
+   "channel": "bds",
+   "angle": "Hạ tầng & quy hoạch",
+   "title": "Tín hiệu đặc khu Vân Đồn: bài toán giữ đất dài hạn",
+   "cta": "Với tầm nhìn đến năm 2030, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?",
+   "caption": "Vân Đồn trước đề xuất đặc khu: người có 10–50 tỷ nên phân bổ ra sao? 🏛️\nLướt xem 3 điều người giữ tài sản cần cân nhắc (theo báo 15/12).\nVới tầm nhìn đến năm 2030, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?",
+   "hashtags": [
+    "#batdongsan",
+    "#vandon",
+    "#quyhoach",
+    "#bietthubien",
+    "#nhadautu"
+   ],
+   "sources": [
+    [
+     "Dân trí 15/12/2026",
+     "https://dantri.com.vn/bat-dong-san/bo-tai-chinh-van-don-phu-hop-tieu-chi-khu-kinh-te-dac-biet-20261215143954598.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Hạ tầng & quy hoạch",
+     "h": "Đặc khu mở lối: <em>tiền lớn</em> đi trước hay chờ?",
+     "lead": "Góc nhìn cho người đang có 10 đến 50 tỷ đồng.",
+     "v": "Vân Đồn vừa được đánh giá phù hợp tiêu chí đặc khu kinh tế. Người cầm tiền lớn nên nhập cuộc hay đứng ngoài quan sát? Cùng xem nhé.",
+     "anh": "Toàn cảnh bờ biển Vân Đồn Quảng Ninh nhìn từ trên cao trong ánh nắng sớm",
+     "q": "coastal bay aerial view",
+     "img": "img/2026-12-16__tin-hieu-dac-khu-van-don-bai-toan-giu-da-1.jpg",
+     "credit": "jeanvdmeulen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bay-pier-marina-harbor-dock-7015038/"
+    },
+    {
+     "tag": "Lộ trình",
+     "h": "Chính sách lớn luôn có <em>độ trễ</em> thực thi",
+     "lead": "Mục tiêu cả nước chỉ ba khu kinh tế đặc biệt đến năm 2030. Vân Đồn vẫn cần lộ trình hoàn thiện thể chế trước khi bứt phá.",
+     "hook": "Rủi ro nằm ở đâu?",
+     "big": "3",
+     "bigl": "đặc khu đến 2030",
+     "v": "Nghị quyết Trung ương định hướng chỉ ba đặc khu đến năm hai nghìn không trăm ba mươi. Cơ chế lớn luôn cần thời gian để thẩm thấu vào thực tế.",
+     "anh": "Cao tốc ven biển hiện đại kết nối các vùng kinh tế ven biển Việt Nam",
+     "q": "modern coastal highway bridge",
+     "img": "img/2026-12-16__tin-hieu-dac-khu-van-don-bai-toan-giu-da-2.jpg",
+     "credit": "wal_172619 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bridge-highway-road-architecture-7859045/"
+    },
+    {
+     "tag": "Rủi ro",
+     "h": "Đừng trả tiền cho <em>kỳ vọng</em> quá xa",
+     "lead": "Mua đất đón đầu quy hoạch bằng đòn bẩy tài chính thường trả giá đắt. Lãi vay sẽ bào mòn lợi nhuận trước khi hạ tầng kịp hoàn thiện.",
+     "hook": "Vậy giữ thế nào?",
+     "v": "Dùng đòn bẩy để mua đất chờ quy hoạch là canh bạc rủi ro. Chi phí vốn có thể đánh gục nhà đầu tư trước khi chính sách kịp thành hình.",
+     "anh": "Bán đảo ven biển nguyên sơ với đường chân trời rộng mở",
+     "q": "untouched coastal island bay",
+     "img": "img/2026-12-16__tin-hieu-dac-khu-van-don-bai-toan-giu-da-3.jpg",
+     "credit": "ykaiavu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mont-saint-michel-houses-city-bay-7380315/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Ưu tiên tài sản <em>sử dụng được ngay</em>",
+     "lead": "Người có từ mười đến năm mươi tỷ nên chọn biệt thự ven biển có pháp lý chuẩn, khai thác hoặc nghỉ dưỡng được, thay vì ôm đất hoang chờ đợi.",
+     "hook": "Góc nhìn nhà đầu tư",
+     "v": "Với dòng tiền lớn, ưu tiên hàng đầu là bất động sản thấp tầng đã hoàn chỉnh pháp lý, sẵn sàng khai thác dòng tiền và sử dụng ngay.",
+     "anh": "Dãy biệt thự ven biển sang trọng với cảnh quan cây xanh và hồ nước",
+     "q": "luxury coastal villas resort",
+     "img": "img/2026-12-16__tin-hieu-dac-khu-van-don-bai-toan-giu-da-4.jpg",
+     "credit": "Julius_Silver / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bora-bora-island-caribbean-tahiti-3023437/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Quy hoạch là <em>bệ đỡ</em>, không phải bảo hiểm",
+     "lead": "Với tầm nhìn đến năm 2030, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?",
+     "v": "Quy hoạch là điểm tựa dài hạn chứ không phải tấm vé đảm bảo sinh lời. Với tầm nhìn đến năm hai nghìn không trăm ba mươi, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?",
+     "anh": "Biệt thự hiện đại hướng biển đón bình minh ấm áp",
+     "q": "modern villa sunrise ocean",
+     "img": "img/2026-12-16__tin-hieu-dac-khu-van-don-bai-toan-giu-da-5.jpg",
+     "credit": "dimitrisvetsikas1969 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+    }
+   ]
+  },
+  {
+   "id": "mat-nuoc-san-vuon-biet-thu",
+   "channel": "phongthuy",
+   "angle": "Sân vườn, mặt nước & ánh sáng",
+   "title": "Mặt nước sân vườn biệt thự: Làm sao để tụ khí mà không ẩm thấp?",
+   "cta": "Khu vườn nhà anh chị, mặt nước hay mảng xanh đem lại cảm giác bình yên hơn?",
+   "caption": "Phong thuỷ biệt thự: mặt nước sân vườn làm sao để tụ khí, không ẩm thấp? 🌿\nLướt xem 4 lưu ý vi khí hậu khi bố trí hồ nước sân vườn.\nKhu vườn nhà anh chị, mặt nước hay mảng xanh đem lại cảm giác bình yên hơn?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#sanvuon",
+    "#kientruc",
+    "#bietthu"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Sân vườn, mặt nước & ánh sáng",
+     "h": "Mặt nước sân vườn: <em>Tụ khí</em> hay làm tăng hơi ẩm?",
+     "lead": "Góc nhìn thực tế từ vi khí hậu cho biệt thự.",
+     "v": "Mặt nước trong sân vườn biệt thự: làm sao để vừa mát mẻ tụ khí, vừa không gây ẩm thấp cho ngôi nhà?",
+     "anh": "Sân trong biệt thự cao cấp có hồ nước nông tĩnh lặng phản chiếu bầu trời",
+     "q": "luxury villa courtyard water feature",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-1.jpg",
+     "credit": "Camera-man / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-balbiano-fontana-garden-6154200/"
+    },
+    {
+     "tag": "Khoảng cách",
+     "h": "Mặt nước cần <em>khoảng thở</em> với hiên nhà",
+     "lead": "Hồ nước quá sát cửa kính dễ đưa hơi ẩm và rêu mốc vào phòng khách khi trở trời. Đặt cách hiên tối thiểu hai mét giúp gió lọc mát trước khi vào nhà.",
+     "hook": "Dòng chảy thì sao?",
+     "v": "Hồ nước đặt quá sát cửa kính dễ gây ẩm mốc khi trời nồm, cần một khoảng lùi để gió kịp thanh lọc.",
+     "anh": "Hồ cá Koi sân vườn biệt thự cách hiên nhà một lối đi rải sỏi",
+     "q": "villa garden pond walkway",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-2.jpg",
+     "credit": "JamesDeMers / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bridge-park-garden-japanese-garden-53769/"
+    },
+    {
+     "tag": "Dòng nước",
+     "h": "Nước cần <em>chuyển động nhẹ</em> thay vì chảy xiết",
+     "lead": "Quan niệm xưa chuộng nước chảy róc rách. Về thực tế, tiếng thác đổ quá lớn gây căng thẳng thần kinh khi nghỉ ngơi, trong khi mặt nước lăn tăn giúp cân bằng ion âm và thư thái.",
+     "hook": "Độ sâu lòng hồ thế nào?",
+     "v": "Tiếng nước đổ quá mạnh dễ gây phân tâm, dòng chảy êm dịu mới giúp gia chủ thật sự thư giãn.",
+     "anh": "Thác nước mini tràn êm dịu trên đá phiến trong sân vườn biệt thự",
+     "q": "zen water fountain stones",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-3.jpg",
+     "credit": "LylyTreg / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/fountain-water-pebbles-zen-pebble-1004225/"
+    },
+    {
+     "tag": "Độ sâu hồ",
+     "h": "Hồ cạn đón <em>nắng sáng</em> khử khuẩn tự nhiên",
+     "lead": "Nước quá sâu và khuất bóng dễ tích tụ tảo, sinh muỗi và mùi tanh. Hồ nông vừa phải, đón nắng sớm giúp nước luôn trong trẻo và hạn chế vi sinh vật gây hại quanh nhà.",
+     "hook": "Hồ kết hợp cây xanh?",
+     "v": "Nước sâu thiếu nắng dễ tù đọng vi khuẩn, hồ nông đón nắng sớm sẽ luôn trong và sạch khí.",
+     "anh": "Mặt nước hồ bơi hoặc hồ cảnh nông đón ánh nắng ban mai rực rỡ",
+     "q": "villa reflection pool morning sun",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-4.jpg",
+     "credit": "dangquangn / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sea-sunrise-ocean-sunset-beach-5382487/"
+    },
+    {
+     "tag": "Mảng xanh",
+     "h": "Cây bụi thấp giúp <em>giữ ẩm tầng thấp</em>",
+     "lead": "Bờ hồ có sỏi và thảm cây thấp sẽ cản gió mạnh bốc hơi nước thẳng vào cửa sổ. Không gian nhờ đó mát mẻ dịu dàng, tạo cảm giác an tĩnh trọn vẹn cho gia chủ.",
+     "hook": "Lời đúc kết",
+     "v": "Thảm cây xanh quanh bờ hồ đóng vai trò như một màng lọc gió, giữ cho ngôi nhà luôn mát dịu.",
+     "anh": "Khu vườn biệt thự hiện đại với thảm cỏ và cây cảnh viền quanh mặt nước",
+     "q": "modern landscape garden pond",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-5.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/garden-park-castle-landscaping-art-2040714/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Mặt nước đẹp nhất là <em>nuôi dưỡng sự an tâm</em>",
+     "lead": "Khu vườn nhà anh chị, mặt nước hay mảng xanh đem lại cảm giác bình yên hơn?",
+     "v": "Một mặt nước hợp phong thuỷ là nơi đem lại sự nhẹ nhõm mỗi khi trở về. Anh chị thích mặt nước hay cây xanh hơn?",
+     "anh": "Góc sân vườn biệt thự thanh bình lúc hoàng hôn phản chiếu mặt nước",
+     "q": "peaceful villa garden sunset",
+     "img": "img/2026-12-16__mat-nuoc-san-vuon-biet-thu-6.jpg",
+     "credit": "pixel2013 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sunset-tree-silhouette-dusk-lonely-3156176/"
+    }
+   ]
+  },
+  {
+   "id": "biet-thu-lo-goc-hai-mat-tien",
+   "channel": "phongthuy",
+   "angle": "Chọn thế đất & chọn căn",
+   "title": "Biệt thự lô góc hai mặt tiền: Chọn thế đất sao cho tụ khí?",
+   "cta": "Khi chọn lô góc, anh chị ưu tiên sự thoáng đãng hay độ riêng tư của gia đình?",
+   "caption": "Phong thuỷ biệt thự lô góc: chọn căn và bố trí thế nào để tụ vượng khí? 🏡\nLướt xem 4 yếu tố thực tế gia chủ nên kiểm tra trên bản vẽ phân lô.\nKhi chọn lô góc, anh chị ưu tiên sự thoáng đãng hay độ riêng tư của gia đình?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#choncannha",
+    "#kientruc",
+    "#doanhnhan"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Chọn thế đất & chọn căn",
+     "h": "Biệt thự <em>lô góc</em>: Thoáng đãng hay khó tụ khí?",
+     "lead": "Những yếu tố ít ai để ý khi xem bản vẽ phân lô.",
+     "v": "Biệt thự lô góc hai mặt tiền đắt giá vì thoáng đãng, nhưng làm sao để không gian vừa mở vừa tụ được khí?",
+     "anh": "Toàn cảnh biệt thự lô góc hai mặt tiền kiến trúc hiện đại sang trọng",
+     "q": "luxury corner villa exterior",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-1.jpg",
+     "credit": "GregoryButler / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/large-home-residential-house-389271/"
+    },
+    {
+     "tag": "Vệt sáng đèn",
+     "h": "Tránh góc cua có <em>ánh đèn xe rọi thẳng</em>",
+     "lead": "Quan niệm dân gian e ngại ngã ba đâm vào. Thực tế, đèn pha quét liên tục ban đêm làm gián đoạn giấc ngủ và mất sự riêng tư; nên bố trí hàng rào cây xanh làm tấm chắn mềm.",
+     "hook": "Còn hướng gió ngã ba?",
+     "v": "Góc cua có đèn xe rọi thẳng dễ làm xáo trộn giấc ngủ, một hàng rào cây xanh sẽ giúp chắn sáng tinh tế.",
+     "anh": "Hàng rào cây xanh cắt tỉa gọn gàng bao quanh khuôn viên biệt thự",
+     "q": "villa green hedge fence",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-2.jpg",
+     "credit": "Citroenaut / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/nature-trees-ireland-hedge-alley-10414523/"
+    },
+    {
+     "tag": "Luồng gió",
+     "h": "Lô góc dễ thành <em>phễu hút gió</em> đô thị",
+     "lead": "Hai mặt thoáng đón gió mát nhưng cũng chịu áp lực gió xoáy mang theo bụi và tiếng ồn. Thiết kế mái hiên sâu và khoảng lùi sân vườn giúp dòng khí chuyển động êm dịu hơn.",
+     "hook": "Cổng chính đặt ở đâu?",
+     "v": "Khoảng mở lớn dễ bị gió cuốn bụi, khoảng lùi sân vườn và mái hiên sâu sẽ giúp điều hòa không khí.",
+     "anh": "Biệt thự có khoảng lùi sân vườn rộng và hiên che nắng đón gió",
+     "q": "villa covered terrace garden",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-3.jpg",
+     "credit": "Michelle-Maria / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-cortine-gazebo-sirmione-940899/"
+    },
+    {
+     "tag": "Cửa chính",
+     "h": "Mở cửa chính ở <em>mặt đường tĩnh hơn</em>",
+     "lead": "Dân gian coi trọng hướng đón tài lộc, nhưng sảnh đón cần sự vững chãi. Đặt cửa ở trục đường nội khu ít xe giúp luồng khí vào nhà tĩnh tại, an toàn cho con trẻ.",
+     "hook": "Tận dụng góc nhọn?",
+     "v": "Cửa chính nên quay về phía đường nội bộ yên tĩnh để đón nhận sự an lành và giữ an toàn cho gia đình.",
+     "anh": "Cửa chính biệt thự gỗ sang trọng mở ra lối đi lát đá tĩnh mịch",
+     "q": "villa front door entrance",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-4.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-entrance-mansion-estate-door-4873346/"
+    },
+    {
+     "tag": "Khoảng vạt",
+     "h": "Biến góc vạt thành <em>khoảng đệm xanh mát</em>",
+     "lead": "Góc vát giao lộ thường khó làm phòng ốc vuông vức. Dành vị trí này cho tiểu cảnh đồi cỏ hay cây bóng mát sẽ làm mềm kiến trúc, biến thế đất thành nơi tụ khí an lành.",
+     "hook": "Góc nhìn tổng kết",
+     "v": "Góc vát đất giao lộ rất lý tưởng để làm đồi cỏ hoặc trồng cây lớn tạo bóng mát và điểm nhấn thẩm mỹ.",
+     "anh": "Tiểu cảnh đồi cỏ và cây xanh điểm xuyết tại góc sân biệt thự",
+     "q": "corner garden landscape design",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-5.jpg",
+     "credit": "planet_fox / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/corner-ball-corner-point-football-6566084/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Đất đẹp là đất đem lại <em>sự an cư thanh thản</em>",
+     "lead": "Khi chọn lô góc, anh chị ưu tiên sự thoáng đãng hay độ riêng tư của gia đình?",
+     "v": "Thế đất đẹp nhất luôn mang lại sự an tâm và thoải mái cho người ở. Anh chị ưu tiên điều gì nhất khi chọn lô góc?",
+     "anh": "Biệt thự sân vườn lung linh ánh đèn ấm áp trong chiều muộn",
+     "q": "modern luxury villa dusk",
+     "img": "img/2026-12-16__biet-thu-lo-goc-hai-mat-tien-6.jpg",
+     "credit": "afrian_nur / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/modern-fireplace-luxury-living-room-10504824/"
+    }
+   ]
+  },
+  {
+   "id": "nuoi-lexus-sang-doi-cu",
+   "channel": "oto",
+   "xe": [
+    "lexus gs",
+    "lexus gs300"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Nuôi sedan hạng sang đời cũ: Gu trải nghiệm hay bài toán kinh tế?",
+   "cta": "Anh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?",
+   "caption": "Lexus GS và những chiếc xe sang cũ: gu chơi hay bài toán kinh tế? ⏳\nLướt xem 3 điều người từng nuôi xe sang đời sâu mới hiểu.\nAnh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?",
+   "hashtags": [
+    "#xesang",
+    "#lexus",
+    "#lexusgs",
+    "#doanhnhan",
+    "#nguoithanhdat"
+   ],
+   "sources": [
+    [
+     "VietNamNet 16/12/2026",
+     "https://vietnamnet.vn/lexus-gs300-2005-sedan-hang-sang-nhat-ban-mot-thoi-2585635.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Đi sedan sang cũ: <em>gu hay mua nợ</em>?",
+     "lead": "Cái giá rẻ ban đầu chưa bao giờ là tất cả.",
+     "v": "Đi một chiếc sedan sang đời cũ là gu chơi xe sâu sắc, hay chỉ đang tự chuốc lấy tiền bảo dưỡng?",
+     "anh": "Chiếc Lexus sedan màu đen bóng đỗ trước sân biệt thự cổ điển",
+     "q": "lexus car luxury sedan",
+     "tag": "Chi phí thật",
+     "img": "img/2026-12-16__nuoi-lexus-sang-doi-cu-1.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/building-structure-black-and-white-2602629/"
+    },
+    {
+     "tag": "Độ đầm chắc",
+     "h": "Máy lớn và <em>cầu sau</em> vẫn khác biệt",
+     "lead": "Độ êm của sáu xi-lanh và cách âm dày bản xe phổ thông khó bì kịp.",
+     "hook": "Nhưng cái giá là gì?",
+     "v": "Độ êm của động cơ lớn và dẫn động cầu sau mang lại sự tĩnh lặng mà xe mới cùng tầm tiền không có được.",
+     "anh": "Khoang lái sedan bọc da cao cấp ốp gỗ bóng sang trọng",
+     "q": "luxury car interior wood",
+     "img": "img/2026-12-16__nuoi-lexus-sang-doi-cu-2.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-interior-vehicle-automobile-2367505/"
+    },
+    {
+     "tag": "Chi phí nuôi",
+     "h": "Giá mua rẻ, <em>phụ tùng</em> không rẻ",
+     "li": [
+      [
+       "Chi phí mua:",
+       "ngang một chiếc xe hạng A che mưa nắng"
+      ],
+      [
+       "Chi phí nuôi:",
+       "hệ thống điện và dàn gầm chuẩn xe sang"
+      ]
+     ],
+     "hook": "Ai mới thực sự hợp?",
+     "v": "Tiền mua xe có thể chỉ ngang xe nhỏ, nhưng linh kiện và thước lái vẫn tính theo chuẩn xe sang bạc tỷ.",
+     "anh": "Sedan sang trọng đỗ trong gara nhà riêng được chăm sóc kỹ",
+     "q": "car garage luxury sedan",
+     "img": "img/2026-12-16__nuoi-lexus-sang-doi-cu-3.jpg",
+     "credit": "pixelia / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-vehicle-transport-drive-3125283/"
+    },
+    {
+     "tag": "Tâm lý chơi",
+     "h": "Chơi xe cũ cần <em>sự thảnh thơi</em>",
+     "lead": "Người có tiền giữ xe cũ vì kỷ niệm, không lấy nó làm xe duy nhất.",
+     "hook": "Góc nhìn thật là gì?",
+     "v": "Người chọn xe sang đời sâu thường đã có vài chiếc khác trong nhà, họ chơi vì hoài niệm và sự đầm chắc.",
+     "anh": "Hàng ghế sau bọc da sáng màu với bệ tỳ tay và rèm che",
+     "q": "lexus car rear seat",
+     "img": "img/2026-12-16__nuoi-lexus-sang-doi-cu-4.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-interior-vehicle-auto-1882690/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Xe sang cũ là <em>trải nghiệm</em>, không phải món hời",
+     "lead": "Anh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?",
+     "v": "Xe sang đời cũ là một trải nghiệm đáng giá, nhưng chỉ khi ta hiểu luật chơi. Anh chị chọn xe mới bình dân hay trải nghiệm xe sang cũ?",
+     "anh": "Doanh nhân đứng cạnh chiếc sedan màu đen lịch lãm",
+     "q": "businessman luxury car",
+     "img": "img/2026-12-16__nuoi-lexus-sang-doi-cu-5.jpg",
+     "credit": "Tumisu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-keys-open-handle-unlock-5246178/"
+    }
+   ]
+  },
+  {
+   "id": "xe-sang-cu-mon-hoi-hay-bay",
+   "channel": "oto",
+   "xe": [
+    "mercedes e class"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Xe sang cũ giá rẻ: món hời hay cái bẫy bảo dưỡng?",
+   "cta": "Anh chị chọn dọn xe sang cũ hay mua xe mới cho nhẹ đầu?",
+   "caption": "Mercedes giá trăm triệu: món hời hay bài toán chi phí đắt đỏ? 🚗\nLướt xem 3 điều người chơi xe sang lâu năm đều thấm thía.\nAnh chị chọn dọn xe sang cũ hay mua xe mới cho nhẹ đầu?",
+   "hashtags": [
+    "#xesang",
+    "#mercedes",
+    "#eclass",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VietNamNet 15/12/2026",
+     "https://vietnamnet.vn/mercedes-benz-e300-rao-ban-dau-gia-3-nam-gia-giam-tu-632-xuong-203-trieu-dong-2585316.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe sang cũ giá rẻ: <em>món hời hay bẫy</em>?",
+     "lead": "Chiếc xe tiền tỷ giờ ngang giá xe máy che mưa.",
+     "v": "Một chiếc xe sang tiền tỷ hạ giá sâu, là món hời trải nghiệm hay bài toán chi phí đau đầu?",
+     "anh": "Chiếc Mercedes E-Class màu đen đỗ dưới hầm toà nhà, ánh sáng chân thực",
+     "q": "mercedes sedan garage",
+     "tag": "Chi phí thật",
+     "img": "img/2026-12-16__xe-sang-cu-mon-hoi-hay-bay-1.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+    },
+    {
+     "tag": "Kẻ thù xe",
+     "h": "Xe sang sợ nhất là <em>nằm một chỗ</em>",
+     "lead": "Hệ thống cao su, phuộc và cảm biến sẽ lão hóa rất nhanh khi xe đứng yên.",
+     "hook": "Tiền dọn xe thì sao?",
+     "v": "Người chơi xe lâu năm đều biết, xe sang sợ nhất không phải chạy nhiều, mà là nằm một chỗ quá lâu.",
+     "anh": "Thợ máy chuyên nghiệp kiểm tra gầm xe Mercedes trong xưởng dịch vụ",
+     "q": "luxury car repair mechanic",
+     "img": "img/2026-12-16__xe-sang-cu-mon-hoi-hay-bay-2.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178855/"
+    },
+    {
+     "tag": "Chi phí nuôi",
+     "h": "Tiền mua xe là <em>khoản tiền nhỏ nhất</em>",
+     "li": [
+      [
+       "Tiền mua:",
+       "bằng chiếc xe phố nhỏ đã qua sử dụng"
+      ],
+      [
+       "Tiền phục hồi:",
+       "dễ gấp đôi giá mua để xe về chuẩn chỉ"
+      ]
+     ],
+     "hook": "Người am hiểu nghĩ gì?",
+     "v": "Mua xe cũ thì dễ, nhưng đưa cỗ máy về đúng cảm giác êm ái ban đầu mới là bài toán tốn kém.",
+     "anh": "Nội thất da cao cấp và bảng điều khiển trung tâm xe Mercedes E-Class",
+     "q": "mercedes car interior leather",
+     "img": "img/2026-12-16__xe-sang-cu-mon-hoi-hay-bay-3.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dashboard-car-vehicle-mercedes-benz-3510327/"
+    },
+    {
+     "tag": "Vị thế ngầm",
+     "h": "Xe sang chỉ sang khi <em>được chăm chuẩn</em>",
+     "lead": "Tiếng kêu dàn gầm hay lỗi trên táp-lô sẽ làm mất sạch sự tự tin của chủ xe.",
+     "hook": "Vậy có nên chơi?",
+     "v": "Giá trị của chiếc xe nằm ở sự chỉn chu. Một chiếc xe sang mà rệu rã thì không còn mang lại vị thế.",
+     "anh": "Doanh nhân đứng cạnh chiếc sedan Mercedes đen lịch lãm trước sảnh khách sạn",
+     "q": "businessman black car luxury",
+     "img": "img/2026-12-16__xe-sang-cu-mon-hoi-hay-bay-4.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178284/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Xe sang cũ đòi hỏi <em>am hiểu và kiên nhẫn</em>",
+     "lead": "Anh chị chọn dọn xe sang cũ hay mua xe mới cho nhẹ đầu?",
+     "v": "Xe sang cũ là thú chơi của người am hiểu và có thời gian. Anh chị chọn dọn xe cũ, hay mua xe mới cho nhẹ đầu?",
+     "anh": "Sedan Mercedes màu đen bóng lăn bánh trên cung đường ngoại ô vắng lặng",
+     "q": "black mercedes sedan road",
+     "img": "img/2026-12-16__xe-sang-cu-mon-hoi-hay-bay-5.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-off-road-vehicle-5264948/"
+    }
+   ]
+  }
+ ]
+}
