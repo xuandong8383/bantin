@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797389374960,
+ "state": "xong",
+ "step": "",
+ "at": 1797389739739,
  "files": [
   "anh/2026-12-16/tin-3-phongthuy/slide-01-c94cb6.jpg",
   "anh/2026-12-16/tin-3-phongthuy/slide-02-079bcd.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-16/tin-3-phongthuy/caption.txt",
   "anh/2026-12-16/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: mặt nước sân vườn làm sao để tụ khí, không ẩm thấp? 🌿\nLướt xem 4 lưu ý vi khí hậu khi bố trí hồ nước sân vườn.\nKhu vườn nhà anh chị, mặt nước hay mảng xanh đem lại cảm giác bình yên hơn?\n\n#phongthuy #phongthuybietthu #sanvuon #kientruc #bietthu"
+ "caption": "Phong thuỷ biệt thự: mặt nước sân vườn làm sao để tụ khí, không ẩm thấp? 🌿\nLướt xem 4 lưu ý vi khí hậu khi bố trí hồ nước sân vườn.\nKhu vườn nhà anh chị, mặt nước hay mảng xanh đem lại cảm giác bình yên hơn?\n\n#phongthuy #phongthuybietthu #sanvuon #kientruc #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719729628486797330",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
