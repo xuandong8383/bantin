@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797389386660,
+ "state": "xong",
+ "step": "",
+ "at": 1797389739276,
  "files": [
   "anh/2026-12-15-0651/tin-5-oto/slide-01-6cecee.jpg",
   "anh/2026-12-15-0651/tin-5-oto/slide-02-14313d.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-15-0651/tin-5-oto/caption.txt",
   "anh/2026-12-15-0651/tin-5-oto/nguon.txt"
  ],
- "caption": "Xe gia đình: Càng nhiều công nghệ, đi lâu càng nhàn hay càng mệt? 🌲\nLướt xem 3 thực tế mà người dùng xe lâu năm mới ngấm.\nAnh chị ưu tiên chiếc xe nhiều công nghệ hay chiếc xe năm năm vẫn như ngày đầu?\n\n#xesang #lexusrx #suvgiadinh #nguoithanhdat"
+ "caption": "Xe gia đình: Càng nhiều công nghệ, đi lâu càng nhàn hay càng mệt? 🌲\nLướt xem 3 thực tế mà người dùng xe lâu năm mới ngấm.\nAnh chị ưu tiên chiếc xe nhiều công nghệ hay chiếc xe năm năm vẫn như ngày đầu?\n\n#xesang #lexusrx #suvgiadinh #nguoithanhdat",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7719729745382721556",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
