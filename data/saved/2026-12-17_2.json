@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797494148409,
+ "state": "xong",
+ "step": "",
+ "at": 1797494537951,
  "files": [
   "anh/2026-12-17/tin-2-phongthuy/slide-01-d466a0.jpg",
   "anh/2026-12-17/tin-2-phongthuy/slide-02-60ea6d.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-17/tin-2-phongthuy/caption.txt",
   "anh/2026-12-17/tin-2-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: hồ bơi sát phòng khách nên bố trí thế nào? 🌿\nLướt xem 4 điều giúp cân bằng vi khí hậu cho ngôi nhà.\nKhoảng mặt nước nào trong khuôn viên khiến anh chị thấy thư thái nhất?\n\n#phongthuy #phongthuybietthu #nhavuon #kientruc #bietthu"
+ "caption": "Phong thuỷ biệt thự: hồ bơi sát phòng khách nên bố trí thế nào? 🌿\nLướt xem 4 điều giúp cân bằng vi khí hậu cho ngôi nhà.\nKhoảng mặt nước nào trong khuôn viên khiến anh chị thấy thư thái nhất?\n\n#phongthuy #phongthuybietthu #nhavuon #kientruc #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720180014360332296",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
