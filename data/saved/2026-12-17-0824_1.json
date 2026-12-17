@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797494170413,
+ "state": "xong",
+ "step": "",
+ "at": 1797494533640,
  "files": [
   "anh/2026-12-17-0824/tin-1-bds/slide-01-6573ce.jpg",
   "anh/2026-12-17-0824/tin-1-bds/slide-02-9b9640.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-17-0824/tin-1-bds/caption.txt",
   "anh/2026-12-17-0824/tin-1-bds/nguon.txt"
  ],
- "caption": "Thuế đất bỏ hoang và bài toán cơ cấu danh mục biệt thự, thấp tầng 🏛️\nLướt xem 3 thay đổi người cầm vốn lớn cần biết (theo báo 16/12).\nTrước chính sách mới, anh chị ưu tiên giữ đất nền tự do hay thấp tầng trong khu đô thị?\n\n#batdongsan #bietthu #shophouse #taichinh #nhadautu"
+ "caption": "Thuế đất bỏ hoang và bài toán cơ cấu danh mục biệt thự, thấp tầng 🏛️\nLướt xem 3 thay đổi người cầm vốn lớn cần biết (theo báo 16/12).\nTrước chính sách mới, anh chị ưu tiên giữ đất nền tự do hay thấp tầng trong khu đô thị?\n\n#batdongsan #bietthu #shophouse #taichinh #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720180031988910087",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
