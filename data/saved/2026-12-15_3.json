@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797470620666,
+ "state": "xong",
+ "step": "",
+ "at": 1797470728040,
  "files": [
   "anh/2026-12-15/tin-3-phongthuy/slide-01-06f768.jpg",
   "anh/2026-12-15/tin-3-phongthuy/slide-02-e8106b.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-15/tin-3-phongthuy/caption.txt",
   "anh/2026-12-15/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Đặt gương biệt thự: 4 vị trí người xưa dặn tránh để không hao tài 🪞\nLướt xem vị trí đặt gương đúng chuẩn sang trọng, an tâm (văn hoá dân gian, tham khảo).\nGương nhà anh chị có phạm góc nào không? Lưu lại khi cần cải tạo.\n\n#phongthuy #noithatbietthu #phongthuynhao #bietthu #thietkenhadep"
+ "caption": "Đặt gương biệt thự: 4 vị trí người xưa dặn tránh để không hao tài 🪞\nLướt xem vị trí đặt gương đúng chuẩn sang trọng, an tâm (văn hoá dân gian, tham khảo).\nGương nhà anh chị có phạm góc nào không? Lưu lại khi cần cải tạo.\n\n#phongthuy #noithatbietthu #phongthuynhao #bietthu #thietkenhadep",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720077536759220244",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
