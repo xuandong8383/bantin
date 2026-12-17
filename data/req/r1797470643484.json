@@ -1,0 +1,50 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn",
+     "Thuế, pháp lý, thừa kế tài sản",
+     "Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)",
+     "Giữ tiền: vàng, đất hay gửi tiết kiệm",
+     "Bất động sản hàng hiệu",
+     "Biệt thự, second home ven biển",
+     "Hạ Long Xanh"
+    ],
+    "keyword": "Vin Olympic"
+   },
+   {
+    "id": "phongthuy",
+    "n": 2,
+    "topics": [
+     "Phong thuỷ biệt thự, liền kề",
+     "Sân vườn, mặt nước, ánh sáng",
+     "Chuẩn bị năm Đinh Mùi 2027",
+     "Phòng làm việc, vượng khí làm ăn",
+     "Gia đạo, không gian sinh hoạt",
+     "Chọn thế đất, chọn căn",
+     "Lưu ý từ bản vẽ"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "So sánh tầm tiền & gu",
+     "Chi phí & trải nghiệm thực tế",
+     "Tâm lý & vị thế người giàu",
+     "Lối sống & không gian đỗ/sống",
+     "SUV gia đình, hàng ghế sau",
+     "Xe điện sang: đáng hay chưa"
+    ],
+    "keyword": "Es250"
+   }
+  ]
+ },
+ "at": 1797470664850
+}
