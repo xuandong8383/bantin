@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-17-1601",
+ "label": "Quét tay 16:01 17/12",
+ "date": "17/12/2026",
+ "stories": [
+  {
+   "id": "ha-tang-nghin-ty-dong-tien-di-ve-dau",
+   "channel": "bds",
+   "angle": "Hạ tầng & quy hoạch",
+   "title": "Hạ tầng kết nối nghìn tỷ: người có vốn lớn nên đi trước ra sao?",
+   "cta": "Anh chị chọn biệt thự đón đầu hạ tầng hay dự án đã hình thành tiện ích?",
+   "caption": "Tuyến kết nối mới mở ra, tài sản thấp tầng ven biển đón dòng tiền thế nào? 🌊\nLướt xem 3 góc nhìn chọn tài sản từ đại dự án giao thông (theo báo 17/12).\nAnh chị chọn biệt thự đón đầu hạ tầng hay dự án đã hình thành tiện ích?",
+   "hashtags": [
+    "#batdongsan",
+    "#bietthu",
+    "#halong",
+    "#nhadautu",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "CafeF 17/12/2026",
+     "https://cafef.vn/sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-hon-1880-ha-se-co-7-tuyen-duong-ket-noi-voi-tong-von-dau-tu-hon-332000-ty-dong-188261217144250351.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Hạ tầng & quy hoạch",
+     "h": "Hạ tầng nghìn tỷ: <em>tiền lớn</em> đón đầu ở đâu?",
+     "lead": "Tín hiệu quy hoạch cho bài toán giữ đất thấp tầng.",
+     "v": "Hạ tầng giao thông liên vùng mở ra, người cầm vài chục tỷ nên nhìn nhận thế nào? Lướt tiếp cùng Đông nhé.",
+     "anh": "Đại đô thị ven biển hiện đại nhìn từ trên cao lúc hoàng hôn",
+     "q": "coastal city aerial view",
+     "img": "img/2026-12-17-1601__ha-tang-nghin-ty-dong-tien-di-ve-dau-1.jpg",
+     "credit": "kostiolavi / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/cityscape-horizon-buildings-skyline-5963374/"
+    },
+    {
+     "tag": "Cơ hội",
+     "h": "Trục kết nối mới kéo <em>vùng trũng</em> lại gần",
+     "big": "332.000",
+     "bigl": "tỷ đồng vốn 7 tuyến đường",
+     "lead": "Khi tuyến Gia Bình nối thẳng Hạ Long hình thành, bài toán khoảng cách thay đổi. Đô thị biển có quần thể hoàn chỉnh sẽ đón dòng vốn nghỉ dưỡng lâu dài.",
+     "hook": "Nhưng rủi ro là gì?",
+     "v": "Hơn ba trăm ba mươi hai nghìn tỷ đồng kết nối liên vùng sẽ rút ngắn khoảng cách về biển, tạo sức hút cho các quần thể đô thị lớn.",
+     "anh": "Cầu cao tốc bắc qua vịnh biển hiện đại",
+     "q": "highway bridge ocean aerial",
+     "img": "img/2026-12-17-1601__ha-tang-nghin-ty-dong-tien-di-ve-dau-2.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/aerial-nature-landscape-road-2590579/"
+    },
+    {
+     "tag": "Rủi ro",
+     "h": "Không mua kỳ vọng trên <em>bản vẽ quy hoạch</em>",
+     "lead": "Đường lớn cần nhiều năm giải phóng mặt bằng và thi công. Mua đất chờ đường nếu không có dòng tiền tự thân sẽ biến vốn lớn thành vốn chết chôn chặt.",
+     "hook": "Vậy chọn tài sản nào?",
+     "v": "Đường lớn cần nhiều năm thi công. Mua đất chỉ chờ quy hoạch mà thiếu dòng tiền khai thác rất dễ chôn vốn dài hạn.",
+     "anh": "Khu biệt thự ven sông bình yên trong ánh nắng sớm",
+     "q": "luxury waterfront villa aerial",
+     "img": "img/2026-12-17-1601__ha-tang-nghin-ty-dong-tien-di-ve-dau-3.jpg",
+     "credit": "Engin_Akyurt / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pool-house-luxury-swim-that-blue-5055009/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Chọn tài sản hưởng lợi từ <em>dòng người thật</em>",
+     "lead": "Người giữ tài sản kinh nghiệm không mua đất hoang theo tin mở đường. Họ nhắm biệt thự trong đại đô thị ven biển đã vận hành, nơi đón người ở thực.",
+     "hook": "Góc nhìn nhà đầu tư",
+     "v": "Nhà đầu tư lâu năm không mua đất hoang chờ đường. Họ ưu tiên biệt thự ven biển có tiện ích hoàn chỉnh, sẵn sàng đón cư dân về ở.",
+     "anh": "Khu đô thị biệt thự sinh thái sang trọng",
+     "q": "modern luxury villa neighborhood",
+     "img": "img/2026-12-17-1601__ha-tang-nghin-ty-dong-tien-di-ve-dau-4.jpg",
+     "credit": "innokurnia / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-property-bedroom-house-4555818/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Hạ tầng là đòn bẩy, <em>giá trị ở</em> mới giữ giá",
+     "lead": "Anh chị chọn biệt thự đón đầu hạ tầng hay dự án đã hình thành tiện ích?",
+     "v": "Hạ tầng giúp kết nối, nhưng giá trị sống thực tế mới giữ được tài sản qua nhiều chu kỳ. Anh chị nghĩ sao?",
+     "anh": "Biệt thự view biển Hạ Long sang trọng trong chiều muộn",
+     "q": "Halong Bay luxury villa",
+     "img": "img/2026-12-17-1601__ha-tang-nghin-ty-dong-tien-di-ve-dau-5.jpg",
+     "credit": "Webkims / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vietnam-halong-bay-nature-landscape-2145504/"
+    }
+   ]
+  }
+ ]
+}
