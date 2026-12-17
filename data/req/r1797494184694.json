@@ -1,0 +1,23 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn",
+     "Thuế, pháp lý, thừa kế tài sản",
+     "Giữ tiền: vàng, đất hay gửi tiết kiệm",
+     "Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)",
+     "Bất động sản hàng hiệu",
+     "Biệt thự, second home ven biển",
+     "Hạ Long Xanh"
+    ],
+    "keyword": "VINHOMES GLOBAL CENTRE"
+   }
+  ]
+ },
+ "at": 1797494203104
+}
