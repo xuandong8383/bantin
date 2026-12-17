@@ -1,0 +1,17 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn"
+    ],
+    "keyword": "Vinhomes"
+   }
+  ]
+ },
+ "at": 1797500056149
+}
