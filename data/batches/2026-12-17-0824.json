@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-17-0824",
+ "label": "Quét tay 08:24 17/12",
+ "date": "17/12/2026",
+ "stories": [
+  {
+   "id": "thue-dat-bo-hoang-co-cau-tai-san",
+   "channel": "bds",
+   "angle": "Chọn tài sản thấp tầng",
+   "title": "Thuế đất bỏ hoang: người có 10–50 tỷ nên cơ cấu tài sản ra sao?",
+   "cta": "Trước chính sách mới, anh chị ưu tiên giữ đất nền tự do hay thấp tầng trong khu đô thị?",
+   "caption": "Thuế đất bỏ hoang và bài toán cơ cấu danh mục biệt thự, thấp tầng 🏛️\nLướt xem 3 thay đổi người cầm vốn lớn cần biết (theo báo 16/12).\nTrước chính sách mới, anh chị ưu tiên giữ đất nền tự do hay thấp tầng trong khu đô thị?",
+   "hashtags": [
+    "#batdongsan",
+    "#bietthu",
+    "#shophouse",
+    "#taichinh",
+    "#nhadautu"
+   ],
+   "sources": [
+    [
+     "Dân trí 16/12/2026",
+     "https://dantri.com.vn/bat-dong-san/thue-dat-bo-hoang-02-de-xuat-an-han-3-5-nam-cho-nguoi-co-mot-nen-nha-20261215215327209.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Chọn tài sản thấp tầng",
+     "h": "Thuế đất bỏ hoang: <em>tiền lớn</em> nên tái cơ cấu?",
+     "lead": "Góc nhìn cho danh mục tài sản 10–50 tỷ.",
+     "v": "Chính sách thuế đất mới đang buộc dòng tiền lớn phải tính lại bài toán giữ đất. Mời anh chị cùng nhìn nhận.",
+     "anh": "Toàn cảnh khu đô thị thấp tầng đồng bộ ven biển dưới nắng sớm",
+     "q": "luxury waterfront villas aerial",
+     "img": "img/2026-12-17-0824__thue-dat-bo-hoang-co-cau-tai-san-1.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/anchored-yachts-dock-marina-luxury-1850849/"
+    },
+    {
+     "tag": "Chi phí giữ",
+     "h": "Thời của <em>đất để không</em> sắp khép lại",
+     "big": "0,2%",
+     "bigl": "thuế đất bỏ hoang dự kiến",
+     "lead": "Khi chi phí nắm giữ đất hoang tăng lên, việc găm nhiều nền đất chờ thời không còn là cuộc chơi thảnh thơi của dòng tiền lớn.",
+     "hook": "Dòng tiền sẽ đi đâu?",
+     "v": "Mức thuế không phẩy hai phần trăm khiến việc gom đất nền để không dần mất đi lợi thế nắm giữ.",
+     "anh": "Một khu đất nền phân lô ven đô vắng bóng công trình",
+     "q": "empty land suburban aerial",
+     "img": "img/2026-12-17-0824__thue-dat-bo-hoang-co-cau-tai-san-2.jpg",
+     "credit": "2780243 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/airplane-flight-city-landing-river-3702676/"
+    },
+    {
+     "tag": "Dịch chuyển",
+     "h": "Ưu tiên bất động sản <em>tạo ra dòng tiền</em>",
+     "lead": "Áp lực thuế buộc nhà đầu tư chuyển từ đất phân lô hoang vắng sang thấp tầng trong đại đô thị có hạ tầng, có thể ở hoặc khai thác ngay.",
+     "hook": "Tiêu chí chọn là gì?",
+     "v": "Dòng tiền khôn ngoan đang rời khỏi các khu đất hoang để tìm đến bất động sản có thể ở hoặc khai thác ngay.",
+     "anh": "Dãy shophouse hoàn thiện kinh doanh sầm uất ven sông",
+     "q": "modern townhouses riverside street",
+     "img": "img/2026-12-17-0824__thue-dat-bo-hoang-co-cau-tai-san-3.jpg",
+     "credit": "gosiak1980 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/gda%C5%84sk-street-townhouses-morning-7227096/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Giá trị nằm ở <em>công năng thực tế</em>",
+     "lead": "Một căn biệt thự biển hay shophouse có quy hoạch bài bản giúp dòng vốn an toàn hơn việc ôm đất nền nằm im chờ tăng giá.",
+     "hook": "Bài toán dài hạn ra sao?",
+     "v": "Một căn biệt thự hay shophouse có quy hoạch bài bản giúp dòng vốn an toàn hơn việc ôm đất nền nằm im.",
+     "anh": "Khu biệt thự ven biển có tiện ích công viên và lối đi bộ",
+     "q": "coastal luxury community park",
+     "img": "img/2026-12-17-0824__thue-dat-bo-hoang-co-cau-tai-san-4.jpg",
+     "credit": "dimitrisvetsikas1969 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/trees-sunset-silhouettes-1990939/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Tài sản sinh lời từ <em>sự sống</em>, không phải sự chờ đợi",
+     "lead": "Trước chính sách mới, anh chị ưu tiên giữ đất nền tự do hay thấp tầng trong khu đô thị?",
+     "v": "Tài sản bền vững phải tạo ra giá trị sử dụng thật. Quan điểm của anh chị thế nào?",
+     "anh": "Cảnh hoàng hôn tuyệt đẹp trên vịnh biển trước các căn biệt thự",
+     "q": "luxury villa ocean sunset",
+     "img": "img/2026-12-17-0824__thue-dat-bo-hoang-co-cau-tai-san-5.jpg",
+     "credit": "Jürgen_Bierlein / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/water-bungalow-beach-water-bungalow-5640517/"
+    }
+   ]
+  },
+  {
+   "id": "gara-tang-ham-biet-thu",
+   "channel": "phongthuy",
+   "angle": "Lưu ý từ bản vẽ",
+   "title": "Gara ngầm biệt thự: Bố trí dòng khí từ bản vẽ thiết kế",
+   "cta": "Khi thiết kế hầm xe, điều gì khiến anh chị quan tâm nhất giữa công năng và sự thoáng khí?",
+   "caption": "Phong thuỷ biệt thự: Xử lý gara tầng hầm để không gian luôn trong lành 🚗\nLướt xem 4 lưu ý từ bản vẽ giúp ngôi nhà luôn thông thoáng.\nKhi thiết kế hầm xe, điều gì khiến anh chị quan tâm nhất giữa công năng và sự thoáng khí?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#kientruc",
+    "#thietkenhadep",
+    "#bietthu"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Lưu ý từ bản vẽ",
+     "h": "Gara ngầm biệt thự: <em>Làm sao tránh khí tù</em> đọng?",
+     "lead": "Cách xử lý vi khí hậu ngay từ khâu thiết kế bản vẽ.",
+     "v": "Gara tầng hầm biệt thự làm sao để không kéo khí tù lên các tầng sinh hoạt? Cùng xem nhé.",
+     "anh": "Khu vực tầng hầm biệt thự hiện đại có giếng trời và mảng xanh thông thoáng",
+     "q": "luxury modern underground garage villa",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-1.jpg",
+     "credit": "dimitrisvetsikas1969 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+    },
+    {
+     "tag": "Cửa đệm",
+     "h": "Cần <em>khoảng đệm kín</em> ngăn mùi xăng xe",
+     "lead": "Khói xe và nhiệt lượng từ động cơ rất nặng, dễ bốc ngược lên tầng trên. Một sảnh đệm hai lớp cửa giúp giữ không khí sinh hoạt luôn trong lành.",
+     "hook": "Ánh sáng hầm thì sao?",
+     "v": "Khoang đệm kín hai lớp cửa giúp ngăn hoàn toàn mùi xăng xe bốc lên tầng trên.",
+     "anh": "Sảnh đệm hiện đại dẫn từ hầm lên cầu thang biệt thự sang trọng",
+     "q": "modern basement foyer luxury house",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-2.jpg",
+     "credit": "astralpixel / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/ai-generated-modern-staircase-10522561/"
+    },
+    {
+     "tag": "Hút gió",
+     "h": "Gara cần <em>thông gió đối lưu</em> liên tục",
+     "lead": "Không gian chìm dưới đất dễ đọng ẩm và khí nặng. Giếng trời lấy gió tự nhiên kết hợp quạt hút giúp luân chuyển dưỡng khí, giữ nền nhà khô ráo.",
+     "hook": "Còn vị trí cầu thang?",
+     "v": "Thông gió đối lưu tự nhiên giúp tầng hầm luôn khô ráo và không bị ẩm mốc.",
+     "anh": "Giếng trời thông gió chiếu sáng tầng hầm biệt thự",
+     "q": "basement skylight ventilation villa",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-3.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/heating-basement-cellar-tube-3212503/"
+    },
+    {
+     "tag": "Thang bộ",
+     "h": "Tránh đặt <em>cầu thang đâm thẳng</em> vào xe",
+     "lead": "Bước thẳng từ xe lên phòng khách khiến bụi bẩn và hơi nóng đi theo chân người. Lối đi uốn nhẹ qua tiểu cảnh tạo nhịp chuyển tâm lý thư thái trước khi vào nhà.",
+     "hook": "Độ dốc ram dốc thì sao?",
+     "v": "Lối đi từ gara nên có nhịp chuyển nhẹ qua cây xanh để gạt bỏ ồn ào trước khi lên nhà.",
+     "anh": "Lối thang bộ từ gara có tiểu cảnh cây xanh tinh tế",
+     "q": "architectural staircase basement indoor plants",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-4.jpg",
+     "credit": "donterase / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/stairs-indoor-interior-staircase-789628/"
+    },
+    {
+     "tag": "Ram dốc",
+     "h": "Độ dốc <em>thoai thoải và rãnh thoát nước</em>",
+     "lead": "Độ dốc gắt khiến xe gầm rú tạo tiếng ồn và khói đậm đặc. Rãnh gom nước ngay cửa hầm ngăn nước mưa tràn vào, giúp tụ khí bình ổn cho nền móng.",
+     "hook": "Góc nhìn gia chủ?",
+     "v": "Ram dốc vừa phải và rãnh thoát tốt giúp nhà luôn êm ái, bảo vệ kết cấu móng.",
+     "anh": "Ram dốc tầng hầm biệt thự hiện đại có rãnh thoát nước tinh tế",
+     "q": "luxury modern driveway underground villa",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-5.jpg",
+     "credit": "opollophotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/property-house-real-estate-court-7046997/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Khí lành khởi nguồn từ <em>sự thông suốt</em> bên dưới",
+     "lead": "Khi thiết kế hầm xe, điều gì khiến anh chị quan tâm nhất giữa công năng và sự thoáng khí?",
+     "v": "Tầng hầm thông thoáng là nền tảng cho ngôi nhà trong lành. Anh chị lưu ý điều gì nhất khi làm gara?",
+     "anh": "Không gian biệt thự sang trọng nhìn từ bên ngoài ngập tràn ánh sáng",
+     "q": "modern luxury villa architecture evening",
+     "img": "img/2026-12-17-0824__gara-tang-ham-biet-thu-6.jpg",
+     "credit": "innokurnia / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-property-bedroom-house-4555818/"
+    }
+   ]
+  },
+  {
+   "id": "biet-thu-cuoi-duong-cut-cul-de-sac",
+   "channel": "phongthuy",
+   "angle": "Chọn thế đất & chọn căn",
+   "title": "Biệt thự cuối đường cụt: Đón yên tĩnh hay gặp khí trệ?",
+   "cta": "Nếu chọn biệt thự khu compound, anh chị ưu tiên lô góc thoáng hay lô góc cụt yên tĩnh?",
+   "caption": "Chọn thế đất biệt thự: Căn cuối đường cụt có thực sự đáng mua? 🏡\nLướt xem 4 yếu tố vi khí hậu gia chủ nên cân nhắc kỹ.\nNếu chọn biệt thự khu compound, anh chị ưu tiên lô góc thoáng hay lô góc cụt yên tĩnh?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#batdongsan",
+    "#nhavuon",
+    "#doanhnhan"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Chọn thế đất & chọn căn",
+     "h": "Biệt thự <em>cuối đường cụt</em>: Yên tĩnh hay ngưng trệ?",
+     "lead": "Góc nhìn vi khí hậu và an ninh cho căn cul-de-sac.",
+     "v": "Biệt thự cuối đường cụt khu đô thị: nên chọn hay tránh? Cùng phân tích nhé.",
+     "anh": "Biệt thự sang trọng nằm ở khúc quay đầu đường cụt yên tĩnh",
+     "q": "luxury cul de sac villa neighborhood",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-1.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/cul-de-sac-street-sign-white-bricks-926777/"
+    },
+    {
+     "tag": "Dòng khí",
+     "h": "Gió dễ bị <em>quẩn lại ở đáy</em> đường cụt",
+     "lead": "Cuối đường kín thường ít gió lưu thông tự nhiên, dễ tích tụ bụi và nhiệt. Thiết kế sân trước rộng và lùi sâu giúp không khí luân chuyển nhịp nhàng hơn.",
+     "hook": "Tầm nhìn thì sao?",
+     "v": "Điểm cuối đường dễ bí gió, nên cần khoảng lùi sân vườn để không khí lưu thông.",
+     "anh": "Khoảng lùi sân vườn trước biệt thự nhiều cây xanh thoáng đãng",
+     "q": "spacious villa front yard garden",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-2.jpg",
+     "credit": "ClickerHappy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/lawn-mower-grass-garden-front-yard-384589/"
+    },
+    {
+     "tag": "Tầm nhìn",
+     "h": "Đèn xe <em>chiếu thẳng vào cửa</em> buổi tối",
+     "lead": "Xe cộ quay đầu dễ hắt đèn và tiếng máy vào phòng sinh hoạt. Bố trí hàng rào xanh hoặc lệch cổng chính sang một bên giúp giữ trọn vẹn sự kín đáo, tĩnh tại.",
+     "hook": "Mặt lợi thế là gì?",
+     "v": "Cổng lệch và hàng rào cây xanh giúp tránh ánh đèn xe rọi thẳng vào nhà khi đêm về.",
+     "anh": "Cổng biệt thự có hàng rào cây xanh và lối vào tinh tế",
+     "q": "luxury villa entrance green hedge gate",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-3.jpg",
+     "credit": "Antranias / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/garden-gate-wood-gate-wooden-gate-5312586/"
+    },
+    {
+     "tag": "Sự yên tĩnh",
+     "h": "Không gian <em>tĩnh lặng để tái tạo</em> năng lượng",
+     "lead": "Không có luồng xe chạy ngang qua giúp giảm tối đa tiếng ồn và bụi bẩn. Đây là điều kiện lý tưởng để tạo nên thế đất tụ khí an cư cho gia chủ thích riêng tư.",
+     "hook": "Điều cần ưu tiên?",
+     "v": "Không có xe chạy qua mang lại sự riêng tư tuyệt đối, giúp gia chủ nghỉ ngơi trọn vẹn.",
+     "anh": "Góc sân vườn biệt thự yên tĩnh với ghế thư giãn bên hồ nước",
+     "q": "peaceful villa backyard water feature",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-4.jpg",
+     "credit": "Camera-man / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-balbiano-fontana-garden-6154200/"
+    },
+    {
+     "tag": "Mặt thoáng",
+     "h": "Mở rộng <em>khoảng mở bên hông</em> và sau nhà",
+     "lead": "Do mặt trước chịu áp lực quay đầu xe, các mặt thoáng sau và hông nhà cần mở cửa đón gió tươi. Điều này tạo đường thoát khí liên tục, giữ nhà luôn nhẹ nhõm.",
+     "hook": "Anh chị nghĩ sao?",
+     "v": "Tận dụng mặt thoáng phía sau để đón gió đối lưu, giữ căn nhà luôn mát mẻ.",
+     "anh": "Hành lang bên hông biệt thự ngập tràn ánh sáng và cây xanh",
+     "q": "side courtyard villa natural light",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-5.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-house-grim-dark-old-villa-3237114/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Thế đất tốt là nơi <em>tâm trí tìm thấy</em> sự an định",
+     "lead": "Nếu chọn biệt thự khu compound, anh chị ưu tiên lô góc thoáng hay lô góc cụt yên tĩnh?",
+     "v": "Đất lành là nơi mang lại sự an định. Giữa lô góc thoáng và lô cụt riêng tư, anh chị chọn phương án nào?",
+     "anh": "Biệt thự khu compound sang trọng bình yên trong ánh hoàng hôn",
+     "q": "luxury residential community villa evening",
+     "img": "img/2026-12-17-0824__biet-thu-cuoi-duong-cut-cul-de-sac-6.jpg",
+     "credit": "GregoryButler / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/large-home-residential-house-389271/"
+    }
+   ]
+  },
+  {
+   "id": "xe-sang-nam-xuong-chi-phi-an",
+   "channel": "oto",
+   "xe": [
+    "bmw x7",
+    "lexus lx"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Xe sang nằm xưởng và chi phí vô hình mà ít ai nhắc tới",
+   "cta": "Anh chị ưu tiên công nghệ đỉnh cao hay sự an tâm tuyệt đối?",
+   "caption": "Xe sang tiền tỷ nằm xưởng: chi phí vô hình nào đắt nhất? ⏳\nLướt xem 3 điều người sở hữu xe lâu năm mới thấm thía.\nAnh chị ưu tiên công nghệ đỉnh cao hay sự an tâm tuyệt đối?",
+   "hashtags": [
+    "#xesang",
+    "#bmwx7",
+    "#lexuslx",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VietNamNet 16/12/2026",
+     "https://vietnamnet.vn/bmw-x7-lien-tuc-hong-dai-ly-bi-buoc-boi-thuong-cho-chu-xe-2585739.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe sang nằm xưởng: <em>chi phí đắt nhất</em> là gì?",
+     "lead": "Hãng có bảo hành lo, nhưng thời gian thì không.",
+     "v": "Khi một chiếc xe tiền tỷ liên tục nằm xưởng, khoản thiệt hại lớn nhất thực ra lại không nằm ở hóa đơn sửa chữa.",
+     "anh": "SUV hạng sang cỡ lớn màu đen sang trọng đỗ trước cổng biệt thự hiện đại",
+     "q": "luxury black suv villa",
+     "tag": "Chi phí thật",
+     "img": "img/2026-12-17-0824__xe-sang-nam-xuong-chi-phi-an-1.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pre-owned-bmw-x5-suv-taillight-2834485/"
+    },
+    {
+     "tag": "Chi phí ẩn",
+     "h": "Thứ đắt nhất khi xe lỗi là <em>thời gian</em>",
+     "lead": "Với người bận rộn, lỡ một buổi hẹn đối tác còn đắt hơn tiền mua xe.",
+     "hook": "Còn công nghệ thì sao?",
+     "v": "Tiền bảo hành hãng lo, nhưng một tuần xe nằm xưởng chờ linh kiện thì không ai đền bù được thời gian cho anh chị.",
+     "anh": "SUV hạng sang màu đen dừng bên lề đường gần sảnh toà văn phòng",
+     "q": "luxury suv roadside",
+     "img": "img/2026-12-17-0824__xe-sang-nam-xuong-chi-phi-an-2.jpg",
+     "credit": "MaxWdhs / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-automobile-usa-america-desert-2699538/"
+    },
+    {
+     "tag": "Hai triết lý",
+     "h": "Đổi tiện nghi để lấy <em>sự an tâm</em>",
+     "li": [
+      [
+       "Xe Đức:",
+       "tràn ngập công nghệ, phần mềm phức tạp"
+      ],
+      [
+       "Xe Nhật:",
+       "ít đột phá hơn nhưng vận hành bền bỉ"
+      ]
+     ],
+     "hook": "Hậu mãi quan trọng thế nào?",
+     "v": "Càng nhiều cảm biến và tiện nghi tinh xảo, rủi ro trục trặc càng cao. Mỗi trường phái đều có cái giá riêng cần đánh đổi.",
+     "anh": "Khoang lái hiện đại với màn hình kỹ thuật số và nội thất da xe sang",
+     "q": "modern luxury car cockpit",
+     "img": "img/2026-12-17-0824__xe-sang-nam-xuong-chi-phi-an-3.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-car-steering-wheel-vehicle-2964072/"
+    },
+    {
+     "tag": "Dịch vụ",
+     "h": "Đẳng cấp dịch vụ nằm ở <em>tốc độ xử lý</em>",
+     "lead": "Đưa xe vào xưởng không ngại chi phí, chỉ ngại chờ đợi linh kiện cả tháng.",
+     "hook": "Vậy chiếc xe tốt là gì?",
+     "v": "Đẳng cấp một hãng xe thể hiện rõ nhất lúc sự cố xảy ra, khi họ hiểu thời gian của khách hàng quý giá đến mức nào.",
+     "anh": "Khu dịch vụ xưởng xe sang cao cấp sạch sẽ, kỹ thuật viên kiểm tra xe",
+     "q": "luxury car service workshop",
+     "img": "img/2026-12-17-0824__xe-sang-nam-xuong-chi-phi-an-4.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-m5-f10-bmw-m5-m5-f10-black-3170304/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Chiếc xe tốt nhất là <em>không làm phiền bạn</em>",
+     "lead": "Anh chị ưu tiên công nghệ đỉnh cao hay sự an tâm tuyệt đối?",
+     "v": "Một phương tiện xứng tầm là chiếc xe luôn sẵn sàng phục vụ khi cần. Anh chị ưu tiên công nghệ đỉnh cao hay sự an tâm tuyệt đối?",
+     "anh": "Doanh nhân bước lên chiếc SUV hạng sang chuẩn bị cho chuyến đi",
+     "q": "businessman entering luxury suv",
+     "img": "img/2026-12-17-0824__xe-sang-nam-xuong-chi-phi-an-5.jpg",
+     "credit": "Riedelmeier / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-suv-auto-fog-autumn-1216469/"
+    }
+   ]
+  },
+  {
+   "id": "lexus-es250-su-diem-tinh",
+   "channel": "oto",
+   "xe": [
+    "lexus es",
+    "mercedes e class"
+   ],
+   "angle": "Tâm lý & vị thế người giàu",
+   "title": "Lexus ES 250: Vì sao người kín tiếng chuộng sự điềm tĩnh?",
+   "cta": "Anh chị chuộng cảm giác lái phấn khích hay sự êm ả bền bỉ mỗi ngày?",
+   "caption": "Lexus ES 250: chiếc xe của những người không còn nhu cầu chứng tỏ ☕\nLướt xem 3 lý do khiến dòng xe này được giới kinh doanh chọn gắn bó.\nAnh chị chuộng cảm giác lái phấn khích hay sự êm ả bền bỉ mỗi ngày?",
+   "hashtags": [
+    "#xesang",
+    "#lexuses",
+    "#es250",
+    "#doanhnhan",
+    "#phongcachsong"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "ES 250: Xe của người <em>hết muốn chứng tỏ</em>?",
+     "lead": "Không bốc, không hào nhoáng, nhưng người mua lại rất trung thành.",
+     "v": "Lexus ES 250: tại sao lại là chiếc xe của những người không còn nhu cầu chứng tỏ?",
+     "anh": "Chiếc sedan sang trọng màu đen hoặc trắng ngọc trai đỗ trước sảnh toà nhà văn phòng cao cấp",
+     "q": "lexus sedan luxury car",
+     "tag": "Tâm lý & vị thế",
+     "img": "img/2026-12-17-0824__lexus-es250-su-diem-tinh-1.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-automobile-mercedes-benz-3418805/"
+    },
+    {
+     "tag": "Cảm giác lái",
+     "h": "Không cần dính lưng, chỉ cần <em>sự êm đềm</em>",
+     "lead": "Sau một ngày họp căng thẳng, bước lên xe người ta chỉ cần khoang lái cách âm tĩnh lặng.",
+     "hook": "Giá trị thật nằm ở đâu?",
+     "v": "Không cần cú đạp ga dính lưng, sau một ngày dài làm việc, người ta chỉ cần bước lên xe và tận hưởng sự tĩnh lặng.",
+     "anh": "Cận cảnh vô lăng bọc da ốp gỗ và bảng điều khiển tinh tế của xe Lexus",
+     "q": "lexus car interior luxury",
+     "img": "img/2026-12-17-0824__lexus-es250-su-diem-tinh-2.jpg",
+     "credit": "epicantus / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-auto-driving-man-driver-522411/"
+    },
+    {
+     "tag": "Hai góc nhìn",
+     "h": "Hai thái cực khi <em>chọn sedan sang</em>",
+     "li": [
+      [
+       "Thích xe Đức:",
+       "mê công nghệ mới, lái phấn khích"
+      ],
+      [
+       "Chọn ES 250:",
+       "chuộng độ lành, bền bỉ và kín đáo"
+      ]
+     ],
+     "hook": "Người ngoài nhìn vào ra sao?",
+     "v": "Một bên thích công nghệ ngập tràn và cảm giác phấn khích. Một bên lại chuộng sự bền bỉ, lành tính và kín đáo qua năm tháng.",
+     "anh": "Hai chiếc xe sedan hạng sang màu tối đỗ cạnh nhau trong bãi xe biệt thự",
+     "q": "luxury car garage villa",
+     "img": "img/2026-12-17-0824__lexus-es250-su-diem-tinh-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+    },
+    {
+     "tag": "Tâm lý",
+     "h": "Vị thế nằm ở <em>sự nhàn hạ tâm trí</em>",
+     "lead": "Không lo hỏng vặt, bảo dưỡng đúng lịch là yên tâm đi công tác xa bất cứ lúc nào.",
+     "hook": "Vậy giá trị sau cùng là gì?",
+     "v": "Sự sang trọng của người trưởng thành đôi khi nằm ở việc không phải bận tâm xe có báo lỗi hay không.",
+     "anh": "Doanh nhân trung niên bước xuống từ ghế sau xe sedan sang trọng",
+     "q": "businessman leaving luxury car",
+     "img": "img/2026-12-17-0824__lexus-es250-su-diem-tinh-4.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dashboard-car-vehicle-mercedes-benz-3510327/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Chiếc xe phục vụ mình, không phải <em>ngược lại</em>",
+     "lead": "Anh chị chuộng cảm giác lái phấn khích hay sự êm ả bền bỉ mỗi ngày?",
+     "v": "Chiếc xe tốt nhất là chiếc xe phục vụ mình chứ không bắt mình bận tâm. Anh chị chọn cảm giác phấn khích hay sự êm ả bền bỉ mỗi ngày?",
+     "anh": "Khoang sau xe sang rộng rãi với rèm che nắng và ghế da cao cấp",
+     "q": "luxury car interior rear seat",
+     "img": "img/2026-12-17-0824__lexus-es250-su-diem-tinh-5.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-transportation-system-vehicle-3168762/"
+    }
+   ]
+  }
+ ]
+}
