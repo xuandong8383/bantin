@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797494176748,
+ "state": "xong",
+ "step": "",
+ "at": 1797494539135,
  "files": [
   "anh/2026-12-14-0655/tin-1-bds/slide-01-12ad57.jpg",
   "anh/2026-12-14-0655/tin-1-bds/slide-02-61454e.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-14-0655/tin-1-bds/caption.txt",
   "anh/2026-12-14-0655/tin-1-bds/nguon.txt"
  ],
- "caption": "Tháp Nobu Danang 186m vừa xong sàn tầng 30 chỉ trong 72 giờ 🏙️\nLướt xem tiến độ và bảo chứng nhà thầu (theo báo 13/12, tham khảo).\nAnh chị có tin tiến độ này kịp về đích? Comment CÓ hoặc KHÔNG.\n\n#batdongsan #nobudanang #bdshanghieu #newtecons #secondhome"
+ "caption": "Tháp Nobu Danang 186m vừa xong sàn tầng 30 chỉ trong 72 giờ 🏙️\nLướt xem tiến độ và bảo chứng nhà thầu (theo báo 13/12, tham khảo).\nAnh chị có tin tiến độ này kịp về đích? Comment CÓ hoặc KHÔNG.\n\n#batdongsan #nobudanang #bdshanghieu #newtecons #secondhome",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720179994794018868",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
