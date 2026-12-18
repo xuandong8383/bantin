@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797556709944,
+ "state": "xong",
+ "step": "",
+ "at": 1797556792532,
  "files": [
   "anh/2026-12-17-1634/tin-2-bds/slide-01-cd8ef2.jpg",
   "anh/2026-12-17-1634/tin-2-bds/slide-02-2473e4.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-17-1634/tin-2-bds/caption.txt",
   "anh/2026-12-17-1634/tin-2-bds/nguon.txt"
  ],
- "caption": "Lãi gửi tiết kiệm giảm dần, tiền lớn 10–50 tỷ nên phân bổ ra sao? 🏦\nLướt xem 3 góc nhìn tái cơ cấu tài sản thấp tầng (theo báo 17/12).\nVới anh chị, giai đoạn này nên giữ tiền mặt hay đổi sang tài sản thấp tầng?\n\n#batdongsan #bietthu #laisuat #nhadautu #doanhnhan"
+ "caption": "Lãi gửi tiết kiệm giảm dần, tiền lớn 10–50 tỷ nên phân bổ ra sao? 🏦\nLướt xem 3 góc nhìn tái cơ cấu tài sản thấp tầng (theo báo 17/12).\nVới anh chị, giai đoạn này nên giữ tiền mặt hay đổi sang tài sản thấp tầng?\n\n#batdongsan #bietthu #laisuat #nhadautu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720446837526743061",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
