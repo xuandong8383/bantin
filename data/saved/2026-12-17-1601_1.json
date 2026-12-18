@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797556708608,
+ "state": "xong",
+ "step": "",
+ "at": 1797556795118,
  "files": [
   "anh/2026-12-17-1601/tin-1-bds/slide-01-3c7a1a.jpg",
   "anh/2026-12-17-1601/tin-1-bds/slide-02-78f0ff.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-17-1601/tin-1-bds/caption.txt",
   "anh/2026-12-17-1601/tin-1-bds/nguon.txt"
  ],
- "caption": "Tuyến kết nối mới mở ra, tài sản thấp tầng ven biển đón dòng tiền thế nào? 🌊\nLướt xem 3 góc nhìn chọn tài sản từ đại dự án giao thông (theo báo 17/12).\nAnh chị chọn biệt thự đón đầu hạ tầng hay dự án đã hình thành tiện ích?\n\n#batdongsan #bietthu #halong #nhadautu #doanhnhan"
+ "caption": "Tuyến kết nối mới mở ra, tài sản thấp tầng ven biển đón dòng tiền thế nào? 🌊\nLướt xem 3 góc nhìn chọn tài sản từ đại dự án giao thông (theo báo 17/12).\nAnh chị chọn biệt thự đón đầu hạ tầng hay dự án đã hình thành tiện ích?\n\n#batdongsan #bietthu #halong #nhadautu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720447194796689426",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
