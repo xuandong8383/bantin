@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797556663327,
+ "state": "xong",
+ "step": "",
+ "at": 1797556790484,
  "files": [
   "anh/2026-12-17-0824/tin-3-phongthuy/slide-01-7043ea.jpg",
   "anh/2026-12-17-0824/tin-3-phongthuy/slide-02-679d0a.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-17-0824/tin-3-phongthuy/caption.txt",
   "anh/2026-12-17-0824/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Chọn thế đất biệt thự: Căn cuối đường cụt có thực sự đáng mua? 🏡\nLướt xem 4 yếu tố vi khí hậu gia chủ nên cân nhắc kỹ.\nNếu chọn biệt thự khu compound, anh chị ưu tiên lô góc thoáng hay lô góc cụt yên tĩnh?\n\n#phongthuy #phongthuybietthu #batdongsan #nhavuon #doanhnhan"
+ "caption": "Chọn thế đất biệt thự: Căn cuối đường cụt có thực sự đáng mua? 🏡\nLướt xem 4 yếu tố vi khí hậu gia chủ nên cân nhắc kỹ.\nNếu chọn biệt thự khu compound, anh chị ưu tiên lô góc thoáng hay lô góc cụt yên tĩnh?\n\n#phongthuy #phongthuybietthu #batdongsan #nhavuon #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720447159677552660",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
