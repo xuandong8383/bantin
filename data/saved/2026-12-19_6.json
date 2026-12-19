@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797650176659,
+ "state": "xong",
+ "step": "",
+ "at": 1797650263560,
  "files": [
   "anh/2026-12-19/tin-6-oto/slide-01-592bed.jpg",
   "anh/2026-12-19/tin-6-oto/slide-02-169edc.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-19/tin-6-oto/caption.txt",
   "anh/2026-12-19/tin-6-oto/nguon.txt"
  ],
- "caption": "Treo khí nén xe sang: sự êm ái tột cùng hay nỗi lo nằm xưởng? ☁️\nLướt xem 3 điều người trải nghiệm xe sang lâu năm đều thấm.\nAnh chị ưu tiên độ êm tuyệt đối hay sự thảnh thơi không lo nghĩ?\n\n#xesang #treokhinen #mercedes #doanhnhan"
+ "caption": "Treo khí nén xe sang: sự êm ái tột cùng hay nỗi lo nằm xưởng? ☁️\nLướt xem 3 điều người trải nghiệm xe sang lâu năm đều thấm.\nAnh chị ưu tiên độ êm tuyệt đối hay sự thảnh thơi không lo nghĩ?\n\n#xesang #treokhinen #mercedes #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720848492687738887",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
