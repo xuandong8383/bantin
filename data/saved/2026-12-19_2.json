@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797650177766,
+ "state": "xong",
+ "step": "",
+ "at": 1797650268684,
  "files": [
   "anh/2026-12-19/tin-2-bds/slide-01-cc0065.jpg",
   "anh/2026-12-19/tin-2-bds/slide-02-3cb523.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-19/tin-2-bds/caption.txt",
   "anh/2026-12-19/tin-2-bds/nguon.txt"
  ],
- "caption": "Cảng biển Quảng Ninh khởi động: bài toán nào cho biệt thự ven biển? ⚓\nLướt xem 3 nguyên tắc đón sóng hạ tầng của nhà đầu tư lớn (theo báo 18/12).\nKhi hạ tầng biển bứt phá, anh chị ưu tiên tích sản đô thị hay chọn kinh doanh dịch vụ?\n\n#batdongsan #halong #bietthu #quyhoach #nhadautu"
+ "caption": "Cảng biển Quảng Ninh khởi động: bài toán nào cho biệt thự ven biển? ⚓\nLướt xem 3 nguyên tắc đón sóng hạ tầng của nhà đầu tư lớn (theo báo 18/12).\nKhi hạ tầng biển bứt phá, anh chị ưu tiên tích sản đô thị hay chọn kinh doanh dịch vụ?\n\n#batdongsan #halong #bietthu #quyhoach #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720848394230695943",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
