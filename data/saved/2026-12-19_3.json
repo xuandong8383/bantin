@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797650143501,
+ "state": "xong",
+ "step": "",
+ "at": 1797650265642,
  "files": [
   "anh/2026-12-19/tin-3-phongthuy/slide-01-efe477.jpg",
   "anh/2026-12-19/tin-3-phongthuy/slide-02-f5cfaf.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-19/tin-3-phongthuy/caption.txt",
   "anh/2026-12-19/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: đặt thác nước sao cho êm tai, tụ khí? 🌿\nLướt xem 4 điểm cần tính trước khi xây thác nước sân vườn.\nTrong khu vườn nhà anh chị, tiểu cảnh nước nào tạo cảm giác bình yên nhất?\n\n#phongthuy #phongthuybietthu #nhavuon #kientruc #bietthu"
+ "caption": "Phong thuỷ biệt thự: đặt thác nước sao cho êm tai, tụ khí? 🌿\nLướt xem 4 điểm cần tính trước khi xây thác nước sân vườn.\nTrong khu vườn nhà anh chị, tiểu cảnh nước nào tạo cảm giác bình yên nhất?\n\n#phongthuy #phongthuybietthu #nhavuon #kientruc #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720848646027348020",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
