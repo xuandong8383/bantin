@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797650160099,
+ "state": "xong",
+ "step": "",
+ "at": 1797650266341,
  "files": [
   "anh/2026-12-19/tin-5-oto/slide-01-ec2272.jpg",
   "anh/2026-12-19/tin-5-oto/slide-02-ed828a.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-19/tin-5-oto/caption.txt",
   "anh/2026-12-19/tin-5-oto/nguon.txt"
  ],
- "caption": "Thiết kế xe sang: Đẳng cấp là phải nổi bật hay càng kín càng sâu? 🖤\nLướt xem 3 góc nhìn về gu chọn xe của giới thành đạt.\nAnh chị chọn xe bước xuống ai cũng nhìn, hay xe chỉ người trong giới nhận ra?\n\n#xesang #bmw7series #mercedessclass #doanhnhan"
+ "caption": "Thiết kế xe sang: Đẳng cấp là phải nổi bật hay càng kín càng sâu? 🖤\nLướt xem 3 góc nhìn về gu chọn xe của giới thành đạt.\nAnh chị chọn xe bước xuống ai cũng nhìn, hay xe chỉ người trong giới nhận ra?\n\n#xesang #bmw7series #mercedessclass #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7720848588967954439",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
