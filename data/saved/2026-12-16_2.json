@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797748849608,
+ "state": "xong",
+ "step": "",
+ "at": 1797748977698,
  "files": [
   "anh/2026-12-16/tin-2-bds/slide-01-9271cf.jpg",
   "anh/2026-12-16/tin-2-bds/slide-02-cacd2f.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-16/tin-2-bds/caption.txt",
   "anh/2026-12-16/tin-2-bds/nguon.txt"
  ],
- "caption": "Vân Đồn trước đề xuất đặc khu: người có 10–50 tỷ nên phân bổ ra sao? 🏛️\nLướt xem 3 điều người giữ tài sản cần cân nhắc (theo báo 15/12).\nVới tầm nhìn đến năm 2030, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?\n\n#batdongsan #vandon #quyhoach #bietthubien #nhadautu"
+ "caption": "Vân Đồn trước đề xuất đặc khu: người có 10–50 tỷ nên phân bổ ra sao? 🏛️\nLướt xem 3 điều người giữ tài sản cần cân nhắc (theo báo 15/12).\nVới tầm nhìn đến năm 2030, anh chị sẽ chọn trung tâm hiện hữu hay đón đầu quy hoạch?\n\n#batdongsan #vandon #quyhoach #bietthubien #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7721272557168691220",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
