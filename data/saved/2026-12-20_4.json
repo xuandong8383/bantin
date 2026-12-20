@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797748868634,
+ "state": "xong",
+ "step": "",
+ "at": 1797748979591,
  "files": [
   "anh/2026-12-20/tin-4-phongthuy/slide-01-a03172.jpg",
   "anh/2026-12-20/tin-4-phongthuy/slide-02-b993ce.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-20/tin-4-phongthuy/caption.txt",
   "anh/2026-12-20/tin-4-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ thông tầng biệt thự: Mở sao để tụ khí, ấm êm? 🏛️\nLướt xem 4 điểm cân nhắc từ bản vẽ khoảng thông tầng phòng khách.\nPhòng khách trần cao nhà anh chị tạo cảm giác khoáng đạt hay bị loãng không gian?\n\n#phongthuy #phongthuybietthu #kientruc #thietkenhadep #bietthu"
+ "caption": "Phong thuỷ thông tầng biệt thự: Mở sao để tụ khí, ấm êm? 🏛️\nLướt xem 4 điểm cân nhắc từ bản vẽ khoảng thông tầng phòng khách.\nPhòng khách trần cao nhà anh chị tạo cảm giác khoáng đạt hay bị loãng không gian?\n\n#phongthuy #phongthuybietthu #kientruc #thietkenhadep #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7721272490693003270",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
