@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797748912993,
+ "state": "xong",
+ "step": "",
+ "at": 1797748983726,
  "files": [
   "anh/2026-12-14-2354/tin-1-oto/slide-01-8efa9f.jpg",
   "anh/2026-12-14-2354/tin-1-oto/slide-02-c0f122.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-14-2354/tin-1-oto/caption.txt",
   "anh/2026-12-14-2354/tin-1-oto/nguon.txt"
  ],
- "caption": "Xăng, hybrid hay xe điện: Gu chọn SUV của người có điều kiện.\nLướt xem 3 điều tinh tế phía sau khối động cơ.\nAnh chị chọn động cơ xăng truyền thống hay xe điện cho chiếc SUV của mình?\n\n#xesang #porsche #doanhnhan #bietthu"
+ "caption": "Xăng, hybrid hay xe điện: Gu chọn SUV của người có điều kiện.\nLướt xem 3 điều tinh tế phía sau khối động cơ.\nAnh chị chọn động cơ xăng truyền thống hay xe điện cho chiếc SUV của mình?\n\n#xesang #porsche #doanhnhan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7721272545123010581",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
