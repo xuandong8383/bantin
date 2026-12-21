@@ -1,0 +1,50 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn",
+     "Hạ Long Xanh",
+     "Biệt thự, second home ven biển",
+     "Bất động sản hàng hiệu",
+     "Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)",
+     "Giữ tiền: vàng, đất hay gửi tiết kiệm",
+     "Thuế, pháp lý, thừa kế tài sản"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "phongthuy",
+    "n": 2,
+    "topics": [
+     "Phong thuỷ biệt thự, liền kề",
+     "Sân vườn, mặt nước, ánh sáng",
+     "Chọn thế đất, chọn căn",
+     "Lưu ý từ bản vẽ",
+     "Gia đạo, không gian sinh hoạt",
+     "Phòng làm việc, vượng khí làm ăn",
+     "Chuẩn bị năm Đinh Mùi 2027"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "So sánh tầm tiền & gu",
+     "Chi phí & trải nghiệm thực tế",
+     "Tâm lý & vị thế người giàu",
+     "Lối sống & không gian đỗ/sống",
+     "SUV gia đình, hàng ghế sau",
+     "Xe điện sang: đáng hay chưa"
+    ],
+    "keyword": ""
+   }
+  ]
+ },
+ "at": 1797869049399
+}
