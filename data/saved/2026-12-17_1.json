@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797869015533,
+ "state": "xong",
+ "step": "",
+ "at": 1797869138347,
  "files": [
   "anh/2026-12-17/tin-1-bds/slide-01-23ba10.jpg",
   "anh/2026-12-17/tin-1-bds/slide-02-cb3402.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-17/tin-1-bds/caption.txt",
   "anh/2026-12-17/tin-1-bds/nguon.txt"
  ],
- "caption": "Thanh khoản cuối năm và bài toán giữ tài sản thấp tầng của tiền lớn 🌊\nLướt xem 3 điều người cầm 10-50 tỷ cần lưu ý (theo báo 16/12).\nGiữa giữ tiền chờ đợi và gom tài sản thấp tầng, anh chị ưu tiên kịch bản nào hơn?\n\n#batdongsan #laisuat #bietthu #nhadautu"
+ "caption": "Thanh khoản cuối năm và bài toán giữ tài sản thấp tầng của tiền lớn 🌊\nLướt xem 3 điều người cầm 10-50 tỷ cần lưu ý (theo báo 16/12).\nGiữa giữ tiền chờ đợi và gom tài sản thấp tầng, anh chị ưu tiên kịch bản nào hơn?\n\n#batdongsan #laisuat #bietthu #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7721789053586163733",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
