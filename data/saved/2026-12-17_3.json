@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1797869024679,
+ "state": "xong",
+ "step": "",
+ "at": 1797869140567,
  "files": [
   "anh/2026-12-17/tin-3-phongthuy/slide-01-c1a05c.jpg",
   "anh/2026-12-17/tin-3-phongthuy/slide-02-0a7b3f.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-17/tin-3-phongthuy/caption.txt",
   "anh/2026-12-17/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: vách kính kịch trần nên lưu ý gì từ bản vẽ? 🌿\nLướt xem 4 điều giúp cân bằng giữa tầm nhìn và độ tụ khí.\nTrong ngôi nhà của mình, anh chị ưu tiên tầm nhìn mở hay sự kín đáo ấm cúng?\n\n#phongthuy #phongthuybietthu #kientruc #doanhnhan #bietthu"
+ "caption": "Phong thuỷ biệt thự: vách kính kịch trần nên lưu ý gì từ bản vẽ? 🌿\nLướt xem 4 điều giúp cân bằng giữa tầm nhìn và độ tụ khí.\nTrong ngôi nhà của mình, anh chị ưu tiên tầm nhìn mở hay sự kín đáo ấm cúng?\n\n#phongthuy #phongthuybietthu #kientruc #doanhnhan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7721789004907284488",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
