@@ -1,0 +1,456 @@
+{
+ "id": "2026-12-21",
+ "label": "Sáng 21/12",
+ "date": "21/12/2026",
+ "stories": [
+  {
+   "id": "lai-suat-cao-dong-tien-lon-di-ve-dau",
+   "channel": "bds",
+   "angle": "Dòng tiền & lãi suất",
+   "title": "Lãi suất vay neo cao: bài toán giữ tiền cho danh mục 20 tỷ",
+   "cta": "Với anh chị, chu kỳ lãi suất này là lúc phòng thủ hay gom tài sản giá trị?",
+   "caption": "Lãi suất neo cao, dòng tiền 20 tỷ nên phòng thủ hay gom biệt thự ven biển? 🏛️\nLướt xem 3 góc nhìn tái cơ cấu danh mục tài sản lớn (theo báo 20/12).\nVới anh chị, chu kỳ lãi suất này là lúc phòng thủ hay gom tài sản giá trị?",
+   "hashtags": [
+    "#batdongsan",
+    "#bietthu",
+    "#laisuat",
+    "#halong",
+    "#nhadautu"
+   ],
+   "sources": [
+    [
+     "CafeF 20/12/2026",
+     "https://cafef.vn/bat-dong-san-2027-lai-suat-cao-tiep-tuc-thu-thach-suc-mua-188261220154512981.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Dòng tiền & lãi suất",
+     "h": "Lãi suất neo cao: <em>tiền lớn</em> nên đi về đâu?",
+     "lead": "Góc nhìn cho nhà đầu tư đang nắm 10–50 tỷ tiền mặt.",
+     "v": "Lãi suất cho vay vẫn ở mức cao, người đang cầm vài chục tỷ tiền mặt nên cơ cấu danh mục ra sao? Lướt tiếp nhé.",
+     "anh": "Biệt thự ven biển lúc bình minh, ánh sáng tự nhiên dịu nhẹ",
+     "q": "luxury coastal villa sunrise",
+     "img": "img/2026-12-21__lai-suat-cao-dong-tien-lon-di-ve-dau-1.jpg",
+     "credit": "ShimaFM / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bedroom-luxury-modern-nature-10524001/"
+    },
+    {
+     "tag": "Rủi ro",
+     "h": "Áp lực thả nổi <em>thanh lọc</em> vốn ngắn hạn",
+     "big": "9,65%",
+     "bigl": "lãi suất vay bình quân",
+     "lead": "Khi lãi vay bình quân chạm 9,65%, tài sản dùng đòn bẩy lớn chịu sức ép nặng. Tồn kho đất nền tăng phản ánh sự rút lui của dòng vốn đầu cơ lướt sóng.",
+     "hook": "Cơ hội nằm ở đâu?",
+     "v": "Khi lãi suất cho vay bình quân lên tới chín phẩy sáu lăm phần trăm, những nhà đầu tư dùng đòn bẩy lớn sẽ buộc phải cơ cấu lại tài sản.",
+     "anh": "Khu đô thị thấp tầng quy hoạch đồng bộ ven biển",
+     "q": "modern coastal neighborhood aerial",
+     "img": "img/2026-12-21__lai-suat-cao-dong-tien-lon-di-ve-dau-2.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/house-architecture-front-yard-1836070/"
+    },
+    {
+     "tag": "Cơ hội",
+     "h": "Thời điểm <em>mặc cả</em> của dòng tiền mặt lớn",
+     "lead": "Tín dụng mua nhà tăng chậm buộc các bên phải điều chỉnh kỳ vọng. Người sẵn vốn lớn có vị thế vượt trội để chọn tài sản hoàn chỉnh hạ tầng với giá thực.",
+     "hook": "Cần chọn tiêu chí gì?",
+     "v": "Tín dụng tiêu dùng bất động sản tăng chậm mở ra lợi thế đàm phán rất lớn cho những nhà đầu tư đang nắm sẵn lượng tiền mặt dồi dào.",
+     "anh": "Biệt thự ven sông sang trọng với sân vườn rộng",
+     "q": "luxury riverside villa garden",
+     "img": "img/2026-12-21__lai-suat-cao-dong-tien-lon-di-ve-dau-3.jpg",
+     "credit": "dimitrisvetsikas1969 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Chọn <em>hạ tầng thật</em> thay vì kỳ vọng xa vời",
+     "lead": "Khi chi phí vốn neo cao, dòng tiền chỉ đổ về dự án gần hạ tầng hiện hữu, pháp lý chuẩn. Biệt thự đô thị biển ở được ngay luôn giữ vững giá trị.",
+     "hook": "Đâu là điểm mấu chốt?",
+     "v": "Khi chi phí sử dụng vốn còn cao, thị trường sẽ chỉ trả tiền cho những tài sản gần hạ tầng thật và có thể khai thác sử dụng ngay.",
+     "anh": "Cầu vượt cao tốc và tuyến giao thông ven vịnh biển",
+     "q": "coastal highway bridge aerial",
+     "img": "img/2026-12-21__lai-suat-cao-dong-tien-lon-di-ve-dau-4.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sea-water-bay-tree-plant-nature-2597552/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "<em>Thanh lọc</em> là lúc người kiên nhẫn tích sản",
+     "lead": "Với anh chị, chu kỳ lãi suất này là lúc phòng thủ hay gom tài sản giá trị?",
+     "v": "Giai đoạn thị trường thanh lọc luôn là lúc nhà đầu tư kiên nhẫn tìm thấy tài sản xứng đáng. Quan điểm của anh chị thế nào?",
+     "anh": "Biệt thự nghỉ dưỡng cao cấp nhìn ra vịnh biển",
+     "q": "luxury villa ocean view",
+     "img": "img/2026-12-21__lai-suat-cao-dong-tien-lon-di-ve-dau-5.jpg",
+     "credit": "jamicc / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/swimming-pool-outdoor-hotel-2386261/"
+    }
+   ]
+  },
+  {
+   "id": "san-trong-biet-thu-anh-sang-va-do-am",
+   "channel": "phongthuy",
+   "angle": "Sân vườn, mặt nước & ánh sáng",
+   "title": "Sân trong biệt thự: Bố trí để sáng nhà mà không tụ ẩm",
+   "cta": "Biệt thự của anh chị dành bao nhiêu diện tích cho khoảng thở xanh này?",
+   "caption": "Phong thuỷ biệt thự: bố trí sân trong để tụ khí mà không ẩm 🌿\nLướt xem 4 lưu ý thực tế để sân trong luôn thoáng mát và đón nắng lành.\nBiệt thự của anh chị dành bao nhiêu diện tích cho khoảng thở xanh này?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#sanvuon",
+    "#kientruc",
+    "#bietthu"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Sân vườn, mặt nước & ánh sáng",
+     "h": "Sân <em>trong biệt thự</em>: Giữ ánh sáng hay giữ ẩm ướt?",
+     "lead": "Khoảng thở đắt giá nếu bố trí đúng độ ẩm và hướng gió.",
+     "v": "Sân trong biệt thự là khoảng đệm đắt giá, nhưng làm sao để vừa sáng vừa không đọng ẩm? Lướt tiếp cùng Chuyện Phong Thuỷ nhé.",
+     "anh": "Sân trong biệt thự hiện đại lát đá tự nhiên có cây xanh và ánh nắng rọi từ trên cao",
+     "q": "luxury modern courtyard natural light",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-1.jpg",
+     "credit": "KAIRONVOSS / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/stone-decor-white-pool-design-4617376/"
+    },
+    {
+     "tag": "Độ dốc thoát",
+     "h": "Mặt sàn sân trong <em>cần dốc thoát nước</em> tuyệt đối",
+     "lead": "Sân trong nằm giữa nhà, nếu thoát nước chậm, hơi ẩm sẽ bốc ngược vào phòng khách và bếp. Đáy sân cần thấp hơn sàn nhà để ngăn ẩm thấp.",
+     "hook": "Chọn cây trồng thế nào?",
+     "v": "Đáy sân trong cần thấp hơn sàn nhà và thoát nước thật nhanh để hơi ẩm không bốc ngược vào phòng khách.",
+     "anh": "Rãnh thoát nước ngầm tinh tế quanh sàn sân trong biệt thự cao cấp",
+     "q": "modern courtyard drainage stone floor",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-2.jpg",
+     "credit": "2814052 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/simpolo-india-morbi-tiles-ceramics-2020169/"
+    },
+    {
+     "tag": "Cây bóng râm",
+     "h": "Ưu tiên <em>cây thân mảnh</em> tán thưa đón gió",
+     "lead": "Cây tán quá rậm che khuất ánh mặt trời khiến sân trong luôn ẩm mốc và thiếu dương khí. Cây thân thanh mảnh giúp lọc bụi, dẫn gió nhẹ xuống tầng trệt.",
+     "hook": "Nếu bố trí mặt nước?",
+     "v": "Nên chọn cây thân mảnh, tán thưa để gió và ánh nắng tự nhiên vẫn lọt xuống được tầng trệt.",
+     "anh": "Cây thân mảnh trồng giữa sân trong giếng trời biệt thự đón nắng mai",
+     "q": "slender tree courtyard skylight villa",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-3.jpg",
+     "credit": "digitalskennedy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/clearwater-villa-ocean-view-barbados-1549550/"
+    },
+    {
+     "tag": "Tiểu cảnh nước",
+     "h": "Dòng nước <em>luôn tuần hoàn</em> để khí lưu thông",
+     "lead": "Người xưa chuộng nước động vì nước tù sinh rêu mốc và côn trùng. Một vòi nước chảy nhẹ tạo ion âm, thanh lọc không khí, mang lại cảm giác thư thái.",
+     "hook": "Vật liệu ốp quanh sân?",
+     "v": "Mặt nước sân trong phải luôn luân chuyển để tránh rêu mốc và tạo độ ẩm dịu mát cho ngôi nhà.",
+     "anh": "Tiểu cảnh nước chảy tuần hoàn êm dịu giữa sân vườn giếng trời biệt thự",
+     "q": "minimalist water feature courtyard garden",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-4.jpg",
+     "credit": "Tama66 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/fountain-water-water-feature-wet-823726/"
+    },
+    {
+     "tag": "Vật liệu ốp",
+     "h": "Chọn <em>đá tự nhiên nhám</em> chống ẩm trơn trượt",
+     "lead": "Gạch bóng kính dễ gây lóa mắt và trơn trượt. Đá tự nhiên nhám hoặc sỏi cuội hút ẩm tốt, giảm bức xạ nhiệt, tạo cảm giác vững chãi.",
+     "hook": "Tóm lại điều gì nhất?",
+     "v": "Vật liệu nhám và sỏi cuội giúp giảm bức xạ nhiệt, giữ cho khoảng sân luôn khô ráo và an toàn.",
+     "anh": "Lối đi lát đá bazan nhám tự nhiên xen kẽ sỏi cuội trong sân trong",
+     "q": "natural stone floor modern courtyard",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-5.jpg",
+     "credit": "PIRO4D / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-terrace-garden-furniture-2165428/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Sân trong đẹp là <em>khoảng thở nhẹ nhàng</em> của ngôi nhà",
+     "lead": "Biệt thự của anh chị dành bao nhiêu diện tích cho khoảng thở xanh này?",
+     "v": "Sân trong đẹp là khoảng thở giúp ngôi nhà luôn mát mẻ và an yên. Anh chị chia sẻ góc nhìn nhé.",
+     "anh": "Không gian sân trong xanh mát nhìn từ phòng khách biệt thự sang trọng",
+     "q": "luxury villa courtyard view living room",
+     "img": "img/2026-12-21__san-trong-biet-thu-anh-sang-va-do-am-6.jpg",
+     "credit": "innokurnia / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-property-bedroom-house-4555824/"
+    }
+   ]
+  },
+  {
+   "id": "chon-can-lien-ke-day-giua-thoang-khi",
+   "channel": "phongthuy",
+   "angle": "Chọn thế đất & chọn căn",
+   "title": "Liền kề dãy giữa: Cách chọn căn để nhà luôn thoáng khí",
+   "cta": "Khi chọn liền kề, tiêu chí nào là ưu tiên số một của anh chị?",
+   "caption": "Phong thuỷ chọn căn: mua liền kề dãy giữa cần lưu ý điều gì? 🏡\nLướt xem 4 kinh nghiệm thực tế giúp căn nhà luôn thoáng sáng và yên tĩnh.\nKhi chọn liền kề, tiêu chí nào là ưu tiên số một của anh chị?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#lienke",
+    "#kientruc",
+    "#batdongsan"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Chọn thế đất & chọn căn",
+     "h": "Liền kề dãy giữa: <em>Chọn căn thế nào</em> để nhà luôn thoáng?",
+     "lead": "Cách chọn vị trí giữ gió mát và sự yên tĩnh lâu dài.",
+     "v": "Mua liền kề dãy giữa, làm sao để nhà luôn thoáng gió và giữ được vượng khí? Lướt tiếp cùng Chuyện Phong Thuỷ nhé.",
+     "anh": "Dãy nhà liền kề cao cấp đồng bộ với khoảng lùi xanh phía trước và vỉa hè rộng rãi",
+     "q": "luxury modern townhouse street exterior",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-1.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/real-estate-for-rent-rented-3297625/"
+    },
+    {
+     "tag": "Khoảng lùi sau",
+     "h": "Ưu tiên căn có <em>khoảng lùi sau rộng</em> để hút gió",
+     "lead": "Nhà liền kề bí nhất là phía sau. Căn có sân sau thoáng giúp đối lưu gió trước sau, đưa khí tươi luân chuyển tự nhiên suốt cả ngày.",
+     "hook": "Tầm nhìn phía trước?",
+     "v": "Khoảng lùi sân sau chính là lá phổi giúp căn liền kề đối lưu không khí xuyên suốt từ trước ra sau.",
+     "anh": "Khoảng sân sau xanh mát của căn nhà liền kề với cửa kính rộng mở",
+     "q": "townhouse backyard patio green garden",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-2.jpg",
+     "credit": "midascode / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/beautiful-home-garden-2826052/"
+    },
+    {
+     "tag": "Tầm nhìn trước",
+     "h": "Tránh <em>cột điện và bốt kỹ thuật</em> ngay chính diện",
+     "lead": "Trước cửa cần khoảng thoáng để tầm nhìn rộng mở. Tránh căn bị bốt điện hay hố ga án ngữ, vừa gây tiếng ồn, vừa cản trở dòng di chuyển.",
+     "hook": "Hướng gió mùa thì sao?",
+     "v": "Mặt tiền thoáng đãng không vướng hạ tầng kỹ thuật giúp tầm nhìn thoải mái và đi lại thuận tiện.",
+     "anh": "Mặt tiền căn liền kề thông thoáng hướng ra đường nội khu rợp bóng cây",
+     "q": "townhouse front entrance paved street trees",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/architecture-building-door-facade-1834813/"
+    },
+    {
+     "tag": "Hướng gió",
+     "h": "Chọn căn <em>đón gió mát trục Nam</em> hoặc Đông Nam",
+     "lead": "Dãy giữa không có mặt thoáng hai bên nên hướng đón gió quyết định vi khí hậu. Trục Nam đón gió mát mùa hè, giảm nhiệt tự nhiên và khô ráo.",
+     "hook": "Vị trí trong toàn dãy?",
+     "v": "Vì không có cửa sổ hông, việc chọn căn hướng Nam hay Đông Nam giúp căn nhà đón trọn gió lành.",
+     "anh": "Ban công căn liền kề ngập tràn ánh nắng sớm và làn gió tự nhiên",
+     "q": "townhouse balcony morning light breeze",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-4.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/balcony-woman-standing-sunshine-1834990/"
+    },
+    {
+     "tag": "Vị trí dãy",
+     "h": "Gần <em>khoảng ngắt dãy</em> để đi lại thuận tiện hơn",
+     "lead": "Dãy nhà quá dài dễ bị quẩn gió và ồn ào. Căn nằm gần khoảng ngắt dãy đón luồng khí tươi thông suốt và giúp di chuyển dễ dàng hơn.",
+     "hook": "Đúc kết kinh nghiệm",
+     "v": "Những căn nằm gần điểm ngắt dãy thường ít bị tù khí và việc đỗ xe, di chuyển cũng thuận tiện hơn.",
+     "anh": "Góc nhìn quy hoạch tổng thể khu liền kề với các khoảng mở thoáng giữa các dãy",
+     "q": "residential townhouse neighborhood master plan",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-5.jpg",
+     "credit": "padrinan / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/house-home-urban-street-city-2375119/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Căn nhà tốt là <em>nơi sống thoải mái</em> và an tâm",
+     "lead": "Khi chọn liền kề, tiêu chí nào là ưu tiên số một của anh chị?",
+     "v": "Chọn đúng căn là khởi đầu cho cuộc sống an tâm và thoải mái dài lâu. Anh chị thường ưu tiên điều gì nhất?",
+     "anh": "Căn liền kề ấm áp sáng đèn lúc chiều tà tạo cảm giác bình yên",
+     "q": "modern townhouse dusk warm lights peaceful",
+     "img": "img/2026-12-21__chon-can-lien-ke-day-giua-thoang-khi-6.jpg",
+     "credit": "voltamax / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/book-woman-hands-reflecting-bible-1421097/"
+    }
+   ]
+  },
+  {
+   "id": "bieu-tuong-hay-cong-nghe",
+   "channel": "oto",
+   "xe": [
+    "land rover defender"
+   ],
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Kiểu dáng Defender: Mua di sản hay mua công nghệ?",
+   "cta": "Anh chị chọn khí chất di sản hay sự thực dụng của công nghệ mới?",
+   "caption": "Dáng xe vuông vức: người mê di sản, kẻ chọn công nghệ mới 🚙\nLướt xem 3 điều tạo nên sự khác biệt giữa hai gu xe.\nAnh chị chọn khí chất di sản hay sự thực dụng của công nghệ mới?",
+   "hashtags": [
+    "#xesang",
+    "#landroverdefender",
+    "#suvcaocap",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Dân trí 20/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/byd-bi-kien-tai-australia-vi-mau-suv-co-thiet-ke-giong-land-rover-defender-20261219111945153.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Vóc dáng giống nhau, <em>gu chọn có giống</em>?",
+     "lead": "Hình khối có thể sao chép, nhưng vị thế thì không.",
+     "v": "Hai chiếc xe có thể mang cùng một phom dáng việt dã, nhưng người ngồi sau vô lăng lại đại diện cho hai gu hoàn toàn khác nhau.",
+     "anh": "Chiếc Land Rover Defender màu đen đỗ trước biệt thự hiện đại, ánh sáng ban ngày sang trọng",
+     "q": "luxury land rover defender car",
+     "tag": "Tầm tiền & gu",
+     "img": "img/2026-12-21__bieu-tuong-hay-cong-nghe-1.jpg",
+     "credit": "Three-shots / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-because-automobile-travel-2102367/"
+    },
+    {
+     "tag": "Khí chất",
+     "h": "Hình khối vuông vức và <em>vị thế di sản</em>",
+     "lead": "Defender hấp dẫn vì chất phong trần quý tộc tích lũy qua nhiều thập kỷ.",
+     "hook": "Thế còn lựa chọn mới?",
+     "v": "Người chọn Defender không mua một khối sắt vuông, họ mua một chất sống phong trần quý tộc mà thương hiệu đã tích lũy hàng thập kỷ.",
+     "anh": "Land Rover Defender chạy trên đường đèo vắng, góc chụp ngang tôn dáng xe khỏe khoắn",
+     "q": "land rover defender car mountain",
+     "img": "img/2026-12-21__bieu-tuong-hay-cong-nghe-2.jpg",
+     "credit": "MaxWdhs / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-automobile-usa-america-desert-2699538/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Trường phái <em>di sản</em> đối đầu <em>tiện nghi mới</em>",
+     "li": [
+      [
+       "Chất cổ điển:",
+       "tôn sùng câu chuyện lịch sử và độ nhận diện"
+      ],
+      [
+       "Chất thực dụng:",
+       "ưu tiên tiện nghi ngập tràn và bài toán chi phí"
+      ]
+     ],
+     "hook": "Người có gu nghĩ gì?",
+     "v": "Một bên trả tiền cho câu chuyện lịch sử và sự kiêu hãnh. Một bên chọn sự tối ưu của công nghệ hiện đại với chi phí hợp lý hơn.",
+     "anh": "Cận cảnh nội thất xe SUV bọc da cao cấp và màn hình điều khiển tinh tế",
+     "q": "luxury suv car interior leather",
+     "img": "img/2026-12-21__bieu-tuong-hay-cong-nghe-3.jpg",
+     "credit": "rojurnalist / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-the-panamera-4s-car-tsar-2222287/"
+    },
+    {
+     "tag": "Vị thế ngầm",
+     "h": "Sang trọng thật sự <em>không nằm ở vỏ ngoài</em>",
+     "lead": "Người am tường nhìn vào khí chất của chủ nhân, không chỉ nhìn dáng xe trên phố.",
+     "hook": "Vậy cốt lõi là gì?",
+     "v": "Vóc dáng có thể bắt chước qua thiết kế, nhưng sự tự tin và vị thế ngầm của chủ nhân thì không thể sao chép.",
+     "anh": "Một doanh nhân lịch lãm bước xuống từ SUV màu tối trước sảnh khách sạn năm sao",
+     "q": "businessman stepping out suv car",
+     "img": "img/2026-12-21__bieu-tuong-hay-cong-nghe-4.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-porsche-cayenne-car-suv-2923844/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Đẳng cấp là <em>câu chuyện</em>, không chỉ là công năng",
+     "lead": "Anh chị chọn khí chất di sản hay sự thực dụng của công nghệ mới?",
+     "v": "Đẳng cấp là câu chuyện của riêng mỗi người, không chỉ nằm ở công năng. Anh chị chọn khí chất di sản hay sự thực dụng của công nghệ mới?",
+     "anh": "Hai chiếc SUV hạng sang đỗ song song trong khuôn viên biệt thự xanh mát",
+     "q": "luxury suv car modern villa",
+     "img": "img/2026-12-21__bieu-tuong-hay-cong-nghe-5.jpg",
+     "credit": "Riedelmeier / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-vehicle-car-dare-automobile-1344713/"
+    }
+   ]
+  },
+  {
+   "id": "dinh-cao-xe-sang-an-tam",
+   "channel": "oto",
+   "xe": [
+    "mercedes s class",
+    "mercedes maybach"
+   ],
+   "angle": "Tâm lý & vị thế người giàu",
+   "title": "Đỉnh cao của xe sang: Vẻ hào nhoáng hay sự an tâm tuyệt đối?",
+   "cta": "Với anh chị, xe sang đáng tiền ở vẻ hào nhoáng hay ở cảm giác an tâm?",
+   "caption": "Chiếc xe sang tiền tỷ rốt cuộc phục vụ ánh nhìn của ai? 🖤\nLướt xem 3 điều người có vị thế quan tâm nhất khi chọn xe.\nVới anh chị, xe sang đáng tiền ở vẻ hào nhoáng hay ở cảm giác an tâm?",
+   "hashtags": [
+    "#xesang",
+    "#mercedes",
+    "#sclass",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VnExpress 19/12/2026",
+     "https://vnexpress.net/mercedes-s-680-guard-xe-sang-boc-thep-gia-gan-140-000-usd-5157562.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Đỉnh cao xe sang là <em>sự an tâm</em>?",
+     "lead": "Khi chiếc xe không còn mua để người khác nhìn.",
+     "v": "Đỉnh cao của xe sang rốt cuộc là sự phô trương hào nhoáng, hay là cảm giác an tâm tuyệt đối bên trong cabin?",
+     "anh": "Chiếc Mercedes S-Class sedan màu đen sang trọng đỗ tĩnh lặng trước sảnh tòa nhà văn phòng cao cấp.",
+     "q": "mercedes s class black car",
+     "tag": "Tâm lý & vị thế",
+     "img": "img/2026-12-21__dinh-cao-xe-sang-an-tam-1.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-benz-mercedes-rim-tyre-black-4048220/"
+    },
+    {
+     "tag": "Vỏ bọc",
+     "h": "Càng nhiều tài sản, <em>càng muốn vô hình</em>",
+     "lead": "Bên ngoài như mọi chiếc xe, bên trong là lớp khiên bảo vệ kiên cố.",
+     "hook": "Đánh đổi điều gì?",
+     "v": "Người càng có nhiều thứ để giữ gìn, họ lại càng chuộng một vẻ ngoài bình thường để đổi lấy sự an toàn tuyệt đối.",
+     "anh": "Cận cảnh cửa kính xe sedan hạng sang màu đen phản chiếu ánh đèn sảnh đón khách.",
+     "q": "black car tinted window",
+     "img": "img/2026-12-21__dinh-cao-xe-sang-an-tam-2.jpg",
+     "credit": "emkanicepic / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-mercedes-s-class-amg-3308549/"
+    },
+    {
+     "tag": "Sự đánh đổi",
+     "h": "Bỏ qua tốc độ để <em>giữ lấy bình yên</em>",
+     "li": [
+      [
+       "Xe thể hiện:",
+       "chạy thật nhanh, hút mọi ánh nhìn"
+      ],
+      [
+       "Xe bảo vệ:",
+       "đầm chắc, ưu tiên an toàn tuyệt đối"
+      ]
+     ],
+     "hook": "Người ngồi sau cần gì?",
+     "v": "Họ sẵn sàng từ bỏ những pha tăng tốc dính lưng, chỉ cần sự vững chãi che chở cho cả gia đình.",
+     "anh": "Tài xế chuyên nghiệp trong trang phục chỉn chu mở cửa sau cho chủ nhân chiếc sedan đen.",
+     "q": "chauffeur opening car door",
+     "img": "img/2026-12-21__dinh-cao-xe-sang-an-tam-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+    },
+    {
+     "tag": "Hàng ghế sau",
+     "h": "Nơi đưa ra <em>những quyết định lớn</em>",
+     "lead": "Không gian tĩnh lặng tuyệt đối để nghỉ ngơi giữa các lịch trình dày đặc.",
+     "hook": "Định nghĩa về sang?",
+     "v": "Giá trị lớn nhất của khoang sau không nằm ở da đắt tiền, mà là sự yên tĩnh tuyệt đối để tái tạo năng lượng.",
+     "anh": "Nội thất hàng ghế sau bọc da cao cấp với bệ tỳ tay trung tâm và màn hình tiện ích.",
+     "q": "luxury car rear seat",
+     "img": "img/2026-12-21__dinh-cao-xe-sang-an-tam-4.jpg",
+     "credit": "Selami_Ersoy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Sang trọng thật sự là <em>bảo vệ người thân</em>",
+     "lead": "Với anh chị, xe sang đáng tiền ở vẻ hào nhoáng hay ở cảm giác an tâm?",
+     "v": "Chiếc xe đáng giá nhất là chiếc xe đem lại bình yên cho gia đình. Với anh chị, xe sang đáng tiền ở vẻ ngoài hay ở sự an tâm?",
+     "anh": "Doanh nhân thành đạt ngồi thư thái ở hàng ghế sau nhìn qua cửa kính xe trong chuyến đi.",
+     "q": "businessman in car seat",
+     "img": "img/2026-12-21__dinh-cao-xe-sang-an-tam-5.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-automotive-benz-car-2178289/"
+    }
+   ]
+  }
+ ]
+}
