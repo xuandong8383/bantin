@@ -6,7 +6,7 @@
   python3 -I anh.py apply <stories.json> <batchId> <thư_mục_ảnh_đã_stage>
       -> nén ảnh vào img/<batchId>__<id>-<k>.jpg (rộng ≤1280), ghi img/credit/imgsrc vào stories.json
 """
-import json, os, re, sys
+import json, os, re, sys, time
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # gốc kho bantin (img/ nằm ở đó)
 def name(b, st, k): return f"{b}__{st['id']}-{k}"
 KEYF = os.path.expanduser("~/.config/bantin/pixabay-key")
@@ -128,15 +128,22 @@ def pixabay(data, b, only=None):
         if h: used.add(h["id"]); picks.append((st, k, s, h))
     def get(p):
         st, k, s, h = p; n = name(b, st, k)
-        with urllib.request.urlopen(urllib.request.Request(h["largeImageURL"], headers=UA), timeout=90) as r: im = Image.open(io.BytesIO(r.read())).convert("RGB")
+        for lan in range(4):  # 23/12: Pixabay hay từ chối khi tải dồn dập -> chờ rồi tải lại
+            try:
+                with urllib.request.urlopen(urllib.request.Request(h["largeImageURL"], headers=UA), timeout=60) as r: im = Image.open(io.BytesIO(r.read())).convert("RGB")
+                break
+            except Exception as e:
+                print("tải ảnh lỗi", n, getattr(e, "code", type(e).__name__), "lần", lan + 1)
+                if lan == 3: raise
+                time.sleep(4 * 2 ** lan)
         if im.width > 1280: im = im.resize((1280, round(im.height * 1280 / im.width)), Image.LANCZOS)
         im.save(os.path.join(BASE, "img", n + ".jpg"), "JPEG", quality=85, optimize=True)
         s["img"] = f"img/{n}.jpg"; s["credit"] = f"{h.get('user','')} / Pixabay"; s["imgsrc"] = h.get("pageURL", "")
     def safe(p):
         try: get(p)
         except Exception as e: print("tải lỗi", name(b, p[0], p[1]), type(e).__name__)
-    with ThreadPoolExecutor(8) as ex: list(ex.map(safe, picks))
-    print(f"ảnh Pixabay: {len(picks)}/{len(jobs)}")
+    with ThreadPoolExecutor(3) as ex: list(ex.map(safe, picks))
+    print(f"ảnh Pixabay: {sum(bool(s.get('img')) for _, _, s in jobs)}/{len(jobs)}")
 
 def main():
     mode, src, b = sys.argv[1], sys.argv[2], sys.argv[3]

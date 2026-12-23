@@ -11,7 +11,11 @@ import kho
 VN = timezone(timedelta(hours=7))
 NOW = datetime.now(VN)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"] if m]  # 14/12: 2.5/2.0-flash Google đã tắt
+# Mỗi mẫu Gemini có hạn mức miễn phí RIÊNG theo ngày (23/12: bản flash mới nhất chỉ 20 lượt/ngày), nên xếp nhiều mẫu, hay nhất trước.
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash",
+                      "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if m]
+HAN_CHOT = time.time() + 17 * 60  # quá mốc này thôi gọi Gemini, để kịp lưu trước khi GitHub ngắt (quet.yml: 25 phút)
+HET = set()  # mẫu đã hết lượt trong ngày hoặc không còn: bỏ qua luôn, không chờ
 
 FEEDS = {
     "bds": ["https://vnexpress.net/rss/bat-dong-san.rss", "https://dantri.com.vn/rss/bat-dong-san.rss", "https://cafef.vn/bat-dong-san.rss",
@@ -265,24 +269,38 @@ def gemini(prompt, js=True):
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.7}}
     if js:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    last = ""
-    for m in MODELS:
-        for lan in range(4):
+    last = "các mẫu đều hết lượt miễn phí hôm nay (có lại lúc 15h)"
+    for vong in range(3):
+        for m in [m for m in MODELS if m not in HET]:
+            con = HAN_CHOT - time.time()
+            if con < 10:
+                raise SystemExit("Gemini chậm quá, dừng để kịp lưu các bài đã xong")
             r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key}, method="POST")
+            t0 = time.time()
             try:
-                d = json.load(urllib.request.urlopen(r, timeout=180))
+                d = json.load(urllib.request.urlopen(r, timeout=min(120, con)))
                 t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
-                return json.loads(re.sub(r"^```(json)?|```$", "", t.strip(), flags=re.M)) if js else t
+                kq = json.loads(re.sub(r"^```(json)?|```$", "", t.strip(), flags=re.M)) if js else t
+                print(f"Gemini: {m} xong {time.time() - t0:.0f}s")
+                return kq
             except urllib.error.HTTPError as e:
-                last = f"{m} HTTP {e.code} {e.read()[:200]!r}"
-                if e.code == 429 or e.code >= 500:
-                    time.sleep(20 + 20 * lan); continue
-                break  # 404 = model không có -> thử model sau
+                loi = e.read().decode("utf-8", "ignore")
+                if e.code in (400, 401, 403) and "API key" in loi:
+                    raise SystemExit("Khoá Gemini sai hoặc hết hạn")
+                het = e.code == 429 and re.search(r"per ?day", loi, re.I)
+                if het or e.code in (400, 403, 404):
+                    HET.add(m)
+                last = "hết lượt miễn phí hôm nay (có lại lúc 15h)" if het else "đang quá tải, thử lại sau"
+                print(f"Gemini: {m} HTTP {e.code}{' hết lượt ngày' if het else ''}")
             except Exception as e:
-                last = f"{m} {type(e).__name__} {e}"; time.sleep(5)
-        print("Gemini:", last)
-    raise SystemExit("Gemini lỗi: " + last)
+                last = "đang quá tải, thử lại sau"
+                print(f"Gemini: {m} {type(e).__name__} {time.time() - t0:.0f}s")
+        if all(m in HET for m in MODELS):
+            break
+        if vong < 2:
+            time.sleep(max(0, min(15 + 15 * vong, HAN_CHOT - time.time())))
+    raise SystemExit("Gemini " + last)
 
 
 def da_dung():
@@ -461,6 +479,29 @@ def main():
     mau = json.load(open(kho.p("src", "mau.json"), encoding="utf-8"))
     links, titles = da_dung()
     stories, ghichu = [], []
+    ids, da_luu = set(), 0
+
+    def luu():
+        """Tìm ảnh và đẩy lên ngay các bài vừa xong. Gọi sau từng kênh: kênh sau có hỏng thì kênh trước vẫn còn."""
+        nonlocal da_luu
+        moi = stories[da_luu:]
+        if not moi:
+            return
+        for st in moi:
+            while st["id"] in ids:
+                st["id"] += "-2"
+            ids.add(st["id"])
+        if os.environ.get("PIXABAY_KEY"):
+            import anh
+            try:
+                anh.pixabay({"stories": moi}, bid)
+            except Exception as e:
+                ghichu.append(f"Ảnh: lỗi {type(e).__name__}")
+        label = ("Sáng " if sang else "Quét tay " + NOW.strftime("%H:%M ")) + NOW.strftime("%d/%m")
+        kho.wj(kho.p("data", "batches", bid + ".json"), {"id": bid, "label": label, "date": NOW.strftime("%d/%m/%Y"), "stories": stories})
+        kho.day(f"Quét {bid}: {len(stories)} bài", ["data", "img"])
+        da_luu = len(stories)
+
     for c in cfg["channels"]:
         ch, n = c["id"], max(1, min(3, int(c.get("n", 2))))
         topics, kw = c.get("topics", []), c.get("keyword", "")
@@ -528,23 +569,10 @@ Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản ch
             ghichu.append(f"{kho.KENH.get(ch, ch)}: {e}")
         except Exception as e:
             ghichu.append(f"{kho.KENH.get(ch, ch)}: lỗi {type(e).__name__}")
-    ids = set()
-    for st in stories:
-        while st["id"] in ids:
-            st["id"] += "-2"
-        ids.add(st["id"])
-    if stories and os.environ.get("PIXABAY_KEY"):
-        import anh
-        data = {"stories": stories}
-        try:
-            anh.pixabay(data, bid)
-        except Exception as e:
-            ghichu.append(f"Ảnh: lỗi {type(e).__name__}")
-    if stories:
-        label = ("Sáng " if sang else "Quét tay " + NOW.strftime("%H:%M ")) + NOW.strftime("%d/%m")
-        kho.wj(kho.p("data", "batches", bid + ".json"), {"id": bid, "label": label, "date": NOW.strftime("%d/%m/%Y"), "stories": stories})
+        finally:  # chạy cả khi "continue" ở trên
+            luu()
     tt("xong" if stories else "loi", batch=bid if stories else "", n=len(stories), note="; ".join(ghichu))
-    kho.day(f"Quét {bid}: {len(stories)} bài", ["data", "img"])
+    kho.day(f"Quét {bid}: xong {len(stories)} bài", ["data", "img"])
     print(len(stories), "bài;", "; ".join(ghichu))
 
 
