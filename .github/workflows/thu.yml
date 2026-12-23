@@ -1,0 +1,11 @@
+name: Thu Gemini
+on: {push: {branches: [claude/project-thread-i43p0r]}}
+permissions: {contents: read}
+jobs:
+  thu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GEMINI_KEY: "${{ secrets.GEMINI_KEY }}"}
+        run: python -u src/thu.py
