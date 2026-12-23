@@ -1,0 +1,35 @@
+{
+ "state": "dang",
+ "cfg": {
+  "channels": [
+   {
+    "id": "bds",
+    "n": 2,
+    "topics": [
+     "Vinhomes Global Gate Hạ Long",
+     "Lãi suất, dòng tiền lớn"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "phongthuy",
+    "n": 2,
+    "topics": [
+     "Phong thuỷ biệt thự, liền kề",
+     "Sân vườn, mặt nước, ánh sáng"
+    ],
+    "keyword": ""
+   },
+   {
+    "id": "oto",
+    "n": 2,
+    "topics": [
+     "So sánh tầm tiền & gu",
+     "Chi phí & trải nghiệm thực tế"
+    ],
+    "keyword": ""
+   }
+  ]
+ },
+ "at": 1798006107857
+}
