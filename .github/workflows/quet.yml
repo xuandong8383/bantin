@@ -22,4 +22,4 @@ jobs:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           CFG: ${{ inputs.cfg }}
           RID: ${{ inputs.rid }}
-        run: python src/quet.py "$CFG" "$RID"
+        run: python -u src/quet.py "$CFG" "$RID"

@@ -27,7 +27,9 @@ async function load(){if(loading)return;loading=true;try{
  all();renderReqs();renderCai();
 }catch(e){if(e.status===403||e.status===429)toast("GitHub đang giới hạn lượt xem, anh nhập khoá ở tab Cài đặt để xem nhanh hơn");else if(e.status===401){toast("Khoá GitHub sai hoặc hết hạn");}}
 loading=false}
-const busy=()=>Object.keys(pend).length||Object.values(saved).some(s=>s.state==="dang")||reqs.some(r=>r.state==="dang"||r.state==="cho");
+// GitHub ngắt lượt quét sau 25 phút: quá 30 phút mà chưa báo xong là đã dừng
+const ketReq=r=>(r.state==="dang"||r.state==="cho")&&Date.now()-(r.at||0)>18e5;
+const busy=()=>Object.keys(pend).length||Object.values(saved).some(s=>s.state==="dang")||reqs.some(r=>(r.state==="dang"||r.state==="cho")&&!ketReq(r));
 (function tick(){if(!document.hidden)load();setTimeout(tick,busy()?12000:(PAT?45000:150000))})();
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
 
@@ -54,7 +56,7 @@ $("startScan").onclick=async()=>{const rid="r"+Date.now(),pl=payload();$("startS
  try{await run("quet.yml",{cfg:JSON.stringify(pl),rid});reqs.unshift({id:rid,state:"cho",cfg:pl,at:Date.now()});renderReqs();toast("Đã bắt đầu quét, khoảng 3–6 phút có bài ở tab Chờ duyệt")}
  catch(e){if(e.message!=="nopat")toast("Chưa gửi được lệnh quét, anh thử lại")}sum()};
 $("saveDef").onclick=async()=>{try{if(!PAT)throw new Error("nopat");await putFile("data/settings.json",payload(),"Lưu mặc định 8h sáng");toast("Đã lưu làm mặc định cho 8h sáng")}catch(e){toast(e.message==="nopat"?"Anh nhập khoá GitHub ở tab Cài đặt trước nhé":"Lưu chưa được")}};
-function renderReqs(){$("reqs").innerHTML=reqs.slice(0,5).map(r=>{const s=r.state==="xong"?["p-ok",`Xong ${r.n||""} bài, xem tab Chờ duyệt`]:r.state==="loi"?["p-red","Không có bài: "+(r.note||"lỗi")]:r.state==="dang"?["p-wait","Đang quét và viết bài"]:["p-wait","Đã gửi lệnh, sắp chạy"];
+function renderReqs(){$("reqs").innerHTML=reqs.slice(0,5).map(r=>{const s=r.state==="xong"?["p-ok",`Xong ${r.n||""} bài, xem tab Chờ duyệt`]:r.state==="loi"?["p-red","Không có bài: "+(r.note||"lỗi")]:ketReq(r)?["p-red","Lượt này bị ngắt, anh bấm quét lại"]:r.state==="dang"?["p-wait","Đang quét và viết bài"]:["p-wait","Đã gửi lệnh, sắp chạy"];
  const ch=((r.cfg||{}).channels||[]).map(c=>`${CHN[c.id]||""} (${c.n||""})`).join(", ")||"Lượt quét";
  return `<div class="req"><span>${esc(ch)} · ${new Date(r.at||Date.now()).toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"})}</span><span class="pill ${s[0]}">${esc(s[1])}${r.state==="xong"&&r.note?" · "+esc(r.note):""}</span></div>`}).join("")}
 // ---- Chờ duyệt

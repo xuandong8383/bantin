@@ -4,8 +4,9 @@ permissions: {contents: read}
 jobs:
   thu:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v4
-      - env: {GEMINI_KEY: "${{ secrets.GEMINI_KEY }}"}
+      - run: pip install -q pillow
+      - env: {GEMINI_KEY: "${{ secrets.GEMINI_KEY }}", PIXABAY_KEY: "${{ secrets.PIXABAY_KEY }}"}
         run: python -u src/thu.py
