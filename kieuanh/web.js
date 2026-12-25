@@ -7,7 +7,7 @@ function normalize(s) {
 const SIZE_WORDS = new Set(['s', 'sz', 'size', 'sai', 'si', 'co']);
 // Không có danh sách mẫu thì mọi mã dạng chữ + số (V01, k3, A12) chị đọc trên live đều được nhận.
 // Các chữ dưới đây hay đứng trước số nhưng không phải mã mẫu.
-const NOT_CODE = new Set([...SIZE_WORDS, 'be', 'bo', 'x', 'sl', 'so', 'sdt', 'dt', 'kg', 'cm', 'tuoi', 'th', 'thang', 'lay', 'chot', 'dat', 'mua', 'cho', 'ib', 'ok', 'e', 'c', 'a', 'em', 'chi', 'anh', 'con', 'mau', 'ma', 'tr', 'ng', 'gia', 'bn', 'ngay', 'luc', 'xl', 'xs', 'xxl', 'lan', 'cai', 'chiec', 'set', 'sp', 'nam', 'nu', 'top', 'mx', 'dc', 'nha', 'nhe', 'voi', 'va', 'ship', 'tang', 'so', 'stk']);
+const NOT_CODE = new Set([...SIZE_WORDS, 'ck', 'coc', 'bank', 'be', 'bo', 'x', 'sl', 'so', 'sdt', 'dt', 'kg', 'cm', 'tuoi', 'th', 'thang', 'lay', 'chot', 'dat', 'mua', 'cho', 'ib', 'ok', 'e', 'c', 'a', 'em', 'chi', 'anh', 'con', 'mau', 'ma', 'tr', 'ng', 'gia', 'bn', 'ngay', 'luc', 'xl', 'xs', 'xxl', 'lan', 'cai', 'chiec', 'set', 'sp', 'nam', 'nu', 'top', 'mx', 'dc', 'nha', 'nhe', 'voi', 'va', 'ship', 'tang', 'so', 'stk']);
 for (const c of ['ngo', 'ngach', 'hem', 'kiet', 'ql', 'tl', 'dt', 'quan', 'phuong', 'khu', 'toa', 'thon', 'xom', 'ap', 'doi', 'km', 'block', 'phong']) NOT_CODE.add(c); // chữ hay gặp trong địa chỉ
 for (const c of ['hong', 'trang', 'den', 'do', 'vang', 'xanh', 'mint', 'kem', 'nau', 'xam', 'ghi', 'tim', 'cam', 'ruoc', 'reu', 'hoa', 'ke', 'than', 'duong', 'la', 'ngoc', 'size', 'mau', 'pastel', 'caro']) NOT_CODE.add(c);
 const KID_SIZE = n => n >= 50 && n <= 170;
@@ -37,6 +37,8 @@ function parseComment(text, products, settings = {}) {
     if (p) { out.product = p.code; codeSpan = m[0]; break; }
   }
   if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:ma|mau)\s*(?:so\s*)?(\d{1,3})(?![0-9])|(^|[^a-z0-9])so\s+(\d{1,2})(?![0-9])/); if (m) { out.product = '#' + Number(m[2] || m[4]); out.freeCode = true; codeSpan = m[0]; } }
+  // "sp 5", "set 3", "15 sz 100", "7 size 130": số đứng một mình trước size cũng là mã chị đọc
+  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:sp|set|kieu)\s*(?:so\s*)?(\d{1,2})(?![0-9])/) || rest.match(/(^)\s*(\d{1,2})(?=\s*(?:size|sz)\s*\d)/) || rest.match(/(^|[^a-z0-9])([1-4]\d)(?=\s*(?:size|sz)\s*\d)/); if (m) { out.product = '#' + Number(m[2]); out.freeCode = true; codeSpan = m[0]; } }
   if (!out.product) for (const m of rest.matchAll(/(^|[^a-z0-9])([a-z]{1,3})\s?(\d{1,3})(?![0-9])/g)) {
     if (NOT_CODE.has(m[2]) && !(['a', 'c', 'e', 'em', 'chi'].includes(m[2]) && /[a-z]\d/.test(m[0]))) continue;
     out.product = fmtCode(m[2], m[3]); out.freeCode = true; codeSpan = m[0]; break;
@@ -54,7 +56,7 @@ function parseComment(text, products, settings = {}) {
   const sm = rest.match(/(?:size|sai|sz|si|s|co)\s*[:.]?\s*(\d{2,3}|xs|s|m|l|xl|xxl)(?![0-9a-z])/);
   if (sm && (allSizes.size === 0 || allSizes.has(sm[1]))) out.size = sm[1].toUpperCase();
   else {
-    for (const m of rest.matchAll(/(?<![0-9])(\d{2,3})(?![0-9])/g)) if (allSizes.size ? allSizes.has(m[1]) : KID_SIZE(Number(m[1]))) { out.size = m[1]; break; }
+    for (const m of rest.matchAll(/(?<![0-9.,])(\d{2,3})(?![0-9]|k(?![a-z])|\s?(?:kg|nghin|ngan|tuoi|thang|phut|vnd|tr)(?![a-z])|[.,]\d)/g)) if (allSizes.size ? allSizes.has(m[1]) : KID_SIZE(Number(m[1]))) { out.size = m[1]; break; }
     if (!out.size) { const lm = rest.match(/(?:^|\s)(xs|xl|xxl|m|l)(?:\s|$)/); if (lm && allSizes.has(lm[1])) out.size = lm[1].toUpperCase(); }
   }
 
@@ -75,9 +77,35 @@ function parseComment(text, products, settings = {}) {
   out.keyword = kws.some(k => new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z]|$)').test(n));
   const priceAsk = /(^|[^a-z])(gia|bao nhieu|bn)([^a-z]|$)/.test(n);
   const question = priceAsk || (/\?|(^|[^a-z0-9])(ko|khong|k|hok|nao a)([^a-z0-9]|$)/.test(n) && !out.keyword);
-  out.isOrder = !!out.product && !question && (out.keyword || !!out.size || !!out.phone);
-  if (out.isOrder) { if (prod && prod.sizes.length && !out.size) out.missing.push('size'); if (prod && prod.colors.length > 1 && !out.color) out.missing.push('màu'); }
+  // "hủy V01", "k lấy V01 nữa": không lên đơn, để chị xem
+  out.cancel = /(^|[^a-z])(huy|xa don|xa hang)([^a-z]|$)|(^|[^a-z0-9])(k|ko|khong|hok|hong)\s+(lay|chot|mua|dat)([^a-z]|$)/.test(accented ? n.replace(/(^|[^a-z])hong(?=[^a-z]|$)/g, '$1') : n);
+  const strong = /(^|[^a-z])(chot|lay|dat|mua)([^a-z]|$)/.test(n);
+  // "chốt size 100" lúc chị đang giới thiệu một mẫu: vẫn lên thẻ, ghi rõ là chưa biết mẫu
+  const vague = !out.product && strong && !!out.size && !question && !/\?|(^|[^a-z0-9])(nao|sao|the nao|may|con|k|ko|khong|hok)([^a-z0-9]|$)/.test(n);
+  if (vague) out.missing.push('mẫu');
+  out.want = strong && !question;
+  out.isOrder = !out.cancel && (vague || !!out.product && !question && (out.keyword || !!out.size || !!out.phone));
+  if (out.isOrder && out.product) { if (prod && prod.sizes.length && !out.size) out.missing.push('size'); if (prod && prod.colors.length > 1 && !out.color) out.missing.push('màu'); }
   out.question = question;
+  return out;
+}
+
+// Tách một tin nhắn thành từng món: "K03 size 90, B02 size 80", "V01 V02 size 100", "V01 90 và 100"
+function parseItems(text, products, settings = {}) {
+  const src = String(text || '').normalize('NFC').replace(/(?:\+?84|0)(?:[\s.\-]?\d){9}/g, ' ');
+  const out = [];
+  const CODE = /(?<![\p{L}\d])(?:(?:mã|mẫu|ma|mau)\s*(?:số\s*|so\s*)?\d{1,3}|\p{L}{1,3}\d{1,3})(?!\d)/giu;
+  for (const piece of src.split(/\n|,|;|\+|(?<=\s)(?:và|va|với|voi)(?=\s)/i)) {
+    const cuts = [...piece.matchAll(CODE)].filter(m => parseComment(m[0], products, settings).product).map(m => m.index);
+    const parts = cuts.length < 2 ? [piece] : cuts.map((c, i) => (i ? '' : piece.slice(0, c)) + piece.slice(c, cuts[i + 1]));
+    for (const t of parts) {
+      const x = parseComment(t, products, settings), last = out[out.length - 1];
+      if (x.product) out.push({ product: x.product, size: x.size, color: x.color, qty: x.qty || 1 });
+      else if (last && x.size && /^\s*(?:size|sz|s)?\s*\d{2,3}\s*(?:cm)?\s*(?:nha|nhé|nhe|ạ|a)?\s*$/i.test(t)) { if (last.size) out.push({ ...last, size: x.size }); else last.size = x.size; }
+    }
+  }
+  const sz = [...new Set(out.map(x => x.size).filter(Boolean))];
+  if (sz.length === 1) out.forEach(x => { if (!x.size) x.size = sz[0]; });
   return out;
 }
 
@@ -217,7 +245,7 @@ window.WEB = (() => {
     for (const r of back) { ver.delete(keyOf(r.kind, r.id)); apply({ ...r, updated_at: 'may-nay' }, true); const o = r.kind === 'order' ? db.orders.find(x => x.code === r.id) : r.kind === 'customer' ? db.customers[r.id] : r.kind === 'setting' ? db.settings : r.kind === 'product' ? { list: db.products } : r.kind === 'cmt' ? r.data : null; if (o) touch(r.kind, r.id, o); }
     lastPull = Date.now();
     // Lỡ tải lại trang giữa buổi live: tự đọc tiếp, không bắt chị bấm lại
-    if (meta.reader === ME && meta.lastLive && Date.now() - meta.lastLive.at < 10 * 60000) later(() => { if (!wantConnected && live.mode !== 'sim') connect().catch(e => console.error(e)); }, 300);
+    if (meta.reader === ME && (meta.status === 'waiting' || meta.lastLive && Date.now() - meta.lastLive.at < 10 * 60000)) later(() => { if (!wantConnected && live.mode !== 'sim') connect().catch(e => console.error(e)); }, 300);
   }
   async function pull() {
     if (pulling || !mark || !ses) return; pulling = true; lastPull = Date.now();
@@ -266,7 +294,7 @@ window.WEB = (() => {
   }
   function parseMany(text) {
     const all = parseComment(text, db.products, db.settings);
-    const items = String(text).split(/\n|,|;|\+|\bvà\b|\bva\b|\bvoi\b|\bvới\b/i).map(t => parseComment(t, db.products, db.settings)).filter(x => x.product).map(x => ({ product: x.product, size: x.size, color: x.color, qty: x.qty || 1 }));
+    const items = parseItems(text, db.products, db.settings);
     return { phone: all.phone, items };
   }
   function createOrder(c, p, comment, manual = false, msgId = '') {
@@ -291,8 +319,8 @@ window.WEB = (() => {
     const item = { id: msgId || ME + Date.now() + Math.random().toString(36).slice(2, 6), uniqueId: c.uniqueId, nickname: c.nickname, comment, time: Date.now(), parsed, orderCode: null, live: liveId };
     if (parsed.isOrder) {
       // Một comment chốt nhiều mẫu ("lấy K03 size 90, B02 size 80") thì lên đủ từng món, chung một thẻ khách
-      let its = parseMany(comment).items; const sz = [...new Set(its.map(x => x.size).filter(Boolean))];
-      if (new Set(its.map(x => x.product + x.size)).size < 2) its = [parsed]; else its = its.map(x => ({ ...x, phone: parsed.phone, size: x.size || (sz.length === 1 ? sz[0] : '') })).map(x => ({ ...x, missing: x.size ? [] : ['size'] }));
+      let its = parseItems(comment, db.products, db.settings);
+      its = its.length > 1 ? its.map(x => ({ ...x, phone: parsed.phone, missing: x.size ? [] : ['size'] })) : [parsed];
       const made = its.map(x => createOrder(c, x, comment, false, msgId || '')), o = made.find(Boolean); item.orderCode = o ? o.code : 'dup';
       if (o && simOn() && o.payCode === o.code && Math.random() < .67) later(() => simOn() && live.status === 'live' && markPaid(o.payCode), 8000 + Math.random() * 12000);
     }
@@ -308,7 +336,7 @@ window.WEB = (() => {
   }
 
   // ---------- Đọc live ----------
-  let ws = null, wantConnected = false, everLive = false, tries = 0, retryJob = null, waitJob = null, gen = 0, lastBeat = 0;
+  let ws = null, waited = 0, wantConnected = false, everLive = false, tries = 0, retryJob = null, waitJob = null, gen = 0, lastBeat = 0;
   const cleanName = s => String(s || '').trim().replace(/^https?:\/\/(www\.)?tiktok\.com\//i, '').replace(/[/?].*$/, '').replace(/^@/, '').trim();
   function clearSim() {
     if (!simOn()) return; cancel(simJob); simJob = null;
@@ -327,7 +355,7 @@ window.WEB = (() => {
     if (name !== db.settings.username) { db.settings.username = name; touch('setting', 'main', db.settings); }
     const L = meta.lastLive;
     if (liveId && L && L.username === name && Date.now() - L.at < 90 * 60000) { live.mode = 'tiktok'; live.startedAt = meta.startedAt || Date.now(); } else { newLive('tiktok'); tidy(); }
-    wantConnected = true; everLive = false; tries = 0;
+    wantConnected = true; everLive = false; tries = 0; waited = 0;
     saveMeta({ reader: ME, liveId, startedAt: live.startedAt, viewers: 0 }); emit('reset', {});
     dial();
   }
@@ -341,7 +369,7 @@ window.WEB = (() => {
   async function dial() {
     const g = ++gen, name = db.settings.username, mine = () => g === gen && wantConnected;
     if (ws) { try { ws.close(1000); } catch {} ws = null; }
-    if (!everLive) set('connecting', `Đang vào phòng live @${name}…`);
+    if (!everLive && !waited) set('connecting', `Đang vào phòng live @${name}…`);
     let j;
     try { const r = await call(FN + 'ma-live', { method: 'POST', body: JSON.stringify({ username: name }) }); j = await r.json(); if (!r.ok) j = { error: j.error || 'loi', detail: j.detail }; }
     catch (e) { if (mine()) { if (e instanceof NeedLogin) { stopWith('error', 'Hết phiên đăng nhập'); return logoutLocal(); } retry('Mạng yếu.'); } return; }
@@ -355,7 +383,7 @@ window.WEB = (() => {
     }
     const q = new URLSearchParams({ uniqueId: name, jwtKey: j.token, 'features.schemaVersion': 'v3', 'features.bundleEvents': 'true' });
     const s = ws = new WebSocket((CFG.ws || 'wss://ws.eulerstream.com') + '?' + q);
-    const ok = () => { if (live.status !== 'live') { cancel(waitJob); tries = 0; everLive = true; set('live', `Đang đọc comment @${name}`); } };
+    const ok = () => { if (live.status !== 'live') { cancel(waitJob); tries = 0; waited = 0; everLive = true; set('live', `Đang đọc comment @${name}`); } };
     waitJob = later(() => { if (mine() && ws === s && live.status !== 'live') { try { s.close(); } catch {} ended(0); } }, 40000);
     s.onmessage = e => {
       if (!mine() || ws !== s || typeof e.data !== 'string') return;
@@ -370,11 +398,14 @@ window.WEB = (() => {
   function closed(code) {
     const name = db.settings.username;
     if (code === 4005) return stopWith('ended', 'Buổi live đã kết thúc');
-    if (code === 4404) { if (everLive && tries < 5) return retry('Chưa thấy live.'); return stopWith('error', everLive ? 'Buổi live đã tắt.' : `Tài khoản @${name} đang không live. Lên live xong rồi bấm Thử lại nhé.`); }
+    if (code === 4404) { if (everLive && tries < 5) return retry('Chưa thấy live.'); if (everLive) return stopWith('ended', 'Buổi live đã tắt');
+      // Chưa lên live: cứ để đó, 10 phút đầu xem lại mỗi 30 giây, sau đó mỗi phút (gói đọc live miễn phí có giới hạn lượt gọi mỗi ngày), chị lên live là tool tự vào (tối đa 3 giờ)
+      waited = waited || Date.now(); if (Date.now() - waited > 3 * 3600e3) return stopWith('error', `Chờ lâu mà @${name} chưa live nên tool đã dừng. Lên live rồi bấm Thử lại nhé.`);
+      set('waiting', `Chờ @${name} lên live`); cancel(retryJob); retryJob = later(() => wantConnected && dial(), Date.now() - waited < 10 * 60e3 ? 30000 : 60000); return; }
     if (code === 4400) return stopWith('error', `Tên TikTok @${name} chưa đúng. Kiểm tra lại trong Menu > Cài đặt lại từ đầu.`);
     if (code === 4403) return stopWith('error', 'Gói Euler Stream của mã này chưa cho đọc live trên web. Báo anh Đông giúp em nhé.');
     if (code === 4429) { if (tries < 4) tries = 3; return retry('Đang có quá nhiều kết nối.'); }
-    if (!everLive && tries >= 4) return stopWith('error', `Chưa vào được phòng live @${name} (mã ${code}). Kiểm tra mạng và tên TikTok rồi bấm Thử lại.`);
+    if (!everLive && !waited && tries >= 4) return stopWith('error', `Chưa vào được phòng live @${name} (mã ${code}). Kiểm tra mạng và tên TikTok rồi bấm Thử lại.`);
     retry('Mất kết nối.');
   }
   // Tên trường khác nhau giữa các bản định dạng của TikTok nên nhận cả hai kiểu

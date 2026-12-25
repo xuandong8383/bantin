@@ -1,0 +1,23 @@
+{
+ "id": "./",
+ "name": "Kiều Anh Kids · Chốt đơn live",
+ "short_name": "Chốt đơn",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#c2202a",
+ "theme_color": "#c2202a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
