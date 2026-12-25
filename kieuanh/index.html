@@ -164,9 +164,9 @@ body.tet .ding .coin{background:radial-gradient(circle at 35% 30%,#ff6b5e,#d6282
 body.tet .flash{box-shadow:inset 0 0 0 10px #f5c04a}
 body.tet .empty{border:1.5px dashed #efcf9e}
 @media print{body>*{display:none!important}#print{display:block!important;color:#000;font:13px/1.4 Arial,sans-serif}#print .inv{page-break-after:always;width:72mm;padding:2mm}#print h3{margin:0;font-size:18px}#print td{border-bottom:1px dashed #999;padding:3px 0}}
-@media(min-width:1000px){.views{max-width:420px;margin-left:0}.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:0 16px;align-items:start}.tabs{display:none}main{display:grid;grid-template-columns:1fr 1fr .8fr;gap:18px;padding-top:18px}.pane{display:block}
+@media(min-width:1000px){.views{max-width:420px;margin-left:max(0px,calc((100% - 1300px)/2))}main,#ql{max-width:1324px}.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:0 16px;align-items:start}.tabs{display:none}main{display:grid;grid-template-columns:1fr 1fr .8fr;gap:18px;padding-top:18px}.pane{display:block}
  .head{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding:12px 18px;border-radius:20px;background:#fff;box-shadow:var(--sh)}.head .num{font-size:32px}.head h2{margin:0;font-size:20px;flex:1}
- #pW .head{background:var(--but)}#pP .head{background:var(--tea);color:#fff}.panel{border-radius:28px;margin-bottom:5vh}.sheet{align-items:center}.liveBox{max-width:640px;margin-left:0}}
+ #pW .head{background:var(--but)}#pP .head{background:var(--tea);color:#fff}.panel{border-radius:28px;margin-bottom:5vh}.sheet{align-items:center}.liveBox{max-width:640px;margin-left:max(0px,calc((100% - 1300px)/2))}}
 @media(prefers-reduced-motion:reduce){.pulse,.ding .coin,.flash.on{animation:none}.ding{transition:none}.card.new{animation:none}.btn{transition:none}}
 
 #kaLogin{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 18% 120%,#ffb20033,transparent 45%),linear-gradient(165deg,#e3342f,#b3141c 75%)}
