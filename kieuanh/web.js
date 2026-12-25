@@ -1,0 +1,495 @@
+// Khóa công khai: chỉ dùng để gọi máy chủ, không đọc được dữ liệu nếu chưa đăng nhập.
+window.KA_CFG = { url: 'https://twvqcttbrmzwevspypmt.supabase.co', key: 'sb_publishable_i6UwRMfpH3sNZqZoEf3F2w_v5T4npOE', user: 'shop@kieuanhkids.invalid' };
+// Nhận diện comment chốt đơn: mã mẫu, size, màu, số lượng, số điện thoại.
+function normalize(s) {
+  return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+}
+const SIZE_WORDS = new Set(['s', 'sz', 'size', 'sai', 'si', 'co']);
+// Không có danh sách mẫu thì mọi mã dạng chữ + số (V01, k3, A12) chị đọc trên live đều được nhận.
+// Các chữ dưới đây hay đứng trước số nhưng không phải mã mẫu.
+const NOT_CODE = new Set([...SIZE_WORDS, 'be', 'bo', 'x', 'sl', 'so', 'sdt', 'dt', 'kg', 'cm', 'tuoi', 'th', 'thang', 'lay', 'chot', 'dat', 'mua', 'cho', 'ib', 'ok', 'e', 'c', 'a', 'em', 'chi', 'anh', 'con', 'mau', 'ma', 'tr', 'ng', 'gia', 'bn', 'ngay', 'luc', 'xl', 'xs', 'xxl', 'lan', 'cai', 'chiec', 'set', 'sp', 'nam', 'nu', 'top', 'mx', 'dc', 'nha', 'nhe', 'voi', 'va', 'ship', 'tang', 'so', 'stk']);
+for (const c of ['ngo', 'ngach', 'hem', 'kiet', 'ql', 'tl', 'dt', 'quan', 'phuong', 'khu', 'toa', 'thon', 'xom', 'ap', 'doi', 'km', 'block', 'phong']) NOT_CODE.add(c); // chữ hay gặp trong địa chỉ
+for (const c of ['hong', 'trang', 'den', 'do', 'vang', 'xanh', 'mint', 'kem', 'nau', 'xam', 'ghi', 'tim', 'cam', 'ruoc', 'reu', 'hoa', 'ke', 'than', 'duong', 'la', 'ngoc', 'size', 'mau', 'pastel', 'caro']) NOT_CODE.add(c);
+const KID_SIZE = n => n >= 50 && n <= 170;
+const COLORS = ['hồng', 'trắng', 'đen', 'đỏ', 'đô', 'vàng', 'xanh dương', 'xanh lá', 'xanh ngọc', 'xanh than', 'xanh', 'mint', 'be', 'kem', 'nâu', 'xám', 'ghi', 'tím', 'cam', 'ruốc', 'rêu', 'bò', 'pastel', 'kẻ', 'caro', 'hoa'];
+const fmtCode = (l, d) => l.toUpperCase() + String(Number(d)).padStart(2, '0');
+
+function parseComment(text, products, settings = {}) {
+  const raw = String(text || '');
+  const n = normalize(raw);
+  const out = { product: '', size: '', color: '', qty: 1, phone: '', isOrder: false, keyword: false, missing: [] };
+
+  // 1. Số điện thoại (cho phép cách bằng dấu cách, chấm, gạch)
+  const pm = raw.match(/(?:\+?84|0)(?:[\s.\-]?\d){9}/);
+  let rest = n;
+  if (pm) { const ph = pm[0].replace(/\D/g, '').replace(/^84/, '0'); if (/^0[35789]\d{8}$/.test(ph)) { out.phone = ph; rest = normalize(raw.replace(pm[0], ' ')); } }
+
+  // 2. Mã mẫu: V01, v1, v 01, K03...
+  const byKey = new Map();
+  for (const p of products) {
+    const m = normalize(p.code).match(/^([a-z]+)\s*0*(\d+)$/);
+    if (m) byKey.set(m[1] + Number(m[2]), p); else byKey.set(normalize(p.code), p);
+  }
+  let codeSpan = null;
+  for (const m of rest.matchAll(/(^|[^a-z0-9])([a-z]{1,3})\s?0*(\d{1,3})(?![0-9])/g)) {
+    if (SIZE_WORDS.has(m[2])) continue;
+    const p = byKey.get(m[2] + Number(m[3]));
+    if (p) { out.product = p.code; codeSpan = m[0]; break; }
+  }
+  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:ma|mau)\s*(?:so\s*)?(\d{1,3})(?![0-9])|(^|[^a-z0-9])so\s+(\d{1,2})(?![0-9])/); if (m) { out.product = '#' + Number(m[2] || m[4]); out.freeCode = true; codeSpan = m[0]; } }
+  if (!out.product) for (const m of rest.matchAll(/(^|[^a-z0-9])([a-z]{1,3})\s?(\d{1,3})(?![0-9])/g)) {
+    if (NOT_CODE.has(m[2]) && !(['a', 'c', 'e', 'em', 'chi'].includes(m[2]) && /[a-z]\d/.test(m[0]))) continue;
+    out.product = fmtCode(m[2], m[3]); out.freeCode = true; codeSpan = m[0]; break;
+  }
+  // Mã không có số (vd: mẫu đặt tên chữ) hoặc gọi theo tên mẫu
+  if (!out.product) for (const p of products) {
+    const key = normalize(p.code); const nm = normalize(p.name);
+    if ((key && new RegExp('(^|[^a-z0-9])' + key + '([^a-z0-9]|$)').test(rest)) || (nm.length > 3 && rest.includes(nm))) { out.product = p.code; break; }
+  }
+  if (codeSpan) rest = rest.replace(codeSpan, ' ');
+  const prod = products.find(p => p.code === out.product);
+
+  // 3. Size: ưu tiên số đứng sau "size/sz/s", sau đó số trùng với size của mẫu
+  const allSizes = new Set(out.freeCode ? [] : (prod ? prod.sizes : products.flatMap(p => p.sizes)).map(s => normalize(s)));
+  const sm = rest.match(/(?:size|sai|sz|si|s|co)\s*[:.]?\s*(\d{2,3}|xs|s|m|l|xl|xxl)(?![0-9a-z])/);
+  if (sm && (allSizes.size === 0 || allSizes.has(sm[1]))) out.size = sm[1].toUpperCase();
+  else {
+    for (const m of rest.matchAll(/(?<![0-9])(\d{2,3})(?![0-9])/g)) if (allSizes.size ? allSizes.has(m[1]) : KID_SIZE(Number(m[1]))) { out.size = m[1]; break; }
+    if (!out.size) { const lm = rest.match(/(?:^|\s)(xs|xl|xxl|m|l)(?:\s|$)/); if (lm && allSizes.has(lm[1])) out.size = lm[1].toUpperCase(); }
+  }
+
+  // 4. Màu
+  // Khách gõ có dấu thì so có dấu (tránh nhầm "bé" với màu "be"), gõ không dấu thì so không dấu.
+  const accented = /[^\x00-\x7F]/.test(raw.replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F]/gu, ''));
+  const hay = accented ? raw.toLowerCase().normalize('NFC') : rest;
+  const W = '[^a-z\u00C0-\u1EF9]';
+  const colorList = prod && prod.colors.length ? prod.colors : COLORS.filter(c => accented || c !== 'be');
+  for (const c of colorList) { const k = accented ? c.toLowerCase().normalize('NFC') : normalize(c); if (k && new RegExp('(^|' + W + ')' + k + '(' + W + '|$)', 'u').test(hay)) { out.color = c; break; } }
+
+  // 5. Số lượng: "x2", "2 cái", "2 bộ", "lấy 2"
+  const qm = rest.match(/x\s?(\d{1,2})(?![0-9])/) || rest.match(/(?<![0-9])(\d{1,2})\s?(?:c|cai|bo|chiec|sp|set)(?![a-z])/) || rest.match(/(?:lay|chot|dat|mua)\s+(\d)(?![0-9])/);
+  if (qm) { const q = Number(qm[1]); if (q >= 1 && q <= 20 && String(q) !== out.size) out.qty = q; }
+
+  // 6. Có phải comment chốt đơn không
+  const kws = String(settings.keywords || '').split(',').map(k => normalize(k).trim()).filter(Boolean);
+  out.keyword = kws.some(k => new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z]|$)').test(n));
+  const priceAsk = /(^|[^a-z])(gia|bao nhieu|bn)([^a-z]|$)/.test(n);
+  const question = priceAsk || (/\?|(^|[^a-z0-9])(ko|khong|k|hok|nao a)([^a-z0-9]|$)/.test(n) && !out.keyword);
+  out.isOrder = !!out.product && !question && (out.keyword || !!out.size || !!out.phone);
+  if (out.isOrder) { if (prod && prod.sizes.length && !out.size) out.missing.push('size'); if (prod && prod.colors.length > 1 && !out.color) out.missing.push('màu'); }
+  out.question = question;
+  return out;
+}
+
+// Bản web: thay máy chủ cũ (server.js) bằng mã chạy ngay trong trình duyệt.
+// Đơn và khách lưu ở Supabase, chỉ đọc ghi được sau khi đăng nhập. Comment live đến qua Euler Stream.
+window.WEB = (() => {
+  const CFG = window.KA_CFG, $ = s => document.querySelector(s);
+  const REST = CFG.url + '/rest/v1/', AUTH = CFG.url + '/auth/v1/', FN = CFG.url + '/functions/v1/';
+  const ME = sessionStorage.ka_dev || (sessionStorage.ka_dev = Math.random().toString(36).slice(2, 10));
+  const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+  // ---------- Hẹn giờ: chạy trong Worker để thẻ bị che (chị mở Zalo đè lên) vẫn đều nhịp ----------
+  const jobs = [];
+  const later = (fn, ms) => { const j = { fn, at: Date.now() + ms }; jobs.push(j); return j; };
+  const cancel = j => { const i = jobs.indexOf(j); if (i >= 0) jobs.splice(i, 1); };
+  let onTick = () => {};
+  const tick = () => { const now = Date.now(); for (const j of jobs.filter(j => j.at <= now)) { cancel(j); j.fn(); } onTick(); };
+  try { const w = new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),500)'], { type: 'text/javascript' }))); w.onmessage = tick; w.onerror = () => setInterval(tick, 500); } catch { setInterval(tick, 500); }
+
+  // ---------- Đăng nhập ----------
+  let ses = store.get('ka_ses'), openGate; let gate = new Promise(r => openGate = r);
+  const authCall = (path, body, method = 'POST', tok) => fetch(AUTH + path, { method, headers: { apikey: CFG.key, 'Content-Type': 'application/json', ...(tok ? { Authorization: 'Bearer ' + tok } : {}) }, body: body && JSON.stringify(body) });
+  const keep = j => { ses = { access: j.access_token, refresh: j.refresh_token, exp: Date.now() + j.expires_in * 1000 }; store.set('ka_ses', ses); };
+  class NeedLogin extends Error {}
+  let refreshing = null;
+  function refresh() {
+    return refreshing = refreshing || (async () => {
+      const run = async () => {
+        const cur = store.get('ka_ses'); if (cur && cur.exp - Date.now() > 60000 && cur.access !== ses?.access) { ses = cur; return; }
+        const rt = (cur || ses)?.refresh; if (!rt) throw new NeedLogin('Chưa đăng nhập');
+        const r = await authCall('token?grant_type=refresh_token', { refresh_token: rt });
+        if (r.status === 400 || r.status === 401 || r.status === 403) { ses = null; store.set('ka_ses', null); throw new NeedLogin('Hết phiên đăng nhập'); }
+        if (!r.ok) throw new Error('Máy chủ bận');
+        keep(await r.json());
+      };
+      await (navigator.locks ? navigator.locks.request('ka_ses', run) : run());
+    })().finally(() => refreshing = null);
+  }
+  async function call(url, opt = {}, again = true) {
+    if (!ses) throw new NeedLogin('Chưa đăng nhập');
+    if (ses.exp - Date.now() < 60000) await refresh();
+    const r = await fetch(url, { ...opt, headers: { apikey: CFG.key, Authorization: 'Bearer ' + ses.access, 'Content-Type': 'application/json', ...opt.headers } });
+    if (r.status === 401 && again) { await refresh(); return call(url, opt, false); }
+    return r;
+  }
+  const need = async (url, opt) => { const r = await call(url, opt); if (!r.ok) throw new Error((await r.text().catch(() => '')).slice(0, 200) || 'Lỗi ' + r.status); return r; };
+  function loginPage(msg) {
+    let el = $('#kaLogin'); if (!el) { el = document.createElement('div'); el.id = 'kaLogin'; document.body.appendChild(el); }
+    el.innerHTML = `<form class="lgbox"><span class="logo">K</span><h2>Kiều Anh Kids</h2><p>Nhập mật khẩu của shop để mở tool</p>
+      <input type="text" name="username" value="shop" autocomplete="username" hidden>
+      <input class="inp" type="password" name="pw" placeholder="Mật khẩu" autocomplete="current-password" aria-label="Mật khẩu" required>
+      <p class="lgerr" role="alert"></p><button class="btn full ink">Đăng nhập</button></form>`;
+    const f = el.querySelector('form'), er = el.querySelector('.lgerr'); er.textContent = msg || ''; f.pw.focus();
+    f.onsubmit = async e => {
+      e.preventDefault(); const b = f.querySelector('button'); b.disabled = true; er.textContent = '';
+      try {
+        const r = await authCall('token?grant_type=password', { email: CFG.user, password: f.pw.value.trim() });
+        if (r.status === 429) throw new Error('Thử sai nhiều lần quá, đợi vài phút rồi nhập lại');
+        if (r.status === 400) throw new Error('Mật khẩu chưa đúng');
+        if (!r.ok) throw new Error('Máy chủ đang bận, thử lại sau ít phút');
+        keep(await r.json()); el.remove(); openGate();
+      } catch (x) { er.textContent = x instanceof TypeError ? 'Không có mạng' : x.message; b.disabled = false; }
+    };
+  }
+  function logoutLocal(msg) { ses = null; store.set('ka_ses', null); gate = new Promise(r => openGate = r); loginPage(msg); }
+  if (ses) openGate(); else loginPage();
+
+  // ---------- Dữ liệu trong bộ nhớ ----------
+  const H = {}, copy = o => JSON.parse(JSON.stringify(o));
+  const emit = (t, d) => { const f = H[t]; if (f) { const v = copy(d); queueMicrotask(() => f(v)); } };
+  const DEF = { username: '', shopName: 'Kiều Anh Kids', deposit: 100000, ship: 30000, bankName: 'BIDV', bankAcc: '', bankHolder: '', zaloGroup: '', msgTpl: '', qrImage: '', setupDone: '', codePrefix: 'KA', spxTpl: '', spxWeight: '300', spxProduct: 'Quần áo trẻ em', keywords: 'chốt, chot, lấy, lay, đặt, dat, mua, ib, inbox, ship, gom' };
+  const db = { settings: { ...DEF }, products: [], customers: {}, orders: [], payments: [] };
+  const live = { status: 'idle', message: 'Chưa kết nối', viewers: 0, likes: 0, comments: [], startedAt: null, mode: '' };
+  let meta = { liveId: '', lastLive: null, reader: '', n: 0 }, liveId = '', remoteSeen = 0;
+  const simOn = () => liveId.endsWith('-thu');
+  const amReader = () => live.mode === 'tiktok' && wantConnected;
+
+  // ---------- Lưu: gom thay đổi, đẩy lên mỗi giây, mất mạng thì giữ lại trên máy và thử tiếp ----------
+  const dirty = new Map(), flying = new Set(), ver = new Map();
+  let lastFlush = 0, flushing = null, failSince = 0;
+  const keyOf = (k, id) => k + '\n' + id;
+  const clean = o => { const r = {}; for (const k in o) if (k[0] !== '_') r[k] = o[k]; return r; };
+  function touch(kind, id, obj, gone = false) {
+    if (kind === 'order' && String(obj.live).endsWith('-thu')) return;
+    if (kind === 'customer' && (obj._sim || !worth(obj))) return;
+    if (kind === 'cmt' && simOn()) return;
+    dirty.set(keyOf(kind, id), { kind, id: String(id), obj, gone });
+  }
+  // Khách chỉ comment chơi thì không cần lưu lâu dài
+  const worth = c => c.totalOrders > 0 || c.phone || c.name || c.addr || c.boom || c.note;
+  const rows = L => L.map(d => ({ kind: d.kind, id: d.id, data: clean(d.obj), gone: !!d.gone }));
+  function warn() { const on = failSince && Date.now() - failSince > 6000; let el = $('#kaWarn'); if (on && !el) { el = document.createElement('div'); el.id = 'kaWarn'; el.textContent = 'Mạng yếu: đơn đang giữ trên máy này, tool sẽ tự lưu khi có mạng. Đừng tắt trang.'; document.body.appendChild(el); } else if (!on && el) el.remove(); }
+  function flush() {
+    if (flushing) return flushing;
+    if (!dirty.size || !ses) return Promise.resolve();
+    lastFlush = Date.now();
+    const batch = [...dirty.entries()].slice(0, 400); for (const [k] of batch) { dirty.delete(k); flying.add(k); }
+    return flushing = (async () => {
+      try {
+        await need(REST + 'docs?on_conflict=kind,id', { method: 'POST', headers: { Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify(rows(batch.map(b => b[1]))) });
+        failSince = 0; if (!dirty.size) store.set('ka_dirty', null);
+      } catch (e) {
+        for (const [k, d] of batch) if (!dirty.has(k)) dirty.set(k, d);
+        failSince = failSince || Date.now(); stash();
+        if (e instanceof NeedLogin) logoutLocal('Phiên đăng nhập đã hết, chị nhập lại mật khẩu');
+        else console.error('Chưa lưu được:', e.message);
+      } finally { for (const [k] of batch) flying.delete(k); flushing = null; warn(); }
+    })();
+  }
+  const stash = () => store.set('ka_dirty', dirty.size ? rows([...dirty.values()].slice(0, 2000)) : null);
+  addEventListener('pagehide', () => { if (dirty.size) stash(); });
+  addEventListener('beforeunload', e => { if (dirty.size && failSince) { stash(); e.preventDefault(); } });
+
+  // ---------- Nhận thay đổi từ máy khác ----------
+  let mark = '', pulling = false, lastPull = 0, pullFails = 0;
+  const put = (o, d) => { for (const k in o) if (k[0] !== '_' && !(k in d)) delete o[k]; return Object.assign(o, d); };
+  function apply(r, quiet) {
+    const k = keyOf(r.kind, r.id); if (ver.get(k) === r.updated_at) return; ver.set(k, r.updated_at);
+    if (dirty.has(k) || flying.has(k)) return;
+    const d = r.data, out = quiet ? () => {} : emit;
+    if (r.kind === 'order') { let o = db.orders.find(x => x.code === r.id); if (o) { if (JSON.stringify(clean(o)) === JSON.stringify(d)) return; put(o, d); } else db.orders.unshift(o = d); if (o.msgId) see(o.msgId); out('order', o); }
+    else if (r.kind === 'customer') { const c = db.customers[r.id] = db.customers[r.id] ? put(db.customers[r.id], d) : d; c.lives = c.lives || []; out('customer', withStats(c)); }
+    else if (r.kind === 'cmt') { if (d.live !== liveId) return; see(r.id); const i = live.comments.findIndex(x => x.id === r.id); if (i >= 0) live.comments[i] = d; else live.comments.push(d); out('comment', d); }
+    else if (r.kind === 'setting') { db.settings = { ...DEF, ...d }; if (!quiet) emit('reset', {}); }
+    else if (r.kind === 'product') { db.products = d.list || []; out('products', db.products); }
+    else if (r.kind === 'live') onMeta(d, quiet);
+  }
+  const page = async q => (await need(REST + 'docs?select=kind,id,data,gone,updated_at&' + q)).json();
+  async function first() {
+    const back = store.get('ka_dirty') || [], all = [];
+    for (let off = 0; ; off += 1000) { const L = await page(`kind=neq.cmt&order=kind,id&limit=1000&offset=${off}`); all.push(...L); if (L.length < 1000) break; }
+    all.sort((a, b) => (a.kind === 'live' ? 0 : 1) - (b.kind === 'live' ? 0 : 1)); all.forEach(r => apply(r, true));
+    const cm = await page('kind=eq.cmt&order=updated_at.desc&limit=400'); cm.reverse().forEach(r => apply(r, true));
+    live.comments.sort((a, b) => a.time - b.time);
+    db.orders.sort((a, b) => b.time - a.time);
+    mark = [...all, ...cm].reduce((m, r) => r.updated_at > m ? r.updated_at : m, '1970-01-01T00:00:00+00:00');
+    for (const r of back) { ver.delete(keyOf(r.kind, r.id)); apply({ ...r, updated_at: 'may-nay' }, true); const o = r.kind === 'order' ? db.orders.find(x => x.code === r.id) : r.kind === 'customer' ? db.customers[r.id] : r.kind === 'setting' ? db.settings : r.kind === 'product' ? { list: db.products } : r.kind === 'cmt' ? r.data : null; if (o) touch(r.kind, r.id, o); }
+    lastPull = Date.now();
+    // Lỡ tải lại trang giữa buổi live: tự đọc tiếp, không bắt chị bấm lại
+    if (meta.reader === ME && meta.lastLive && Date.now() - meta.lastLive.at < 10 * 60000) later(() => { if (!wantConnected && live.mode !== 'sim') connect().catch(e => console.error(e)); }, 300);
+  }
+  async function pull() {
+    if (pulling || !mark || !ses) return; pulling = true; lastPull = Date.now();
+    try {
+      // Lùi 5 giây để không sót dòng ghi xong muộn; dòng đã nhận rồi thì apply tự bỏ qua
+      for (let from = new Date(Date.parse(mark) - 5000).toISOString(); ;) {
+        const L = await page(`updated_at=gt.${encodeURIComponent(from)}&order=updated_at&limit=500`);
+        L.forEach(r => apply(r)); if (L.length) mark = L[L.length - 1].updated_at > mark ? L[L.length - 1].updated_at : mark;
+        if (L.length < 500) break; from = L[L.length - 1].updated_at;
+      }
+      if (pullFails >= 2 && H.up) { H.up(); emit('status', status()); } pullFails = 0;
+    } catch (e) {
+      if (e instanceof NeedLogin) logoutLocal('Phiên đăng nhập đã hết, chị nhập lại mật khẩu');
+      else if (++pullFails === 2 && !amReader() && H.down) H.down();
+    } finally { pulling = false; }
+  }
+
+  // ---------- Chỉ một máy đọc live; máy khác xem theo ----------
+  function saveMeta(p) { Object.assign(meta, p); meta.n = (meta.n || 0) + 1; dirty.set(keyOf('live', 'main'), { kind: 'live', id: 'main', obj: { ...meta } }); }
+  function onMeta(d, quiet) {
+    const before = meta; meta = { ...d }; remoteSeen = Date.now();
+    if (amReader()) { if (d.reader !== ME) { hangUp(); if (d.reader) follow(); else set('idle', 'Đã dừng đọc comment'); } return; }
+    if (simOn()) return;
+    if (d.liveId !== liveId) { liveId = d.liveId || ''; live.comments = []; if (!quiet) emit('reset', {}); }
+    if (d.reader && d.reader !== ME) { if (quiet) remoteSeen = before.n === undefined ? 0 : Date.now(); follow(); } else if (live.mode === 'xem') { live.mode = ''; set('idle', 'Chưa kết nối'); }
+  }
+  function follow() { live.mode = 'xem'; live.viewers = meta.viewers || 0; live.likes = meta.likes || 0; live.startedAt = meta.startedAt; set(meta.status || 'live', 'Đang đọc comment ở máy khác'); }
+
+  // ---------- Khách và đơn (giữ nguyên cách làm của tool cũ) ----------
+  const status = () => ({ status: live.status, message: live.message, viewers: live.viewers, likes: live.likes, mode: live.mode, username: db.settings.username, startedAt: live.startedAt });
+  const set = (s, m) => { live.status = s; live.message = m; emit('status', status()); if (amReader()) saveMeta({ status: s }); };
+  function customer(u) {
+    const id = u.uniqueId || 'u' + (u.userId || Math.random());
+    let c = db.customers[id];
+    if (!c) { c = db.customers[id] = { uniqueId: id, nickname: u.nickname || id, phone: '', name: '', addr: '', boom: false, note: '', totalOrders: 0, comments: 0, shares: 0, firstSeen: Date.now(), lives: [] }; if (simOn()) c._sim = true; }
+    if (u.nickname) c.nickname = u.nickname;
+    if (liveId && !c.lives.includes(liveId) && !simOn()) { c.lives.push(liveId); if (c.lives.length > 50) c.lives.shift(); }
+    return c;
+  }
+  const withStats = c => ({ ...c, liveOrders: db.orders.filter(o => o.uniqueId === c.uniqueId && o.live === liveId && o.status !== 'huy').length, liveComments: c._lc || 0, liveShares: c._ls || 0 });
+  function nextCode() {
+    const d = new Date(), pre = (db.settings.codePrefix || 'KA') + String(d.getDate()).padStart(2, '0') + String(d.getMonth() + 1).padStart(2, '0');
+    if (amReader() || simOn()) { const n = db.orders.reduce((m, o) => o.code.startsWith(pre) && /^\d+$/.test(o.code.slice(pre.length)) ? Math.max(m, +o.code.slice(pre.length)) : m, 0); return pre + String(n + 1).padStart(3, '0'); }
+    // Máy không đọc live dùng đuôi chữ, để không trùng mã với máy đang đọc
+    const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ', r = n => Math.floor(Math.random() * n); let c; do c = pre + A[r(24)] + r(10) + A[r(24)] + r(10); while (db.orders.some(o => o.code === c)); return c;
+  }
+  function parseMany(text) {
+    const all = parseComment(text, db.products, db.settings);
+    const items = String(text).split(/\n|,|;|\+|\bvà\b|\bva\b|\bvoi\b|\bvới\b/i).map(t => parseComment(t, db.products, db.settings)).filter(x => x.product).map(x => ({ product: x.product, size: x.size, color: x.color, qty: x.qty || 1 }));
+    return { phone: all.phone, items };
+  }
+  function createOrder(c, p, comment, manual = false, msgId = '') {
+    const now = Date.now();
+    const dup = db.orders.find(o => o.uniqueId === c.uniqueId && o.product === p.product && (o.size || '') === (p.size || '') && o.live === liveId && now - o.time < 90000 && o.status !== 'huy');
+    if (dup && !manual) { dup.repeats = (dup.repeats || 0) + 1; emit('order', dup); touch('order', dup.code, dup); return null; }
+    const prod = db.products.find(x => x.code === p.product) || {};
+    const o = { code: nextCode(), uniqueId: c.uniqueId, nickname: c.nickname, product: p.product || '', name: prod.name || p.product || '(chưa rõ mẫu)', size: p.size || '', color: p.color || '', qty: p.qty || 1, price: prod.price || 0, phone: p.phone || c.phone || '', status: 'cho', comment: comment || '', time: now, live: liveId, missing: p.missing || [], manual, repeats: 0, paid: 0, msgId };
+    const open = db.orders.find(x => x.uniqueId === c.uniqueId && x.live === liveId && x.status === 'cho');
+    o.payCode = open ? open.payCode : o.code; o.deposit = open ? (open.deposit || db.settings.deposit) : db.settings.deposit;
+    db.orders.unshift(o); c.totalOrders++;
+    touch('order', o.code, o); touch('customer', c.uniqueId, c); emit('order', o); emit('customer', withStats(c));
+    return o;
+  }
+  const seen = new Set(store.get('ka_seen') || []);
+  function see(id) { seen.add(id); if (seen.size > 3000) { const L = [...seen].slice(-1500); seen.clear(); L.forEach(x => seen.add(x)); } }
+  function onChat({ user, comment, msgId }) {
+    if (msgId) { if (seen.has(msgId)) return; see(msgId); }
+    const c = customer(user); c.comments++; c._lc = (c._lc || 0) + 1;
+    const parsed = parseComment(comment, db.products, db.settings);
+    if (parsed.phone && !c.phone) { c.phone = parsed.phone; touch('customer', c.uniqueId, c); }
+    const item = { id: msgId || ME + Date.now() + Math.random().toString(36).slice(2, 6), uniqueId: c.uniqueId, nickname: c.nickname, comment, time: Date.now(), parsed, orderCode: null, live: liveId };
+    if (parsed.isOrder) {
+      // Một comment chốt nhiều mẫu ("lấy K03 size 90, B02 size 80") thì lên đủ từng món, chung một thẻ khách
+      let its = parseMany(comment).items; const sz = [...new Set(its.map(x => x.size).filter(Boolean))];
+      if (new Set(its.map(x => x.product + x.size)).size < 2) its = [parsed]; else its = its.map(x => ({ ...x, phone: parsed.phone, size: x.size || (sz.length === 1 ? sz[0] : '') })).map(x => ({ ...x, missing: x.size ? [] : ['size'] }));
+      const made = its.map(x => createOrder(c, x, comment, false, msgId || '')), o = made.find(Boolean); item.orderCode = o ? o.code : 'dup';
+      if (o && simOn() && o.payCode === o.code && Math.random() < .67) later(() => simOn() && live.status === 'live' && markPaid(o.payCode), 8000 + Math.random() * 12000);
+    }
+    live.comments.push(item); if (live.comments.length > 600) live.comments.shift();
+    touch('cmt', item.id, item); emit('comment', item); emit('customer', withStats(c));
+  }
+  function onShare(user) { const c = customer(user); c.shares++; c._ls = (c._ls || 0) + 1; emit('customer', withStats(c)); }
+  function markPaid(payCode) {
+    const g = db.orders.filter(o => o.payCode === payCode && o.status === 'cho'); if (!g.length) return false;
+    g.forEach(o => { o.status = 'chot'; o.paidAt = Date.now(); o.payId = 'tay'; touch('order', o.code, o); emit('order', o); });
+    const c = db.customers[g[0].uniqueId]; if (c) emit('customer', withStats(c));
+    return true;
+  }
+
+  // ---------- Đọc live ----------
+  let ws = null, wantConnected = false, everLive = false, tries = 0, retryJob = null, waitJob = null, gen = 0, lastBeat = 0;
+  const cleanName = s => String(s || '').trim().replace(/^https?:\/\/(www\.)?tiktok\.com\//i, '').replace(/[/?].*$/, '').replace(/^@/, '').trim();
+  function clearSim() {
+    if (!simOn()) return; cancel(simJob); simJob = null;
+    db.orders = db.orders.filter(o => !String(o.live).endsWith('-thu')); for (const k in db.customers) if (db.customers[k]._sim) delete db.customers[k];
+    liveId = meta.liveId || ''; live.comments = [];
+  }
+  function newLive(mode) {
+    liveId = new Date().toISOString().slice(0, 16) + (mode === 'sim' ? '-thu' : '');
+    Object.assign(live, { comments: [], viewers: 0, likes: 0, startedAt: Date.now(), mode });
+    for (const c of Object.values(db.customers)) { c._lc = 0; c._ls = 0; }
+  }
+  async function connect(name) {
+    name = cleanName(name || db.settings.username);
+    if (!name) throw new Error('Chưa có tên TikTok');
+    hangUp(); clearSim(); await pull();
+    if (name !== db.settings.username) { db.settings.username = name; touch('setting', 'main', db.settings); }
+    const L = meta.lastLive;
+    if (liveId && L && L.username === name && Date.now() - L.at < 90 * 60000) { live.mode = 'tiktok'; live.startedAt = meta.startedAt || Date.now(); } else { newLive('tiktok'); tidy(); }
+    wantConnected = true; everLive = false; tries = 0;
+    saveMeta({ reader: ME, liveId, startedAt: live.startedAt, viewers: 0 }); emit('reset', {});
+    dial();
+  }
+  const tidy = () => call(REST + 'docs?kind=eq.cmt&updated_at=lt.' + encodeURIComponent(new Date(Date.now() - 2 * 864e5).toISOString()), { method: 'DELETE' }).catch(() => {});
+  function hangUp() { wantConnected = false; gen++; cancel(retryJob); cancel(waitJob); if (ws) { try { ws.close(1000); } catch {} ws = null; } if (live.mode === 'tiktok') live.mode = ''; }
+  function stopWith(s, m) { set(s, m); const mode = live.mode; hangUp(); live.mode = mode === 'sim' ? '' : live.mode; saveMeta({ reader: '', status: s }); }
+  function retry(why) {
+    tries++; const s = [3, 5, 10, 20, 30][tries - 1] || 60; set('reconnecting', `${why} Tự nối lại sau ${s} giây…`);
+    cancel(retryJob); retryJob = later(() => wantConnected && dial(), s * 1000);
+  }
+  async function dial() {
+    const g = ++gen, name = db.settings.username, mine = () => g === gen && wantConnected;
+    if (ws) { try { ws.close(1000); } catch {} ws = null; }
+    if (!everLive) set('connecting', `Đang vào phòng live @${name}…`);
+    let j;
+    try { const r = await call(FN + 'ma-live', { method: 'POST', body: JSON.stringify({ username: name }) }); j = await r.json(); if (!r.ok) j = { error: j.error || 'loi', detail: j.detail }; }
+    catch (e) { if (mine()) { if (e instanceof NeedLogin) { stopWith('error', 'Hết phiên đăng nhập'); return logoutLocal(); } retry('Mạng yếu.'); } return; }
+    if (!mine()) return;
+    if (j.error) {
+      if (j.error === 'chua-co-ma') return stopWith('error', 'Chưa có mã đọc live. Bấm Menu (góc phải) > Mã đọc live để dán vào.');
+      if (j.error === 'ten-sai') return stopWith('error', `Tên TikTok @${name} chưa đúng. Sửa ở Menu > Cài đặt lại từ đầu.`);
+      if (j.error === 'ma-sai') return stopWith('error', 'Mã đọc live không đúng hoặc đã bị xóa. Dán lại ở Menu > Mã đọc live.');
+      if (j.error === 'khong-quyen') return stopWith('error', 'Gói Euler Stream của mã này chưa cho đọc live trên web. Báo anh Đông giúp em nhé.');
+      console.error('[ma-live]', j.error, j.detail || ''); return retry('Dịch vụ đọc live đang bận.');
+    }
+    const q = new URLSearchParams({ uniqueId: name, jwtKey: j.token, 'features.schemaVersion': 'v3', 'features.bundleEvents': 'true' });
+    const s = ws = new WebSocket((CFG.ws || 'wss://ws.eulerstream.com') + '?' + q);
+    const ok = () => { if (live.status !== 'live') { cancel(waitJob); tries = 0; everLive = true; set('live', `Đang đọc comment @${name}`); } };
+    waitJob = later(() => { if (mine() && ws === s && live.status !== 'live') { try { s.close(); } catch {} ended(0); } }, 40000);
+    s.onmessage = e => {
+      if (!mine() || ws !== s || typeof e.data !== 'string') return;
+      let m; try { m = JSON.parse(e.data); } catch { return; }
+      for (const x of m.messages || (Array.isArray(m) ? m : [m])) try { onEvent(x, ok); } catch (er) { console.error('[xử lý]', er); }
+      if (Date.now() - lastFlush > 1000) flush();
+    };
+    let done = false;
+    const ended = (code, why) => { if (done || !mine() || ws !== s) return; done = true; cancel(waitJob); ws = null; console.warn('[live] đóng', code, why || ''); closed(code); };
+    s.onclose = e => ended(e.code, e.reason);
+  }
+  function closed(code) {
+    const name = db.settings.username;
+    if (code === 4005) return stopWith('ended', 'Buổi live đã kết thúc');
+    if (code === 4404) { if (everLive && tries < 5) return retry('Chưa thấy live.'); return stopWith('error', everLive ? 'Buổi live đã tắt.' : `Tài khoản @${name} đang không live. Lên live xong rồi bấm Thử lại nhé.`); }
+    if (code === 4400) return stopWith('error', `Tên TikTok @${name} chưa đúng. Kiểm tra lại trong Menu > Cài đặt lại từ đầu.`);
+    if (code === 4403) return stopWith('error', 'Gói Euler Stream của mã này chưa cho đọc live trên web. Báo anh Đông giúp em nhé.');
+    if (code === 4429) { if (tries < 4) tries = 3; return retry('Đang có quá nhiều kết nối.'); }
+    if (!everLive && tries >= 4) return stopWith('error', `Chưa vào được phòng live @${name} (mã ${code}). Kiểm tra mạng và tên TikTok rồi bấm Thử lại.`);
+    retry('Mất kết nối.');
+  }
+  // Tên trường khác nhau giữa các bản định dạng của TikTok nên nhận cả hai kiểu
+  const ttUser = u => ({ uniqueId: u?.displayId || u?.uniqueId, nickname: u?.nickname, userId: u?.id || u?.userId });
+  function onEvent(m, ok) {
+    const d = m.data || {}, t = m.type || '';
+    if (t === 'tiktok.connect' || t === 'roomInfo' || t.startsWith('Webcast')) ok();
+    if (t === 'WebcastChatMessage') onChat({ user: ttUser(d.user), comment: d.content || d.comment || '', msgId: d.common?.msgId ? String(d.common.msgId) : undefined });
+    else if (t === 'WebcastRoomUserSeqMessage') { live.viewers = Number(d.total ?? d.viewerCount) || live.viewers; emit('status', status()); }
+    else if (t === 'WebcastLikeMessage') live.likes = Number(d.total ?? d.totalLikeCount) || live.likes;
+    else if (t === 'WebcastSocialMessage' && d.user && /share/i.test(d.common?.displayText?.key || d.common?.displayText?.displayType || '')) onShare(ttUser(d.user));
+    else if (t === 'room.status' && d.state === 'connected') ok();
+  }
+
+  // ---------- Tập thử ----------
+  let simJob = null;
+  const SU = [['thuha.mebi', 'Thu Hà Mẹ Bi'], ['vanpham88', 'Vân Phạm'], ['ngoctram_kids', 'Ngọc Trâm'], ['maianh.tran', 'Mai Anh'], ['linhdo.hp', 'Phương Linh'], ['huong_me_bo', 'Hương mẹ Bơ'], ['quynhanh.92', 'Quỳnh Anh'], ['thao.nguyen', 'Thảo Nguyễn']];
+  const STX = ['chốt V01 size 100', 'lấy B02 màu nâu sz 80', 'K03 vàng 120 chốt nha c', 'đẹp quá', 'ib em giá K03 với ạ', 'chot v1 sz110 hồng', 'c ơi bé 3 tuổi mặc size nào ạ', 'lấy 2 bộ B02 size 90', 'shop ơi còn size 130 V01 ko', 'chốt k3 mint 100', '❤️❤️❤️', 'xin giá', 'đặt B02 be 73 cho bé sơ sinh', 'chốt K03 size 150'];
+  function startSim() {
+    if (amReader()) throw new Error('Đang đọc live thật. Bấm Dừng trước khi tập thử');
+    clearSim(); newLive('sim'); live.viewers = 120; set('live', 'Đang tập'); emit('reset', {});
+    let i = 0; const go = () => { const u = SU[Math.floor(Math.random() * SU.length)]; onChat({ user: { uniqueId: 'tap.' + u[0], nickname: u[1] }, comment: STX[i++ % STX.length] }); live.viewers += Math.round(Math.random() * 6 - 2); emit('status', status()); simJob = later(go, 1500); };
+    simJob = later(go, 600);
+  }
+
+  // ---------- Nhịp chính ----------
+  onTick = () => {
+    const now = Date.now(); if (!mark || !ses) return;
+    if (amReader() && now - lastBeat > 10000) { lastBeat = now; saveMeta({ viewers: live.viewers, likes: live.likes, status: live.status, lastLive: everLive ? { username: db.settings.username, at: now } : meta.lastLive }); store.set('ka_seen', [...seen].slice(-1500)); }
+    if (dirty.size && now - lastFlush > (failSince ? 4000 : 1000)) flush();
+    if (now - lastPull > (document.hidden && !amReader() ? 20000 : 4000)) pull();
+    if (live.mode === 'xem' && now - remoteSeen > 45000) { live.mode = ''; set('idle', 'Máy đọc live đã tắt'); }
+    if (failSince) warn();
+  };
+  // Giữ khóa để trình duyệt không cho thẻ này ngủ trong lúc live
+  if (navigator.locks) navigator.locks.request('ka_awake_' + ME, () => new Promise(() => {})).catch(() => {});
+  addEventListener('visibilitychange', () => { if (!document.hidden) pull(); });
+
+  // ---------- Các lệnh giao diện gọi ----------
+  let loaded = null;
+  async function state() {
+    for (; ;) {
+      await gate;
+      try { await (loaded = loaded || first()); break; }
+      catch (e) { loaded = null; if (e instanceof NeedLogin) { logoutLocal(); continue; } throw e instanceof TypeError ? new Error('không có mạng') : e; }
+    }
+    return { bank: { ok: null, msg: '' }, payments: [], settings: db.settings, products: db.products, customers: Object.values(db.customers).map(withStats), orders: db.orders.slice(0, 4000), comments: live.comments, status: status(), liveId };
+  }
+  const groupAll = pc => db.orders.filter(o => o.payCode === pc && o.status !== 'huy');
+  const R = {
+    'GET /api/state': state,
+    'POST /api/connect': b => connect(b.username).then(() => ({ ok: true })),
+    'POST /api/simulate': () => { startSim(); return { ok: true }; },
+    'POST /api/stop': () => { if (live.mode === 'sim') { cancel(simJob); simJob = null; live.mode = ''; set('idle', 'Đã dừng'); } else stopWith('idle', 'Đã dừng đọc comment'); return { ok: true }; },
+    'POST /api/settings': b => { for (const k of Object.keys(DEF)) if (k in b) db.settings[k] = k === 'deposit' || k === 'ship' ? Number(String(b[k]).replace(/\D/g, '')) || 0 : k === 'username' ? cleanName(b[k]) : String(b[k]).trim(); touch('setting', 'main', db.settings); flush(); return { ok: true }; },
+    'POST /api/pay': b => { if (!markPaid(b.payCode)) throw new Error('Không thấy đơn đang chờ'); return { ok: true }; },
+    'POST /api/products': b => { db.products = b.products.filter(x => x.code).map(x => ({ code: normalize(x.code).toUpperCase().replace(/\s/g, ''), name: String(x.name || ''), price: Number(x.price) || 0, colors: [].concat(x.colors || []).map(String).filter(Boolean), sizes: [].concat(x.sizes || []).map(String).filter(Boolean), stock: null })); touch('product', 'all', { list: db.products }); emit('products', db.products); return { ok: true }; },
+    'POST /api/parse': b => parseMany(b.text || ''),
+    'POST /api/order': b => {
+      const c = customer({ uniqueId: b.uniqueId || 'tay-' + Date.now(), nickname: b.nickname || b.name || 'Khách' });
+      const o = createOrder(c, { product: b.product, size: b.size, color: b.color, qty: Number(b.qty) || 1, phone: b.phone }, b.comment || '', true);
+      const cm = live.comments.find(x => x.id === b.commentId); if (cm) { cm.orderCode = o.code; touch('cmt', cm.id, cm); emit('comment', cm); }
+      return o;
+    }
+  };
+  async function api(url, body) {
+    const p = url.split('?')[0], f = R[(body === undefined ? 'GET ' : 'POST ') + p]; let m;
+    if (f) return copy(await f(body || {}));
+    const b = body || {};
+    if (m = p.match(/^\/api\/order\/([^/]+)$/)) {
+      const o = db.orders.find(x => x.code === decodeURIComponent(m[1])); if (!o) throw new Error('Không thấy đơn');
+      for (const k of ['product', 'size', 'color', 'qty', 'price', 'status', 'phone', 'note', 'paid', 'deposit']) if (k in b) o[k] = ['qty', 'price', 'paid', 'deposit'].includes(k) ? Number(b[k]) || 0 : String(b[k]);
+      if ('product' in b) { const pr = db.products.find(x => x.code === o.product); o.name = pr ? pr.name : o.product; }
+      o.missing = [!o.product && 'mẫu', !o.size && 'size'].filter(Boolean);
+      const c = db.customers[o.uniqueId]; if (c) { if (b.phone && !c.phone) c.phone = b.phone; if (b.status === 'hoan') c.boom = true; touch('customer', c.uniqueId, c); emit('customer', withStats(c)); }
+      touch('order', o.code, o); emit('order', o); return copy(o);
+    }
+    if (m = p.match(/^\/api\/group\/([^/]+)(\/deposit)?$/)) {
+      const g = groupAll(decodeURIComponent(m[1])); if (!g.length) throw new Error('Không thấy đơn');
+      g.forEach(o => {
+        if (m[2]) o.deposit = Number(b.deposit) || 0;
+        else {
+          if (['cho', 'chot', 'goi', 'gui', 'xong', 'hoan', 'huy'].includes(b.status)) { o.status = b.status; o[b.status + 'At'] = Date.now(); }
+          for (const k of ['zaloAt', 'remindAt']) if (k in b) o[k] = Number(b[k]) || 0;
+          for (const k of ['tracking', 'gnote', 'carrier']) if (k in b) o[k] = String(b[k]).slice(0, 300);
+        }
+        touch('order', o.code, o); emit('order', o);
+      });
+      const c = db.customers[g[0].uniqueId]; if (c && b.status === 'hoan') { c.boom = true; touch('customer', c.uniqueId, c); emit('customer', withStats(c)); }
+      return { ok: true };
+    }
+    if (m = p.match(/^\/api\/customer\/(.+)$/)) {
+      const c = db.customers[decodeURIComponent(m[1])]; if (!c) throw new Error('Không thấy khách');
+      for (const k of ['phone', 'name', 'addr', 'addrOld', 'note']) if (k in b) c[k] = String(b[k]);
+      if ('boom' in b) c.boom = !!b.boom;
+      touch('customer', c.uniqueId, c); emit('customer', withStats(c)); return copy(clean(c));
+    }
+    throw new Error('Chức năng này chưa có trên bản web');
+  }
+  const VI = { cho: 'Chờ cọc', chot: 'Đã cọc, cần gửi hàng', gui: 'Đang giao', xong: 'Khách đã nhận', huy: 'Hủy', hoan: 'Hoàn (boom)' };
+  function csv() {
+    // Chặn ô bắt đầu bằng = + - @ để Excel không chạy như công thức (comment là do khách gõ)
+    const cell = v => { let s = String(v ?? ''); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+    const head = ['Mã đơn', 'Mã CK', 'Giờ', 'TikTok', 'Tên TikTok', 'Tên khách', 'SĐT', 'Địa chỉ', 'Mã mẫu', 'Tên mẫu', 'Màu', 'Size', 'SL', 'Trạng thái', 'Mã vận đơn', 'Ghi chú', 'Comment gốc'];
+    const L = db.orders.map(o => { const c = db.customers[o.uniqueId] || {}; return [o.code, o.payCode, new Date(o.time).toLocaleString('vi-VN'), o.uniqueId, o.nickname, c.name, o.phone || c.phone, c.addr, o.product, o.name, o.color, o.size, o.qty, VI[o.status] || o.status, o.tracking, o.gnote, o.comment]; });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + [head, ...L].map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv' })); a.download = 'don-kieu-anh-kids.csv'; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  }
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="/api/export.csv"]'); if (a) { e.preventDefault(); csv(); } }, true);
+
+  return {
+    api, listen(h) { Object.assign(H, h); },
+    async hasKey() { return (await need(REST + 'rpc/live_key_ready', { method: 'POST', body: '{}' })).json(); },
+    async setKey(k) { await need(REST + 'rpc/set_live_key', { method: 'POST', body: JSON.stringify({ k: String(k).trim() }) }); },
+    async setPassword(p) { if (ses.exp - Date.now() < 60000) await refresh(); const r = await authCall('user', { password: p }, 'PUT', ses.access); if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error(j.error_code === 'same_password' ? 'Mật khẩu mới đang trùng mật khẩu cũ' : j.error_code === 'weak_password' ? 'Mật khẩu ngắn hoặc dễ đoán quá' : 'Chưa đổi được, thử đăng xuất rồi đăng nhập lại'); } },
+    async logout() { if (wantConnected) stopWith('idle', 'Đã dừng'); await flush(); if (dirty.size) throw new Error('Còn đơn chưa lưu do mạng yếu, chờ có mạng rồi đăng xuất'); await authCall('logout?scope=local', {}, 'POST', ses.access).catch(() => {}); for (const k of ['ka_ses', 'ka_dirty', 'ka_seen']) store.set(k, null); location.reload(); },
+    _t: { flush, pull, dirty, db }
+  };
+})();
