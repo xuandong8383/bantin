@@ -122,7 +122,7 @@ function parseComment(text, products, settings = {}) {
   // Khách hay ghi "để em", "để c size 100" thay cho chữ chốt
   const keepMe = /(^|[^a-z])de\s+(?:cho\s+)?(e|em|c|chi|m|minh)(?![a-z])(?!\s+(xem|hoi|nghi|tinh|coi|do|suy|ngam|ib|nhan|can|ck|coc))/.test(n);
   const strong = /(^|[^a-z])(chot|lay|dat|mua)([^a-z]|$)/.test(n) || keepMe;
-  const asking = question || /\?|(^|[^a-z0-9])(ha|nao|sao|may|gi|bn|nhiu|bnhieu|bnh|chua|k|ko|khong|hk|hok|khg|kh|dk k|dc k)([^a-z0-9]|$)/.test(n);
+  const asking = question || /(^|\s)(đâu|j)(\s|$)/.test(raw.toLowerCase().normalize('NFC')) || /\?|(^|[^a-z0-9])(ha|nao|sao|may|gi|bn|nhiu|bnhieu|bnh|chua|k|ko|khong|hk|hok|khg|kh|dk k|dc k)([^a-z0-9]|$)/.test(n);
   // TikTok chặn chữ "cọc" nên khách né đủ kiểu: cok, cốc, cóc, kọc, c.ọ.c, c0c, cooc, "chủ động rồi"
   const PAY = '(?:[ck][o0]{1,3}[ck]h?|[ck][\\s.*_-][o0][\\s.*_-][ck]|ck|chuyen khoan|chuyen tien|bank|bak|chu dong|thanh toan|tt)', DONE = '(?:r|roi|ruj|roj|rui|xong|oy|oi roi)', END = '(?![a-z0-9])';
   out.paid = !/\?|(^|[^a-z0-9])(chua|ha|bn|bao nhieu|nhiu|may|stk|sao|nao|k|ko|khong|hk|hok)([^a-z0-9]|$)/.test(n)
