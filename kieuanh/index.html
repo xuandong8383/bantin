@@ -76,6 +76,7 @@ main{flex:1;max-width:1300px;margin:0 auto;width:100%;padding:4px 12px 28px}
 .it{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:8px 10px;font-weight:700;font-size:15.5px}
 .it .sw{width:30px;height:30px;border-radius:9px;flex:none;display:grid;place-items:center;font:800 11px "Baloo 2";color:#fff}
 .it span{flex:1}.it .p{flex:none;white-space:nowrap;color:var(--mut);font-size:14px}
+.card.said{border:2px solid #0f8a5f}.saidbar{background:#e3f5ec;color:#0b5f42;font-weight:800;font-size:14px;border-radius:12px;padding:8px 12px;margin-bottom:10px}.earbtn{white-space:nowrap}.on .btn+.btn{margin-left:0}
 .cmq{display:block;font-style:normal;font-size:13.5px;color:var(--mut)}.cm.want{background:#fff;border:2px solid var(--bad)}.cm .lb{color:var(--bad);font-weight:800;font-size:13px;display:block}
 .warn{color:var(--bad);font-weight:800;font-size:13px;display:block}
 .dep{display:flex;align-items:center;gap:6px;margin-bottom:12px;flex-wrap:wrap}
@@ -205,7 +206,7 @@ body.tet .empty{border:1.5px dashed #efcf9e}
 <div class="toast" id="toast"></div>
 <div id="print"></div>
 <script src="addr-data.js?v=08556ace"></script><script src="addr.js?v=7d47d725"></script><script src="spx.js?v=07b82e92"></script>
-<script src="web.js?v=81ef44ff"></script>
+<script src="web.js?v=fa246f9c"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -261,7 +262,7 @@ function listen(){B.listen({
  down(){S.status={status:'down'};renderLive()},up(){renderLive()}})}
 
 function groups(st,all){const sts=[].concat(st),m=new Map();for(const o of S.orders){if((!all&&o.live!==S.liveId)||!sts.includes(o.status))continue;if(!m.has(o.payCode))m.set(o.payCode,[]);m.get(o.payCode).push(o)}
- return[...m].map(([code,items])=>({code,items:items.slice().reverse(),c:S.customers[items[0].uniqueId]||{nickname:items[0].nickname},total:items.reduce((s,o)=>s+o.price*o.qty,0),time:Math.min(...items.map(o=>o.time)),paidAt:Math.max(...items.map(o=>o.paidAt||0)),zaloAt:Math.max(...items.map(o=>o.remindAt||o.zaloAt||0)),reminded:items.some(o=>o.remindAt),st:items[0].status,tracking:items[0].tracking||'',gnote:items[0].gnote||'',live:items[0].live,uid:items[0].uniqueId}))}
+ return[...m].map(([code,items])=>({code,items:items.slice().reverse(),c:S.customers[items[0].uniqueId]||{nickname:items[0].nickname},total:items.reduce((s,o)=>s+o.price*o.qty,0),time:Math.min(...items.map(o=>o.time)),paidAt:Math.max(...items.map(o=>o.paidAt||0)),zaloAt:Math.max(...items.map(o=>o.remindAt||o.zaloAt||0)),reminded:items.some(o=>o.remindAt),said:Math.max(...items.map(o=>o.saidAt||0)),st:items[0].status,tracking:items[0].tracking||'',gnote:items[0].gnote||'',live:items[0].live,uid:items[0].uniqueId}))}
 const nameOf=code=>{const o=S.orders.find(x=>x.payCode===code);return o?(S.customers[o.uniqueId]?.nickname||o.nickname):''};
 const tag=c=>c.boom?'<span class="tag boom">Từng bom hàng</span>':(c.lives||[]).some(l=>l!==S.liveId)?'<span class="tag old">Khách quen</span>':'<span class="tag new">Khách mới</span>';
 const PAL=['#ff8a65','#f6a623','#5cc2b3','#7a9cf0','#e87fb0','#a58be0','#4fb36f','#f07167'];
@@ -269,23 +270,23 @@ const hue=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))>>>0;re
 const av=(n,id)=>`<span class="av" style="background:${hue(id||n)}">${esc((String(n||'?').trim()[0]||'?').toUpperCase())}</span>`;
 const k=n=>(n/1000)+'k';
 const wants=c=>{const p=c.parsed||{};return p.cancel?'Khách muốn hủy?':p.want?'Muốn chốt, chưa rõ mẫu hoặc size':''};
-const line=o=>`<div class="it"><span class="sw" style="background:${hue(o.product)}">${esc(o.product||'?')}</span><span>${esc(o.name&&o.name!==o.product&&o.name!=='(chưa rõ mẫu)'?o.name:o.product?'Mẫu '+o.product:'Chưa rõ mẫu')}${o.size?' · size '+esc(o.size):'<em class="warn">chưa có size</em>'}${o.color?' · '+esc(o.color):''}${o.qty>1?' · ×'+o.qty:''}${o.product?'':`<em class="cmq">Khách ghi: “${esc(o.comment)}”</em>`}</span>${o.product?'':`<button class="btn sm" data-ed="${esc(o.code)}" style="margin-left:auto">Điền mẫu</button>`}</div>`;
+const line=o=>`<div class="it"><span class="sw" style="background:${hue(o.product)}">${esc(o.product||'?')}</span><span>${esc(o.name&&o.name!==o.product&&o.name!=='(chưa rõ mẫu)'?o.name:o.product?'Mẫu '+o.product:'Chưa rõ mẫu')}${o.size?' · size '+esc(o.size):'<em class="warn">chưa có size</em>'}${o.color?' · '+esc(o.color):''}${o.qty>1?' · ×'+o.qty:''}${o.product&&o.from&&o.status==='cho'?`<em class="cmq">${esc(o.from)}</em>`:''}${o.product?'':`<em class="cmq">Khách ghi: “${esc(o.comment)}”</em>`}</span>${o.product&&!(o.from&&o.status==='cho')?'':`<button class="btn sm" data-ed="${esc(o.code)}" style="margin-left:auto">${o.product?'Sửa':'Điền mẫu'}</button>`}</div>`;
 const DEPS=[50000,100000,200000];
 const DOTS='<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg>';
 const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';
 const ZALO='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.6 1.4 4.9 3.6 6.5L5 21l3.4-1.7c1.1.3 2.3.5 3.6.5 5.5 0 10-3.9 10-8.6S17.5 3 12 3z"/></svg>';
 const EMPTY_W='<svg viewBox="0 0 120 90" aria-hidden="true"><path d="M60 18a8 8 0 1 1 8 8c-4 0-8 3-8 7v3" fill="none" stroke="#e0bfae" stroke-width="4" stroke-linecap="round"/><path d="M14 74l46-36 46 36z" fill="#fff1e8" stroke="#e0bfae" stroke-width="4" stroke-linejoin="round"/><circle cx="96" cy="22" r="5" fill="#ffd66b"/><circle cx="22" cy="36" r="3" fill="#ffb59c"/></svg>';
 function renderLive(){const s=S.status||{},on=['live','connecting','reconnecting','waiting'].includes(s.status),u=S.settings.username;
- $('#liveBox').innerHTML=on?`<div class="on"><span class="livetag"><i class="pulse"></i>LIVE</span><span>${s.status==='live'?(s.mode==='sim'?'Đang tập với comment giả':'Đang đọc comment'):s.status==='connecting'?'Đang vào phòng live…':s.status==='waiting'?'Chờ @'+esc(s.username||u)+' lên live':'Mất kết nối, đang tự nối lại…'}<small>${s.status==='live'?(s.viewers||0)+' người đang xem':s.status==='reconnecting'?'Đơn vẫn giữ nguyên':s.status==='waiting'?'Chị cứ lên live, khoảng 1 phút là tool tự vào':''}</small></span><button class="btn sm" id="bStop">Dừng</button></div>`
+ $('#liveBox').innerHTML=on?`<div class="on"><span class="livetag"><i class="pulse"></i>LIVE</span><span>${s.status==='live'?(s.mode==='sim'?'Đang tập với comment giả':'Đang đọc comment'):s.status==='connecting'?'Đang vào phòng live…':s.status==='waiting'?'Chờ @'+esc(s.username||u)+' lên live':'Mất kết nối, đang tự nối lại…'}<small>${s.status==='live'?(s.viewers||0)+' người đang xem':s.status==='reconnecting'?'Đơn vẫn giữ nguyên':s.status==='waiting'?'Chị cứ lên live, khoảng 1 phút là tool tự vào':''}${s.status==='live'&&s.ear&&(s.ear.msg||s.ear.on)?'<br>'+esc(s.ear.msg||(s.ear.code?'Chị đang giới thiệu mã '+s.ear.code:'Đang nghe chị đọc mã')):''}</small></span>${s.status==='live'&&s.ear?`<button class="btn sm earbtn" data-ear="${s.ear.on?'':'1'}">${s.ear.on?'Tắt nghe':'Nghe chị đọc mã'}</button>`:''}<button class="btn sm" id="bStop">Dừng</button></div>`
   :s.status==='error'||s.status==='down'?`<div class="on err"><span class="livetag"><i class="pulse"></i>!</span><span>${s.status==='down'?'Mất mạng, tool đang tự nối lại…':esc(s.message)}</span>${s.status==='down'?'':'<button class="btn sm" id="bGo">Thử lại</button>'}</div>`
   :`<button class="go" id="bGo"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span>Bắt đầu đọc live<small>${u?'@'+esc(u):'Chưa có tên TikTok'}</small></span></button>`}
 function renderLists(){
- const W=groups('cho').sort((a,b)=>(!!a.zaloAt-!!b.zaloAt)||(a.zaloAt?a.zaloAt-b.zaloAt:b.time-a.time)),P=groups(['chot','gui','xong']).sort((a,b)=>b.paidAt-a.paidAt);
+ const W=groups('cho').sort((a,b)=>(b.said-a.said)||(!!a.zaloAt-!!b.zaloAt)||(a.zaloAt?a.zaloAt-b.zaloAt:b.time-a.time)),P=groups(['chot','gui','xong']).sort((a,b)=>b.paidAt-a.paidAt);
  const mw='chưa cọc',mp='đã cọc';
  $('#nW').textContent=$('#hW').textContent=W.length;$('#mW').textContent=$('#hWm').textContent=mw;$('#nP').textContent=$('#hP').textContent=P.length;$('#mP').textContent=$('#hPm').textContent=mp;
  const unk=[];
  $('#unk').innerHTML=unk.map(p=>`<div class="alert"><b>Có người chuyển khoản nhưng chưa rõ là ai</b><p>Nội dung ghi: “${esc(p.content)}”. Chị bấm tên khách đã chuyển:</p><div class="opts">${W.slice(0,8).map(g=>`<button class="btn sm" data-as="${esc(p.id)}" data-code="${esc(g.code)}">${esc(g.c.nickname)}</button>`).join('')}<button class="btn sm ghost" data-as="${esc(p.id)}" data-code="bo">Không phải khách live</button></div></div>`).join('');
- $('#wait').innerHTML=W.length?W.map(g=>`<div class="card ${g.c.boom?'boom':''} ${fresh.has(g.code)?'new':''}"><div class="who">${av(g.c.nickname,g.c.uniqueId)}<div><b>${esc(g.c.nickname)}</b><div class="tags">${tag(g.c)}</div></div><span class="when">${ago(g.time)}</span></div>
+ $('#wait').innerHTML=W.length?W.map(g=>`<div class="card ${g.c.boom?'boom':''} ${fresh.has(g.code)?'new':''} ${g.said?'said':''}">${g.said?`<div class="saidbar">Khách báo đã cọc lúc ${hhmm(g.said)}. Thấy tiền thì bấm Tiền về</div>`:''}<div class="who">${av(g.c.nickname,g.c.uniqueId)}<div><b>${esc(g.c.nickname)}</b><div class="tags">${tag(g.c)}</div></div><span class="when">${ago(g.time)}</span></div>
   <div class="items">${g.items.map(line).join('')}</div>
   <div class="sum">${waitTag(g)}<span>Mã: ${esc(g.code)}</span></div>
   <div class="acts a3">${g.zaloAt?`<button class="btn zalo out" data-zl="${esc(g.code)}" data-rm="1">${ZALO}Nhắc khách</button>`:`<button class="btn zalo" data-zl="${esc(g.code)}">${ZALO}Gửi Zalo</button>`}<button class="btn tea" data-paid1="${esc(g.code)}">${CHECK}Tiền về</button><button class="btn" data-more="${esc(g.code)}" aria-label="Khác">${DOTS}</button></div></div>`).join('')
@@ -297,7 +298,7 @@ function renderLists(){
   <div class="acts"><button class="btn" data-zl="${esc(g.code)}">${ZALO}Tin Zalo</button><button class="btn" data-more="${esc(g.code)}">Khác</button></div></div>`).join('')
   :`<div class="empty">${EMPTY_W}Chưa có khách nào chuyển tiền.</div>`;
  const L=S.comments.slice(-120).reverse();$('#hC').textContent=S.comments.length+' comment';
- $('#cms').innerHTML=L.length?L.map(c=>`<div class="cm ${c.orderCode&&c.orderCode!=='dup'?'o':!c.orderCode&&wants(c)?'want':''}">${av(c.nickname,c.uniqueId)}<span class="t"><b>${esc(c.nickname)}</b>${esc(c.comment)}${!c.orderCode&&wants(c)?`<span class="lb">${wants(c)}</span>`:''}</span>${c.orderCode==='dup'?'<span class="m">trùng</span>':c.orderCode?'<span class="ok">✓ lên đơn</span>':`<button class="btn sm" data-mk="${esc(c.id)}">Lên đơn</button>`}</div>`).join(''):`<div class="empty">${EMPTY_W}Comment mới nhất hiện trên cùng.</div>`;
+ $('#cms').innerHTML=L.length?L.map(c=>`<div class="cm ${c.orderCode&&c.orderCode!=='dup'?'o':!c.orderCode&&wants(c)?'want':''}">${av(c.nickname,c.uniqueId)}<span class="t"><b>${esc(c.nickname)}</b>${esc(c.comment)}${!c.orderCode&&wants(c)?`<span class="lb">${wants(c)}</span>`:''}</span>${c.orderCode==='dup'?'<span class="m">trùng</span>':c.orderCode?'<span class="ok">✓ '+(c.said?'báo đã cọc':'lên đơn')+'</span>':`<button class="btn sm" data-mk="${esc(c.id)}">Lên đơn</button>`}</div>`).join(''):`<div class="empty">${EMPTY_W}Comment mới nhất hiện trên cùng.</div>`;
  renderQL();setTimeout(()=>fresh.clear(),1300)}
 function waitTag(g){if(!g.zaloAt)return'<span class="todo">Chưa gửi Zalo</span>';const m=Math.floor((Date.now()-g.zaloAt)/60000);return `<span class="waittag ${m>=15?'late':''}">${g.reminded?'Đã nhắc':'Đã gửi Zalo'} ${hhmm(g.zaloAt)}${m>=15?' · chờ '+m+' phút':''}</span>`}
 function missBtn(g){const c=g.c||{},need=[!(c.phone||g.items[0].phone)&&'SĐT',!c.addr&&'địa chỉ'].filter(Boolean);return need.length&&g.st!=='xong'?`<button class="miss" data-cust="${esc(g.uid)}">Chưa có ${need.join(', ')} · bấm để nhập</button>`:''}
@@ -542,7 +543,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  else if('close' in d)close();
  else if(d.sdep){panel.querySelector('[name=deposit]').value=d.sdep;panel.querySelectorAll('[data-sdep]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  else if(d.dep){S.orders.filter(o=>o.payCode===d.code).forEach(o=>o.deposit=+d.dep);renderLists();await api('/api/group/'+encodeURIComponent(d.code)+'/deposit',{deposit:+d.dep})}
- else if(d.zl){const nk=S.orders.find(o=>o.payCode===d.zl&&o.status==='cho'&&!o.product);if(nk){editItem(nk);toast('Điền mã mẫu trước rồi gửi Zalo nhé')}else sendZalo(d.zl,!!d.rm)}
+ else if('ear' in d){await api('/api/nghe',{on:!!d.ear})} else if(d.zl){const nk=S.orders.find(o=>o.payCode===d.zl&&o.status==='cho'&&!o.product);if(nk){editItem(nk);toast('Điền mã mẫu trước rồi gửi Zalo nhé')}else sendZalo(d.zl,!!d.rm)}
  else if('zin' in d)zaloIn();
  else if(d.zp){ZD.pick=d.zp;ZD.color='';panel.querySelectorAll('[data-zp]').forEach(x=>x.setAttribute('aria-pressed',x===b));zSizes()}
  else if(d.zc!=null){ZD.color=d.zc;zSizes()}

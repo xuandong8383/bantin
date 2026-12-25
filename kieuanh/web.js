@@ -8,11 +8,47 @@ const SIZE_WORDS = new Set(['s', 'sz', 'size', 'sai', 'si', 'co']);
 // Không có danh sách mẫu thì mọi mã dạng chữ + số (V01, k3, A12) chị đọc trên live đều được nhận.
 // Các chữ dưới đây hay đứng trước số nhưng không phải mã mẫu.
 const NOT_CODE = new Set([...SIZE_WORDS, 'ck', 'coc', 'bank', 'be', 'bo', 'x', 'sl', 'so', 'sdt', 'dt', 'kg', 'cm', 'tuoi', 'th', 'thang', 'lay', 'chot', 'dat', 'mua', 'cho', 'ib', 'ok', 'e', 'c', 'a', 'em', 'chi', 'anh', 'con', 'mau', 'ma', 'tr', 'ng', 'gia', 'bn', 'ngay', 'luc', 'xl', 'xs', 'xxl', 'lan', 'cai', 'chiec', 'set', 'sp', 'nam', 'nu', 'top', 'mx', 'dc', 'nha', 'nhe', 'voi', 'va', 'ship', 'tang', 'so', 'stk']);
-for (const c of ['ngo', 'ngach', 'hem', 'kiet', 'ql', 'tl', 'dt', 'quan', 'phuong', 'khu', 'toa', 'thon', 'xom', 'ap', 'doi', 'km', 'block', 'phong']) NOT_CODE.add(c); // chữ hay gặp trong địa chỉ
+for (const c of ['ngo', 'ngach', 'hem', 'kiet', 'ql', 'tl', 'dt', 'quan', 'phuong', 'khu', 'toa', 'thon', 'xom', 'ap', 'doi', 'km', 'block', 'phong', 've', 'lop', 'tam', 'hon', 'gan', 'cao', 'dai', 'nang', 'duoi', 'tren', 'qua', 'cok', 'koc', 'kg', 'ki', 'ky', 'hai', 'ba']) NOT_CODE.add(c); // chữ hay gặp trong địa chỉ
 for (const c of ['hong', 'trang', 'den', 'do', 'vang', 'xanh', 'mint', 'kem', 'nau', 'xam', 'ghi', 'tim', 'cam', 'ruoc', 'reu', 'hoa', 'ke', 'than', 'duong', 'la', 'ngoc', 'size', 'mau', 'pastel', 'caro']) NOT_CODE.add(c);
 const KID_SIZE = n => n >= 50 && n <= 170;
 const COLORS = ['hồng', 'trắng', 'đen', 'đỏ', 'đô', 'vàng', 'xanh dương', 'xanh lá', 'xanh ngọc', 'xanh than', 'xanh', 'mint', 'be', 'kem', 'nâu', 'xám', 'ghi', 'tím', 'cam', 'ruốc', 'rêu', 'bò', 'pastel', 'kẻ', 'caro', 'hoa'];
 const fmtCode = (l, d) => l.toUpperCase() + String(Number(d)).padStart(2, '0');
+
+// Mã 3 số khách gõ trơ trọi ("325 còn k", "335 73"): lớn hơn mọi size nên không lẫn, chỉ cần loại số tiền, cân nặng, số nhà
+function bareCode(raw) {
+  const n = normalize(raw);
+  if (/(^|[^a-z])(duong|phuong|xa|huyen|quan\s?\d+|tinh|thon|xom|ngo|ngach|hem|kiet|tp|thanh pho|so nha|toa|can ho)([^a-z]|$)/.test(n)) return null;
+  for (const m of String(raw).matchAll(/(?<![\p{L}\d.,\/])(17[1-9]|1[89]\d|[2-9]\d\d)(?![\d\/]|[.,]\d|\s*(?:k|kg|cm|gr?|nghìn|ngàn|nghin|ngan|đ|tr|vnd|người|like|tim)(?!\p{L}))/giu)) {
+    const next = String(raw).slice(m.index + 3).match(/^\s+(\p{L}+)/u)?.[1] || '';
+    if (/^\p{Lu}\p{Ll}/u.test(next) && !/^(size|sz|mau|nha|nhe|den|do|trang|con|cho|bao|co|chot|lay|de|a)$/.test(normalize(next))) continue; // "345 Trần Hưng Đạo"
+    return m;
+  }
+  return null;
+}
+// Cân nặng khách ghi thay cho size: 11kg, 10kí, 10ki5, 12-14kg
+function weightOf(n) {
+  let m = n.match(/(?<![0-9.,])(\d{1,2})\s*(?:-|,|den|toi)\s*(\d{2})\s*(?:kg|ki|ky|kilo)(?![a-z])/); if (m) return m[1] + '-' + m[2] + 'kg';
+  m = n.match(/(?<![0-9.,])(\d{1,2})(?:[.,](\d))?\s*(?:kg|ki|ky|kilo)(\d)?(?![a-z0-9])/); if (!m) return '';
+  return Number(m[1]) >= 3 && Number(m[1]) <= 60 ? m[1] + (m[2] || m[3] ? '.' + (m[2] || m[3]) : '') + 'kg' : '';
+}
+// Mã chị vừa đọc trên live, lấy từ chữ máy nghe được: "mã ba hai lăm", "mẫu 325", "set 325"
+function heardCode(text) {
+  const D = { 'không': 0, 'một': 1, 'mốt': 1, 'hai': 2, 'ba': 3, 'bốn': 4, 'tư': 4, 'năm': 5, 'lăm': 5, 'nhăm': 5, 'sáu': 6, 'bảy': 7, 'bẩy': 7, 'tám': 8, 'chín': 9, 'linh': 0, 'lẻ': 0 };
+  const w = String(text || '').normalize('NFC').toLowerCase().replace(/[.,!?:]/g, ' ').split(/\s+/).filter(Boolean); let got = '';
+  for (let i = 0; i < w.length; i++) {
+    const strongWord = /^(mã|mẫu)$/.test(w[i]); if (!strongWord && !/^(set|sét|sett|bộ|con|em)$/.test(w[i])) continue;
+    let j = i + 1, d = ''; if (w[j] === 'số') j++;
+    for (; j < w.length && d.length < 4; j++) {
+      if (/^\d+$/.test(w[j])) d += w[j]; else if (w[j] in D) d += D[w[j]];
+      else if (w[j] === 'mười') d += D[w[j + 1]] !== undefined ? '1' : '10';
+      else if (w[j] === 'mươi') { if (D[w[j + 1]] === undefined) d += '0'; } else if (w[j] === 'trăm') { if (D[w[j + 1]] === undefined && !/^\d/.test(w[j + 1] || '')) d += '00'; } else break;
+    }
+    if (!d || d.length > 3 || /^(k|nghìn|ngàn|cành|triệu|kg|ký|kí|cân|cái|bộ|màu|món|size|chi|lớp|người|tuổi|tháng)$/.test(w[j] || '')) continue;
+    if (!strongWord && !(d.length === 3 && Number(d) > 170)) continue;
+    got = String(Number(d));
+  }
+  return got === '0' ? '' : got;
+}
 
 function parseComment(text, products, settings = {}) {
   const raw = String(text || '');
@@ -36,9 +72,10 @@ function parseComment(text, products, settings = {}) {
     const p = byKey.get(m[2] + Number(m[3]));
     if (p) { out.product = p.code; codeSpan = m[0]; break; }
   }
-  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:ma|mau)\s*(?:so\s*)?(\d{1,3})(?![0-9])|(^|[^a-z0-9])so\s+(\d{1,2})(?![0-9])/); if (m) { out.product = '#' + Number(m[2] || m[4]); out.freeCode = true; codeSpan = m[0]; } }
+  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:ma|mau)\s*(?:so\s*)?(\d{1,3})(?![0-9])|(^|[^a-z0-9])so\s+(\d{1,2})(?![0-9])/); if (m) { out.product = '' + Number(m[2] || m[4]); out.freeCode = true; codeSpan = m[0]; } }
+  if (!out.product) { const m = bareCode(pm && out.phone ? raw.replace(pm[0], ' ') : raw); if (m) { out.product = '' + Number(m[1]); out.freeCode = true; codeSpan = m[1]; } }
   // "sp 5", "set 3", "15 sz 100", "7 size 130": số đứng một mình trước size cũng là mã chị đọc
-  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:sp|set|kieu)\s*(?:so\s*)?(\d{1,2})(?![0-9])/) || rest.match(/(^)\s*(\d{1,2})(?=\s*(?:size|sz)\s*\d)/) || rest.match(/(^|[^a-z0-9])([1-4]\d)(?=\s*(?:size|sz)\s*\d)/); if (m) { out.product = '#' + Number(m[2]); out.freeCode = true; codeSpan = m[0]; } }
+  if (!out.product) { const m = rest.match(/(^|[^a-z0-9])(?:sp|set|kieu)\s*(?:so\s*)?(\d{1,2})(?![0-9])/) || rest.match(/(^)\s*(\d{1,2})(?=\s*(?:size|sz)\s*\d)/) || rest.match(/(^|[^a-z0-9])([1-4]\d)(?=\s*(?:size|sz)\s*\d)/); if (m) { out.product = '' + Number(m[2]); out.freeCode = true; codeSpan = m[0]; } }
   if (!out.product) for (const m of rest.matchAll(/(^|[^a-z0-9])([a-z]{1,3})\s?(\d{1,3})(?![0-9])/g)) {
     if (NOT_CODE.has(m[2]) && !(['a', 'c', 'e', 'em', 'chi'].includes(m[2]) && /[a-z]\d/.test(m[0]))) continue;
     out.product = fmtCode(m[2], m[3]); out.freeCode = true; codeSpan = m[0]; break;
@@ -53,12 +90,15 @@ function parseComment(text, products, settings = {}) {
 
   // 3. Size: ưu tiên số đứng sau "size/sz/s", sau đó số trùng với size của mẫu
   const allSizes = new Set(out.freeCode ? [] : (prod ? prod.sizes : products.flatMap(p => p.sizes)).map(s => normalize(s)));
-  const sm = rest.match(/(?:size|sai|sz|si|s|co)\s*[:.]?\s*(\d{2,3}|xs|s|m|l|xl|xxl)(?![0-9a-z])/);
+  const sm = rest.match(/(?:size|sai|sz|si|s|co)\s*[:.]?\s*(\d{2,3}|xs|s|m|l|xl|xxl)(?![0-9a-z]|[.,]\d|\s*(?:-\s*\d+\s*)?(?:kg|ki|ky|kilo)(?![a-z]))/);
   if (sm && (allSizes.size === 0 || allSizes.has(sm[1]))) out.size = sm[1].toUpperCase();
   else {
-    for (const m of rest.matchAll(/(?<![0-9.,])(\d{2,3})(?![0-9]|k(?![a-z])|\s?(?:kg|nghin|ngan|tuoi|thang|phut|vnd|tr)(?![a-z])|[.,]\d)/g)) if (allSizes.size ? allSizes.has(m[1]) : KID_SIZE(Number(m[1]))) { out.size = m[1]; break; }
+    for (const m of rest.matchAll(/(?<![0-9.,])(\d{2,3})(?![0-9]|k(?![a-z])|\s?(?:kg|ki|ky|nghin|ngan|tuoi|thang|phut|vnd|tr)(?![a-z])|[.,]\d)/g)) if (allSizes.size ? allSizes.has(m[1]) : KID_SIZE(Number(m[1]))) { out.size = m[1]; break; }
     if (!out.size) { const lm = rest.match(/(?:^|\s)(xs|xl|xxl|m|l)(?:\s|$)/); if (lm && allSizes.has(lm[1])) out.size = lm[1].toUpperCase(); }
   }
+
+  out.sizeSaid = /^\s*(?:(?:e|em|c|chi)\s+)?(?:lay\s+)?(?:size|sz|sai)\s*\d/.test(rest);
+  if (!out.size) { const kg = weightOf(rest); if (kg) out.size = kg; }
 
   // 4. Màu
   // Khách gõ có dấu thì so có dấu (tránh nhầm "bé" với màu "be"), gõ không dấu thì so không dấu.
@@ -79,12 +119,21 @@ function parseComment(text, products, settings = {}) {
   const question = priceAsk || (/\?|(^|[^a-z0-9])(ko|khong|k|hok|nao a)([^a-z0-9]|$)/.test(n) && !out.keyword);
   // "hủy V01", "k lấy V01 nữa": không lên đơn, để chị xem
   out.cancel = /(^|[^a-z])(huy|xa don|xa hang)([^a-z]|$)|(^|[^a-z0-9])(k|ko|khong|hok|hong)\s+(lay|chot|mua|dat)([^a-z]|$)/.test(accented ? n.replace(/(^|[^a-z])hong(?=[^a-z]|$)/g, '$1') : n);
-  const strong = /(^|[^a-z])(chot|lay|dat|mua)([^a-z]|$)/.test(n);
+  // Khách hay ghi "để em", "để c size 100" thay cho chữ chốt
+  const keepMe = /(^|[^a-z])de\s+(?:cho\s+)?(e|em|c|chi|m|minh)(?![a-z])(?!\s+(xem|hoi|nghi|tinh|coi|do|suy|ngam|ib|nhan|can|ck|coc))/.test(n);
+  const strong = /(^|[^a-z])(chot|lay|dat|mua)([^a-z]|$)/.test(n) || keepMe;
+  const asking = question || /\?|(^|[^a-z0-9])(ha|nao|sao|may|gi|bn|nhiu|bnhieu|bnh|chua|k|ko|khong|hk|hok|khg|kh|dk k|dc k)([^a-z0-9]|$)/.test(n);
+  // TikTok chặn chữ "cọc" nên khách né đủ kiểu: cok, cốc, cóc, kọc, c.ọ.c, c0c, cooc, "chủ động rồi"
+  const PAY = '(?:[ck][o0]{1,3}[ck]h?|[ck][\\s.*_-][o0][\\s.*_-][ck]|ck|chuyen khoan|chuyen tien|bank|bak|chu dong|thanh toan|tt)', DONE = '(?:r|roi|ruj|roj|rui|xong|oy|oi roi)', END = '(?![a-z0-9])';
+  out.paid = !/\?|(^|[^a-z0-9])(chua|ha|bn|bao nhieu|nhiu|may|stk|sao|nao|k|ko|khong|hk|hok)([^a-z0-9]|$)/.test(n)
+    && new RegExp('(^|[^a-z0-9])(?:(?:da|vua|moi)\\s+' + PAY + '|' + PAY + '(?:\\s+[a-z0-9]+){0,3}?\\s*' + DONE + ')' + END).test(n);
+  // Chỉ nói chốt, không kèm mã hay size: máy sẽ ghép với mã khách hỏi trước đó hoặc mã chị vừa đọc
+  out.buy = strong && !asking && !out.cancel && (/(^|[^a-z])chot([^a-z]|$)/.test(n) || keepMe || n.trim().split(/\s+/).length <= 5);
   // "chốt size 100" lúc chị đang giới thiệu một mẫu: vẫn lên thẻ, ghi rõ là chưa biết mẫu
-  const vague = !out.product && strong && !!out.size && !question && !/\?|(^|[^a-z0-9])(nao|sao|the nao|may|con|k|ko|khong|hok)([^a-z0-9]|$)/.test(n);
+  const vague = !out.product && strong && !!out.size && !asking && !/(^|[^a-z0-9])con([^a-z0-9]|$)/.test(n);
   if (vague) out.missing.push('mẫu');
-  out.want = strong && !question;
-  out.isOrder = !out.cancel && (vague || !!out.product && !question && (out.keyword || !!out.size || !!out.phone));
+  out.want = strong && !asking;
+  out.isOrder = !out.cancel && (vague || !!out.product && !question && (strong || !/(^|[^a-z0-9])(xem|ha|nao|sao|may|gi|chua|hk|khg|nhiu|bnhieu|con)([^a-z0-9]|$)/.test(n)) && (out.keyword || keepMe || !!out.size || !!out.phone));
   if (out.isOrder && out.product) { if (prod && prod.sizes.length && !out.size) out.missing.push('size'); if (prod && prod.colors.length > 1 && !out.color) out.missing.push('màu'); }
   out.question = question;
   return out;
@@ -94,7 +143,7 @@ function parseComment(text, products, settings = {}) {
 function parseItems(text, products, settings = {}) {
   const src = String(text || '').normalize('NFC').replace(/(?:\+?84|0)(?:[\s.\-]?\d){9}/g, ' ');
   const out = [];
-  const CODE = /(?<![\p{L}\d])(?:(?:mã|mẫu|ma|mau)\s*(?:số\s*|so\s*)?\d{1,3}|\p{L}{1,3}\d{1,3})(?!\d)/giu;
+  const CODE = /(?<![\p{L}\d])(?:(?:mã|mẫu|ma|mau)\s*(?:số\s*|so\s*)?\d{1,3}|\p{L}{1,3}\d{1,3}|(?<![.,\/])(?:17[1-9]|1[89]\d|[2-9]\d\d)(?!\s*(?:k|kg|cm|nghìn|ngàn|đ)(?!\p{L})))(?!\d)/giu;
   for (const piece of src.split(/\n|,|;|\+|(?<=\s)(?:và|va|với|voi)(?=\s)/i)) {
     const cuts = [...piece.matchAll(CODE)].filter(m => parseComment(m[0], products, settings).product).map(m => m.index);
     const parts = cuts.length < 2 ? [piece] : cuts.map((c, i) => (i ? '' : piece.slice(0, c)) + piece.slice(c, cuts[i + 1]));
@@ -244,6 +293,7 @@ window.WEB = (() => {
     mark = [...all, ...cm].reduce((m, r) => r.updated_at > m ? r.updated_at : m, '1970-01-01T00:00:00+00:00');
     for (const r of back) { ver.delete(keyOf(r.kind, r.id)); apply({ ...r, updated_at: 'may-nay' }, true); const o = r.kind === 'order' ? db.orders.find(x => x.code === r.id) : r.kind === 'customer' ? db.customers[r.id] : r.kind === 'setting' ? db.settings : r.kind === 'product' ? { list: db.products } : r.kind === 'cmt' ? r.data : null; if (o) touch(r.kind, r.id, o); }
     lastPull = Date.now();
+    if (!meta.reader || meta.reader === ME) catchUp();
     // Lỡ tải lại trang giữa buổi live: tự đọc tiếp, không bắt chị bấm lại
     if (meta.reader === ME && (meta.status === 'waiting' || meta.lastLive && Date.now() - meta.lastLive.at < 10 * 60000)) later(() => { if (!wantConnected && live.mode !== 'sim') connect().catch(e => console.error(e)); }, 300);
   }
@@ -275,8 +325,8 @@ window.WEB = (() => {
   function follow() { live.mode = 'xem'; live.viewers = meta.viewers || 0; live.likes = meta.likes || 0; live.startedAt = meta.startedAt; set(meta.status || 'live', 'Đang đọc comment ở máy khác'); }
 
   // ---------- Khách và đơn (giữ nguyên cách làm của tool cũ) ----------
-  const status = () => ({ status: live.status, message: live.message, viewers: live.viewers, likes: live.likes, mode: live.mode, username: db.settings.username, startedAt: live.startedAt });
-  const set = (s, m) => { live.status = s; live.message = m; emit('status', status()); if (amReader()) saveMeta({ status: s }); };
+  const status = () => ({ status: live.status, message: live.message, viewers: live.viewers, likes: live.likes, mode: live.mode, username: db.settings.username, startedAt: live.startedAt, ear: SR && live.mode && live.mode !== 'xem' ? { on: earOn, code: heard && Date.now() - heard.at < HEARD ? heard.code : '', msg: earMsg } : null });
+  const set = (s, m) => { live.status = s; live.message = m; emit('status', status()); if (amReader()) saveMeta({ status: s }); if (s === 'live') later(listenLoop, 0); else if (ear && !['reconnecting', 'connecting'].includes(s)) { const r = ear; ear = null; try { r.abort(); } catch {} } };
   function customer(u) {
     const id = u.uniqueId || 'u' + (u.userId || Math.random());
     let c = db.customers[id];
@@ -297,12 +347,12 @@ window.WEB = (() => {
     const items = parseItems(text, db.products, db.settings);
     return { phone: all.phone, items };
   }
-  function createOrder(c, p, comment, manual = false, msgId = '') {
-    const now = Date.now();
-    const dup = db.orders.find(o => o.uniqueId === c.uniqueId && o.product === p.product && (o.size || '') === (p.size || '') && o.live === liveId && now - o.time < 90000 && o.status !== 'huy');
+  function createOrder(c, p, comment, manual = false, msgId = '', now = Date.now()) {
+    const dup = db.orders.find(o => o.uniqueId === c.uniqueId && o.product === p.product && (o.size || '') === (p.size || '') && o.live === liveId && now - o.time < (manual ? 90000 : 600000) && o.status !== 'huy');
     if (dup && !manual) { dup.repeats = (dup.repeats || 0) + 1; emit('order', dup); touch('order', dup.code, dup); return null; }
     const prod = db.products.find(x => x.code === p.product) || {};
     const o = { code: nextCode(), uniqueId: c.uniqueId, nickname: c.nickname, product: p.product || '', name: prod.name || p.product || '(chưa rõ mẫu)', size: p.size || '', color: p.color || '', qty: p.qty || 1, price: prod.price || 0, phone: p.phone || c.phone || '', status: 'cho', comment: comment || '', time: now, live: liveId, missing: p.missing || [], manual, repeats: 0, paid: 0, msgId };
+    if (p.from) o.from = p.from;
     const open = db.orders.find(x => x.uniqueId === c.uniqueId && x.live === liveId && x.status === 'cho');
     o.payCode = open ? open.payCode : o.code; o.deposit = open ? (open.deposit || db.settings.deposit) : db.settings.deposit;
     db.orders.unshift(o); c.totalOrders++;
@@ -311,22 +361,89 @@ window.WEB = (() => {
   }
   const seen = new Set(store.get('ka_seen') || []);
   function see(id) { seen.add(id); if (seen.size > 3000) { const L = [...seen].slice(-1500); seen.clear(); L.forEach(x => seen.add(x)); } }
+  // ---------- Tự ghép đơn: khách hay nói làm nhiều câu ("215 ạ", "11kg size gì", "e chốt nhé", "cok rồi") ----------
+  const minds = new Map(), FRESH = 15 * 60000, HEARD = 3 * 60000;
+  let heard = null; // mã chị vừa đọc trên live, khi bật nghe
+  const heardAt = t => heard && t >= heard.at && t - heard.at < HEARD ? heard.code : '';
+  function think(c, item, act) {
+    const p = item.parsed, t = item.time, m = minds.get(c.uniqueId) || {}; minds.set(c.uniqueId, m);
+    const mine = () => db.orders.filter(o => o.uniqueId === c.uniqueId && o.live === liveId && o.status !== 'huy').sort((a, b) => b.time - a.time);
+    const learn = () => { if (p.product && !p.cancel) { m.code = p.product; m.codeAt = t; m.codeText = item.comment; } if (p.size && !p.cancel) { m.size = p.size; m.sizeAt = t; } };
+    if (!act || item.orderCode || p.cancel) return learn();
+    const oldCode = m.code && t - m.codeAt < FRESH ? m.code : '', oldSize = m.size && t - m.sizeAt < FRESH ? m.size : '';
+    // Bù mẫu và size còn thiếu từ lời khách nói trước đó, không có thì lấy mã chị vừa đọc
+    const fill = (x, guess = true) => {
+      x = { ...x };
+      if (!x.product) { if (oldCode) { x.product = oldCode; x.from = 'Khách nhắc mẫu này trước đó: “' + String(m.codeText).slice(0, 80) + '”'; } else if (guess && heardAt(t)) { x.product = heardAt(t); x.from = 'Theo mã chị vừa đọc trên live'; } }
+      if (!x.size && oldSize && (!m.codeAt || x.product === m.code || !m.code)) x.size = oldSize;
+      x.missing = [!x.product && 'mẫu', !x.size && 'size'].filter(Boolean); return x;
+    };
+    const change = (o, d) => { Object.assign(o, d); if ('product' in d) o.name = db.products.find(x => x.code === o.product)?.name || o.product; o.missing = [!o.product && 'mẫu', !o.size && 'size'].filter(Boolean); touch('order', o.code, o); emit('order', o); };
+    const last = mine().find(o => o.status === 'cho');
+    const blank = last && !last.product && t - last.time < FRESH ? last : null;
+    let hit = null;
+    if (p.isOrder) {
+      // Một comment chốt nhiều mẫu ("lấy K03 size 90, B02 size 80") thì lên đủ từng món, chung một thẻ khách
+      let its = parseItems(item.comment, db.products, db.settings);
+      its = (its.length > 1 ? its.map(x => ({ ...x, phone: p.phone })) : [p]).map(x => fill(x));
+      const x = its[0];
+      if (its.length === 1 && blank && (!x.product || !blank.size || !x.size || blank.size === x.size)) { change(blank, { product: x.product || '', size: x.size || blank.size, color: x.color || blank.color, ...(x.from ? { from: x.from } : {}) }); hit = blank.code; }
+      else { const same = its.length === 1 && x.product && last && last.product === x.product && !last.size && x.size ? last : null;
+        if (same) { change(same, { size: x.size, color: x.color || same.color }); hit = same.code; }
+        else { const o = its.map(y => createOrder(c, y, item.comment, false, item.id, t)).find(Boolean); hit = o ? o.code : 'dup'; } }
+    } else if (p.product && !p.question && blank) { change(blank, { product: p.product, size: p.size || blank.size }); hit = blank.code; }
+    else if (p.sizeSaid && last && !last.manual && t - last.time < FRESH && (!last.size || /kg$/.test(last.size)) && !p.product) { change(last, { size: p.size }); hit = last.code; }
+    else if (p.buy) {
+      const all = mine(), done = all.find(o => t - o.time < 30 * 60000), x = fill({ product: '', size: '', color: p.color, qty: 1, phone: p.phone });
+      // Vừa có đơn rồi mà nói "chốt nha", "để e" thì là nhắc lại, trừ khi khách mới nhắc sang mẫu khác
+      if (done && (!oldCode || m.codeAt <= done.time || all.some(o => o.product === oldCode))) { if (!done.product && x.product) change(done, { product: x.product, size: done.size || x.size, from: x.from }); hit = done.code; }
+      else { const o = createOrder(c, x, item.comment, false, item.id, t); hit = o ? o.code : 'dup'; }
+    }
+    if (p.paid) {
+      let g = mine();
+      if (!g.length) { const o = createOrder(c, fill({ product: '', size: '', qty: 1, phone: p.phone }, false), item.comment, false, item.id, t); if (o) g = [o]; }
+      g.filter(o => o.status === 'cho').forEach(o => change(o, { saidAt: t })); item.said = true; if (g.length) hit = hit || g[0].code;
+    }
+    if (hit) item.orderCode = hit;
+    learn(); return hit;
+  }
+  // Tải lại trang: đọc lại comment của buổi này để nhớ ai đang hỏi mẫu nào; bản mới thì lên bù đơn bị sót
+  const BRAIN = 2;
+  function catchUp() {
+    if (!liveId || simOn()) return; minds.clear(); const act = meta.brain !== BRAIN;
+    for (const cm of [...live.comments].sort((a, b) => a.time - b.time)) {
+      const c = db.customers[cm.uniqueId] || customer({ uniqueId: cm.uniqueId, nickname: cm.nickname });
+      if (act && !cm.orderCode) { cm.parsed = parseComment(cm.comment, db.products, db.settings); think(c, cm, true); touch('cmt', cm.id, cm); } else think(c, cm, false);
+    }
+    if (act) saveMeta({ brain: BRAIN });
+  }
   function onChat({ user, comment, msgId }) {
     if (msgId) { if (seen.has(msgId)) return; see(msgId); }
     const c = customer(user); c.comments++; c._lc = (c._lc || 0) + 1;
     const parsed = parseComment(comment, db.products, db.settings);
     if (parsed.phone && !c.phone) { c.phone = parsed.phone; touch('customer', c.uniqueId, c); }
     const item = { id: msgId || ME + Date.now() + Math.random().toString(36).slice(2, 6), uniqueId: c.uniqueId, nickname: c.nickname, comment, time: Date.now(), parsed, orderCode: null, live: liveId };
-    if (parsed.isOrder) {
-      // Một comment chốt nhiều mẫu ("lấy K03 size 90, B02 size 80") thì lên đủ từng món, chung một thẻ khách
-      let its = parseItems(comment, db.products, db.settings);
-      its = its.length > 1 ? its.map(x => ({ ...x, phone: parsed.phone, missing: x.size ? [] : ['size'] })) : [parsed];
-      const made = its.map(x => createOrder(c, x, comment, false, msgId || '')), o = made.find(Boolean); item.orderCode = o ? o.code : 'dup';
-      if (o && simOn() && o.payCode === o.code && Math.random() < .67) later(() => simOn() && live.status === 'live' && markPaid(o.payCode), 8000 + Math.random() * 12000);
-    }
+    think(c, item, true);
+    const o = simOn() && db.orders.find(x => x.code === item.orderCode);
+    if (o && o.payCode === o.code && Math.random() < .67) later(() => simOn() && live.status === 'live' && markPaid(o.payCode), 8000 + Math.random() * 12000);
     live.comments.push(item); if (live.comments.length > 600) live.comments.shift();
     touch('cmt', item.id, item); emit('comment', item); emit('customer', withStats(c));
   }
+
+  // ---------- Nghe chị đọc mã (micro của máy, tiếng Việt, chức năng có sẵn của Chrome) ----------
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  let ear = null, earOn = store.get('ka_nghe') === true, earMsg = '', earJob = null;
+  const earLive = () => earOn && live.status === 'live' && live.mode !== 'xem' && live.mode !== '';
+  function listenLoop() {
+    if (!SR || ear || !earLive()) return;
+    const r = ear = new SR(); r.lang = 'vi-VN'; r.continuous = true; r.interimResults = true;
+    r.onresult = e => { for (let i = e.resultIndex; i < e.results.length; i++) { const x = heardCode(e.results[i][0].transcript); if (x) { const changed = !heard || heard.code !== x; heard = { code: x, at: Date.now() }; if (changed) emit('status', status()); } } };
+    r.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') { earOn = false; store.set('ka_nghe', null); earMsg = e.error === 'audio-capture' ? 'Máy này không có micro' : 'Chrome chưa cho dùng micro'; } else earMsg = e.error === 'network' ? 'Mạng yếu, chưa nghe được' : ''; emit('status', status()); };
+    r.onend = () => { if (ear === r) ear = null; cancel(earJob); if (earLive()) earJob = later(listenLoop, earMsg ? 5000 : 300); };
+    try { r.start(); earMsg = ''; } catch { ear = null; }
+  }
+  function setEar(on) { earOn = !!on; earMsg = ''; store.set('ka_nghe', earOn ? true : null); if (!earOn) { heard = null; const r = ear; ear = null; try { r?.abort(); } catch {} } else listenLoop(); emit('status', status()); }
+
   function onShare(user) { const c = customer(user); c.shares++; c._ls = (c._ls || 0) + 1; emit('customer', withStats(c)); }
   function markPaid(payCode) {
     const g = db.orders.filter(o => o.payCode === payCode && o.status === 'cho'); if (!g.length) return false;
@@ -354,10 +471,10 @@ window.WEB = (() => {
     hangUp(); clearSim(); await pull();
     if (name !== db.settings.username) { db.settings.username = name; touch('setting', 'main', db.settings); }
     const L = meta.lastLive;
-    if (liveId && L && L.username === name && Date.now() - L.at < 90 * 60000) { live.mode = 'tiktok'; live.startedAt = meta.startedAt || Date.now(); } else { newLive('tiktok'); tidy(); }
+    if (liveId && L && L.username === name && Date.now() - L.at < 90 * 60000) { live.mode = 'tiktok'; live.startedAt = meta.startedAt || Date.now(); } else { newLive('tiktok'); tidy(); minds.clear(); meta.brain = BRAIN; }
     wantConnected = true; everLive = false; tries = 0; waited = 0;
     saveMeta({ reader: ME, liveId, startedAt: live.startedAt, viewers: 0 }); emit('reset', {});
-    dial();
+    catchUp(); dial();
   }
   const tidy = () => call(REST + 'docs?kind=eq.cmt&updated_at=lt.' + encodeURIComponent(new Date(Date.now() - 2 * 864e5).toISOString()), { method: 'DELETE' }).catch(() => {});
   function hangUp() { wantConnected = false; gen++; cancel(retryJob); cancel(waitJob); if (ws) { try { ws.close(1000); } catch {} ws = null; } if (live.mode === 'tiktok') live.mode = ''; }
@@ -439,6 +556,7 @@ window.WEB = (() => {
     if (now - lastPull > (document.hidden && !amReader() ? 20000 : 4000)) pull();
     if (live.mode === 'xem' && now - remoteSeen > 45000) { live.mode = ''; set('idle', 'Máy đọc live đã tắt'); }
     if (failSince) warn();
+    if (heard && now - heard.at > HEARD) { heard = null; emit('status', status()); }
   };
   // Giữ khóa để trình duyệt không cho thẻ này ngủ trong lúc live
   if (navigator.locks) navigator.locks.request('ka_awake_' + ME, () => new Promise(() => {})).catch(() => {});
@@ -461,6 +579,7 @@ window.WEB = (() => {
     'POST /api/simulate': () => { startSim(); return { ok: true }; },
     'POST /api/stop': () => { if (live.mode === 'sim') { cancel(simJob); simJob = null; live.mode = ''; set('idle', 'Đã dừng'); } else stopWith('idle', 'Đã dừng đọc comment'); return { ok: true }; },
     'POST /api/settings': b => { for (const k of Object.keys(DEF)) if (k in b) db.settings[k] = k === 'deposit' || k === 'ship' ? Number(String(b[k]).replace(/\D/g, '')) || 0 : k === 'username' ? cleanName(b[k]) : String(b[k]).trim(); touch('setting', 'main', db.settings); flush(); return { ok: true }; },
+    'POST /api/nghe': b => { setEar(b.on); return { ok: true }; },
     'POST /api/pay': b => { if (!markPaid(b.payCode)) throw new Error('Không thấy đơn đang chờ'); return { ok: true }; },
     'POST /api/products': b => { db.products = b.products.filter(x => x.code).map(x => ({ code: normalize(x.code).toUpperCase().replace(/\s/g, ''), name: String(x.name || ''), price: Number(x.price) || 0, colors: [].concat(x.colors || []).map(String).filter(Boolean), sizes: [].concat(x.sizes || []).map(String).filter(Boolean), stock: null })); touch('product', 'all', { list: db.products }); emit('products', db.products); return { ok: true }; },
     'POST /api/parse': b => parseMany(b.text || ''),
@@ -478,7 +597,7 @@ window.WEB = (() => {
     if (m = p.match(/^\/api\/order\/([^/]+)$/)) {
       const o = db.orders.find(x => x.code === decodeURIComponent(m[1])); if (!o) throw new Error('Không thấy đơn');
       for (const k of ['product', 'size', 'color', 'qty', 'price', 'status', 'phone', 'note', 'paid', 'deposit']) if (k in b) o[k] = ['qty', 'price', 'paid', 'deposit'].includes(k) ? Number(b[k]) || 0 : String(b[k]);
-      if ('product' in b) { const pr = db.products.find(x => x.code === o.product); o.name = pr ? pr.name : o.product; }
+      if ('product' in b) { const pr = db.products.find(x => x.code === o.product); o.name = pr ? pr.name : o.product; delete o.from; }
       o.missing = [!o.product && 'mẫu', !o.size && 'size'].filter(Boolean);
       const c = db.customers[o.uniqueId]; if (c) { if (b.phone && !c.phone) c.phone = b.phone; if (b.status === 'hoan') c.boom = true; touch('customer', c.uniqueId, c); emit('customer', withStats(c)); }
       touch('order', o.code, o); emit('order', o); return copy(o);
@@ -520,7 +639,7 @@ window.WEB = (() => {
     async hasKey() { return (await need(REST + 'rpc/live_key_ready', { method: 'POST', body: '{}' })).json(); },
     async setKey(k) { await need(REST + 'rpc/set_live_key', { method: 'POST', body: JSON.stringify({ k: String(k).trim() }) }); },
     async setPassword(p) { if (ses.exp - Date.now() < 60000) await refresh(); const r = await authCall('user', { password: p }, 'PUT', ses.access); if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error(j.error_code === 'same_password' ? 'Mật khẩu mới đang trùng mật khẩu cũ' : j.error_code === 'weak_password' ? 'Mật khẩu ngắn hoặc dễ đoán quá' : 'Chưa đổi được, thử đăng xuất rồi đăng nhập lại'); } },
-    async logout() { if (wantConnected) stopWith('idle', 'Đã dừng'); await flush(); if (dirty.size) throw new Error('Còn đơn chưa lưu do mạng yếu, chờ có mạng rồi đăng xuất'); await authCall('logout?scope=local', {}, 'POST', ses.access).catch(() => {}); for (const k of ['ka_ses', 'ka_dirty', 'ka_seen']) store.set(k, null); location.reload(); },
+    async logout() { if (wantConnected) stopWith('idle', 'Đã dừng'); await flush(); if (dirty.size) throw new Error('Còn đơn chưa lưu do mạng yếu, chờ có mạng rồi đăng xuất'); await authCall('logout?scope=local', {}, 'POST', ses.access).catch(() => {}); for (const k of ['ka_ses', 'ka_dirty', 'ka_seen', 'ka_nghe']) store.set(k, null); location.reload(); },
     _t: { flush, pull, dirty, db }
   };
 })();
