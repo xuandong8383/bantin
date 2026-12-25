@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798176727272,
+ "state": "xong",
+ "step": "",
+ "at": 1798176814259,
  "files": [
   "anh/2026-12-21/tin-5-oto/slide-01-cc35e3.jpg",
   "anh/2026-12-21/tin-5-oto/slide-02-580e29.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-21/tin-5-oto/caption.txt",
   "anh/2026-12-21/tin-5-oto/nguon.txt"
  ],
- "caption": "Chiếc xe sang tiền tỷ rốt cuộc phục vụ ánh nhìn của ai? 🖤\nLướt xem 3 điều người có vị thế quan tâm nhất khi chọn xe.\nVới anh chị, xe sang đáng tiền ở vẻ hào nhoáng hay ở cảm giác an tâm?\n\n#xesang #mercedes #sclass #doanhnhan"
+ "caption": "Chiếc xe sang tiền tỷ rốt cuộc phục vụ ánh nhìn của ai? 🖤\nLướt xem 3 điều người có vị thế quan tâm nhất khi chọn xe.\nVới anh chị, xe sang đáng tiền ở vẻ hào nhoáng hay ở cảm giác an tâm?\n\n#xesang #mercedes #sclass #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723107137391757333",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
