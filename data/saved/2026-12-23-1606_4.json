@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798257926762,
+ "state": "xong",
+ "step": "",
+ "at": 1798258014741,
  "files": [
   "anh/2026-12-23-1606/tin-4-oto/slide-01-d3bcae.jpg",
   "anh/2026-12-23-1606/tin-4-oto/slide-02-95acf6.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-23-1606/tin-4-oto/caption.txt",
   "anh/2026-12-23-1606/tin-4-oto/nguon.txt"
  ],
- "caption": "SUV cỡ lớn Nhật Bản: Chọn lối quen hay lối riêng? 🖤\nLướt xem 3 điều người từng trải cân nhắc trước khi mua.\nAnh chị chọn dòng xe quen thuộc hay thích trải nghiệm mới ít đụng hàng?\n\n#xesang #nissanpatrol #landcruiser #doanhnhan"
+ "caption": "SUV cỡ lớn Nhật Bản: Chọn lối quen hay lối riêng? 🖤\nLướt xem 3 điều người từng trải cân nhắc trước khi mua.\nAnh chị chọn dòng xe quen thuộc hay thích trải nghiệm mới ít đụng hàng?\n\n#xesang #nissanpatrol #landcruiser #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723458887533496341",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
