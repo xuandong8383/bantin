@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798257931091,
+ "state": "xong",
+ "step": "",
+ "at": 1798258015320,
  "files": [
   "anh/2026-12-23-1606/tin-5-oto/slide-01-ba7b3b.jpg",
   "anh/2026-12-23-1606/tin-5-oto/slide-02-af2cf3.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-23-1606/tin-5-oto/caption.txt",
   "anh/2026-12-23-1606/tin-5-oto/nguon.txt"
  ],
- "caption": "SUV cỡ lớn tầm tiền này: chọn xe ai cũng biết hay chọn gu riêng? 🖤\nLướt xem 3 điều người có tiền thường cân nhắc kỹ.\nAnh chị chọn chiếc xe nhiều người biết tên hay chiếc xe hiểu ý mình?\n\n#xesang #suv #doanhnhan #bietthu"
+ "caption": "SUV cỡ lớn tầm tiền này: chọn xe ai cũng biết hay chọn gu riêng? 🖤\nLướt xem 3 điều người có tiền thường cân nhắc kỹ.\nAnh chị chọn chiếc xe nhiều người biết tên hay chiếc xe hiểu ý mình?\n\n#xesang #suv #doanhnhan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723458880977815573",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
