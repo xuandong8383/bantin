@@ -158,6 +158,47 @@ function parseItems(text, products, settings = {}) {
   return out;
 }
 
+// Dò xem tiền vừa về là của khách nào, dựa vào nội dung chuyển khoản trong thông báo ngân hàng.
+// Nguyên tắc: chỉ tự chốt khi khớp đúng MỘT khách; còn phân vân thì để chị chọn.
+function payContent(text) {
+  const t = String(text || '').normalize('NFC').replace(/\s+/g, ' ');
+  const m = t.match(/(?:^|[\s.;,|])(?:ND|N[ộôoọ]i dung)(?:\s*(?:GD|CK|giao dịch|chuyển khoản))?\s*[:;.]\s*(.+)$/i);
+  return (m ? m[1] : t).replace(/(?:Số dư|So du|SD|Số tài khoản)\s*[:;].*$/i, '').trim();
+}
+function isIncoming(text) {
+  const t = String(text || '');
+  if (/\+\s*\d/.test(t)) return true;
+  return !/(?:^|\s)[-−–]\s*\d{1,3}(?:[.,]\d{3})+/.test(t) && /ghi có|nhận tiền|nhận được|tiền vào/i.test(t);
+}
+const words = s => normalize(s).split(/[^a-z0-9]+/).filter(Boolean);
+const flatKey = s => words(s).join('');
+// Bỏ các chữ đệm để còn lại phần nhận ra người gửi ("NGUYEN THI LAN chuyen tien coc" -> "nguyenthilan")
+function payerKey(content) {
+  const DROP = new Set('ck coc cok koc tien chuyen khoan ct tu den cho shop kieu anh kids mua hang do ao quan bo set ma mau size sz nha nhe a c e em chi roi r dat don gd ref ft mbvcb ibft napas vnd tk stk'.split(' '));
+  const k = words(content).filter(w => !DROP.has(w) && !/\d/.test(w)).join(''); return k.length >= 6 ? k : '';
+}
+// Sai tối đa một ký tự (máy đọc chữ trên màn hình có khi nhầm l/1, o/0)
+function near(a, b) {
+  if (a === b) return true; if (Math.abs(a.length - b.length) > 1 || Math.min(a.length, b.length) < 7) return false;
+  let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i);
+}
+function matchPay(content, people) {
+  const w = words(content), joined = [];
+  for (let i = 0; i < w.length; i++) for (let j = i + 1, s = ''; j <= w.length && j <= i + 6; j++) { s += w[j - 1]; joined.push(s); }
+  const hits = [];
+  for (const p of people) {
+    const codes = (p.codes || []).map(flatKey);
+    if (codes.some(c => c && joined.includes(c))) { hits.push({ p, len: 99 }); continue; }
+    const keys = [...new Set([p.uniqueId, p.nickname, p.name, p.phone, ...(p.payNames || [])].map(flatKey))].filter(k => k.length >= 5);
+    const exact = keys.filter(k => joined.includes(k)), close = exact.length ? exact : keys.filter(k => joined.some(x => near(x, k)));
+    if (close.length) hits.push({ p, len: Math.max(...close.map(k => k.length)) - (exact.length ? 0 : .5) });
+  }
+  if (!hits.length) return null;
+  hits.sort((a, b) => b.len - a.len);
+  return hits.length === 1 || hits[0].len > hits[1].len + 1 ? hits[0].p : null; // hai khách trùng tên: không đoán
+}
+
 // Bản web: thay máy chủ cũ (server.js) bằng mã chạy ngay trong trình duyệt.
 // Đơn và khách lưu ở Supabase, chỉ đọc ghi được sau khi đăng nhập. Comment live đến qua Euler Stream.
 window.WEB = (() => {
@@ -452,6 +493,30 @@ window.WEB = (() => {
     return true;
   }
 
+  // ---------- Tiền về đọc từ thông báo ngân hàng: khớp đúng một khách thì tự chốt, không thì hỏi chị ----------
+  const paySeen = new Map();
+  function money(text) {
+    const content = payContent(text), key = flatKey(text), now = Date.now();
+    if (!isIncoming(text) || !flatKey(content)) return { skip: true };
+    if (paySeen.has(key)) return { skip: true, dup: true }; paySeen.set(key, now);
+    const people = new Map();
+    for (const o of [...db.orders].sort((a, b) => b.time - a.time)) if (o.status === 'cho' && now - o.time < 3 * 864e5) { const g = people.get(o.uniqueId) || { ...(db.customers[o.uniqueId] || {}), uniqueId: o.uniqueId, nickname: o.nickname, payCode: o.payCode, codes: [] }; g.codes.push(o.payCode); people.set(o.uniqueId, g); }
+    const who = matchPay(content, [...people.values()]);
+    const p = { id: 'tb' + now + Math.random().toString(36).slice(2, 6), content, time: now, payCode: null };
+    if (who && markPaid(who.payCode)) p.payCode = who.payCode;
+    db.payments.unshift(p); emit('payment', p);
+    return { content, payCode: p.payCode, nickname: p.payCode ? who.nickname : '' };
+  }
+  // Chị chỉ một lần tiền này của ai, lần sau người đó chuyển là tool tự nhận
+  function assignPay(id, payCode) {
+    const p = db.payments.find(x => x.id === id); if (!p) throw new Error('Không thấy khoản này');
+    if (payCode !== 'bo') {
+      const o = db.orders.find(x => x.payCode === payCode); if (!markPaid(payCode)) throw new Error('Không thấy đơn đang chờ');
+      const c = db.customers[o.uniqueId], k = payerKey(p.content); if (c && k) { c.payNames = [...new Set([...(c.payNames || []), k])].slice(-5); touch('customer', c.uniqueId, c); }
+    }
+    p.payCode = payCode; emit('payment', p); return { ok: true };
+  }
+
   // ---------- Đọc live ----------
   let ws = null, waited = 0, wantConnected = false, everLive = false, tries = 0, retryJob = null, waitJob = null, gen = 0, lastBeat = 0;
   const cleanName = s => String(s || '').trim().replace(/^https?:\/\/(www\.)?tiktok\.com\//i, '').replace(/[/?].*$/, '').replace(/^@/, '').trim();
@@ -570,7 +635,7 @@ window.WEB = (() => {
       try { await (loaded = loaded || first()); break; }
       catch (e) { loaded = null; if (e instanceof NeedLogin) { logoutLocal(); continue; } throw e instanceof TypeError ? new Error('không có mạng') : e; }
     }
-    return { bank: { ok: null, msg: '' }, payments: [], settings: db.settings, products: db.products, customers: Object.values(db.customers).map(withStats), orders: db.orders.slice(0, 4000), comments: live.comments, status: status(), liveId };
+    return { bank: { ok: null, msg: '' }, payments: db.payments, settings: db.settings, products: db.products, customers: Object.values(db.customers).map(withStats), orders: db.orders.slice(0, 4000), comments: live.comments, status: status(), liveId };
   }
   const groupAll = pc => db.orders.filter(o => o.payCode === pc && o.status !== 'huy');
   const R = {
@@ -622,6 +687,7 @@ window.WEB = (() => {
       if ('boom' in b) c.boom = !!b.boom;
       touch('customer', c.uniqueId, c); emit('customer', withStats(c)); return copy(clean(c));
     }
+    if (m = p.match(/^\/api\/payment\/(.+)\/assign$/)) return assignPay(decodeURIComponent(m[1]), b.payCode);
     throw new Error('Chức năng này chưa có trên bản web');
   }
   const VI = { cho: 'Chờ cọc', chot: 'Đã cọc, cần gửi hàng', gui: 'Đang giao', xong: 'Khách đã nhận', huy: 'Hủy', hoan: 'Hoàn (boom)' };
@@ -635,7 +701,7 @@ window.WEB = (() => {
   document.addEventListener('click', e => { const a = e.target.closest('a[href^="/api/export.csv"]'); if (a) { e.preventDefault(); csv(); } }, true);
 
   return {
-    api, listen(h) { Object.assign(H, h); },
+    api, money, listen(h) { Object.assign(H, h); },
     async hasKey() { return (await need(REST + 'rpc/live_key_ready', { method: 'POST', body: '{}' })).json(); },
     async setKey(k) { await need(REST + 'rpc/set_live_key', { method: 'POST', body: JSON.stringify({ k: String(k).trim() }) }); },
     async setPassword(p) { if (ses.exp - Date.now() < 60000) await refresh(); const r = await authCall('user', { password: p }, 'PUT', ses.access); if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error(j.error_code === 'same_password' ? 'Mật khẩu mới đang trùng mật khẩu cũ' : j.error_code === 'weak_password' ? 'Mật khẩu ngắn hoặc dễ đoán quá' : 'Chưa đổi được, thử đăng xuất rồi đăng nhập lại'); } },

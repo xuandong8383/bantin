@@ -206,7 +206,7 @@ body.tet .empty{border:1.5px dashed #efcf9e}
 <div class="toast" id="toast"></div>
 <div id="print"></div>
 <script src="addr-data.js?v=08556ace"></script><script src="addr.js?v=7d47d725"></script><script src="spx.js?v=07b82e92"></script>
-<script src="web.js?v=f579fcb2"></script>
+<script src="web.js?v=2918c3f5"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -284,7 +284,7 @@ function renderLists(){
  const W=groups('cho').sort((a,b)=>(b.said-a.said)||(!!a.zaloAt-!!b.zaloAt)||(a.zaloAt?a.zaloAt-b.zaloAt:b.time-a.time)),P=groups(['chot','gui','xong']).sort((a,b)=>b.paidAt-a.paidAt);
  const mw='chưa cọc',mp='đã cọc';
  $('#nW').textContent=$('#hW').textContent=W.length;$('#mW').textContent=$('#hWm').textContent=mw;$('#nP').textContent=$('#hP').textContent=P.length;$('#mP').textContent=$('#hPm').textContent=mp;
- const unk=[];
+ const unk=S.payments.filter(p=>!p.payCode).slice(0,3);
  $('#unk').innerHTML=unk.map(p=>`<div class="alert"><b>Có người chuyển khoản nhưng chưa rõ là ai</b><p>Nội dung ghi: “${esc(p.content)}”. Chị bấm tên khách đã chuyển:</p><div class="opts">${W.slice(0,8).map(g=>`<button class="btn sm" data-as="${esc(p.id)}" data-code="${esc(g.code)}">${esc(g.c.nickname)}</button>`).join('')}<button class="btn sm ghost" data-as="${esc(p.id)}" data-code="bo">Không phải khách live</button></div></div>`).join('');
  $('#wait').innerHTML=W.length?W.map(g=>`<div class="card ${g.c.boom?'boom':''} ${fresh.has(g.code)?'new':''} ${g.said?'said':''}">${g.said?`<div class="saidbar">Khách báo đã cọc lúc ${hhmm(g.said)}. Thấy tiền thì bấm Tiền về</div>`:''}<div class="who">${av(g.c.nickname,g.c.uniqueId)}<div><b>${esc(g.c.nickname)}</b><div class="tags">${tag(g.c)}</div></div><span class="when">${ago(g.time)}</span></div>
   <div class="items">${g.items.map(line).join('')}</div>
