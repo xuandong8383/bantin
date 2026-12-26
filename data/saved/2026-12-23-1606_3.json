@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798257916690,
+ "state": "xong",
+ "step": "",
+ "at": 1798258011734,
  "files": [
   "anh/2026-12-23-1606/tin-3-phongthuy/slide-01-e8ddb8.jpg",
   "anh/2026-12-23-1606/tin-3-phongthuy/slide-02-3e4df7.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-23-1606/tin-3-phongthuy/caption.txt",
   "anh/2026-12-23-1606/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Biệt thự lô góc hai mặt tiền: Chọn thế đất sao cho tụ khí? 📐\nLướt xem 4 điểm quan trọng khi chọn căn góc.\nKhi chọn mua biệt thự lô góc, điều gì khiến anh chị phân vân nhất?\n\n#phongthuy #bietthu #kientruc #phongthuybietthu #nhavuon"
+ "caption": "Biệt thự lô góc hai mặt tiền: Chọn thế đất sao cho tụ khí? 📐\nLướt xem 4 điểm quan trọng khi chọn căn góc.\nKhi chọn mua biệt thự lô góc, điều gì khiến anh chị phân vân nhất?\n\n#phongthuy #bietthu #kientruc #phongthuybietthu #nhavuon",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723459063590815764",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
