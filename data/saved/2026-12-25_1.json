@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798370616631,
+ "state": "xong",
+ "step": "",
+ "at": 1798370784377,
  "files": [
   "anh/2026-12-25/tin-1-bds/slide-01-b2ec6f.jpg",
   "anh/2026-12-25/tin-1-bds/slide-02-69aa1f.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-25/tin-1-bds/caption.txt",
   "anh/2026-12-25/tin-1-bds/nguon.txt"
  ],
- "caption": "Tiền gửi ngân hàng lập đỉnh: Dòng tiền lớn nên đi đâu? 🏦\nLướt xem 3 góc nhìn phân bổ tài sản khi tiền gửi lập đỉnh (theo báo 25/12).\nKhi tiền gửi lập đỉnh, anh chị ưu tiên giữ tiền mặt hay phân bổ sang biệt thự ven biển?\n\n#batdongsan #laisuat #bietthu #secondhome #nhadautu"
+ "caption": "Tiền gửi ngân hàng lập đỉnh: Dòng tiền lớn nên đi đâu? 🏦\nLướt xem 3 góc nhìn phân bổ tài sản khi tiền gửi lập đỉnh (theo báo 25/12).\nKhi tiền gửi lập đỉnh, anh chị ưu tiên giữ tiền mặt hay phân bổ sang biệt thự ven biển?\n\n#batdongsan #laisuat #bietthu #secondhome #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723943026552490004",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
