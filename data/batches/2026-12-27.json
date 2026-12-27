@@ -168,6 +168,190 @@
      "imgsrc": "https://pixabay.com/photos/bedroom-bed-apartment-room-416062/"
     }
    ]
+  },
+  {
+   "id": "bo-xe-sang-chon-thuc-te",
+   "channel": "oto",
+   "xe": [
+    "hyundai palisade",
+    "lexus rx"
+   ],
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Bỏ qua xe sang 3 tỷ: Khi sự êm ái quan trọng hơn logo",
+   "cta": "Anh chị ưu tiên thương hiệu xe sang hay sự thoải mái thực tế cho gia đình?",
+   "caption": "Bỏ xe sang 3 tỷ để chọn sự êm ái cho gia đình: gu hay thực dụng? 🖤\nLướt xem lý do người từng đổi nhiều đời xe thay đổi góc nhìn.\nAnh chị ưu tiên thương hiệu xe sang hay sự thoải mái thực tế cho gia đình?",
+   "hashtags": [
+    "#xesang",
+    "#suvgiadinh",
+    "#trainghiemxe",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Dân trí 21/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/doi-qua-5-doi-xe-pho-thong-bo-y-dinh-mua-xe-sang-3-ty-de-chon-hyundai-palisade-20261217192824386.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Bỏ <em>xe 3 tỷ</em> chọn sự êm ái?",
+     "lead": "Khi logo thương hiệu không còn là ưu tiên hàng đầu.",
+     "v": "Có những chủ xe sẵn sàng bỏ qua chiếc SUV sang ba tỷ, chỉ để tìm sự êm ái thực sự cho gia đình.",
+     "anh": "SUV cỡ lớn màu đen sang trọng đậu trước sảnh biệt thự rộng rãi",
+     "q": "luxury suv villa driveway",
+     "tag": "Tầm tiền & gu",
+     "img": "img/2026-12-27__bo-xe-sang-chon-thuc-te-1.jpg",
+     "credit": "hoanglam55 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-amg-mercedes-benz-luxury-4843937/"
+    },
+    {
+     "tag": "Giá trị thật",
+     "h": "Sự đắt giá nằm ở <em>hàng ghế sau</em>",
+     "lead": "Xe đắt tiền đến mấy mà người thân mệt mỏi thì chuyến đi cũng mất vui.",
+     "hook": "Vậy họ cần điều gì?",
+     "v": "Đổi qua nhiều đời xe, người ta mới nhận ra chiếc xe tốt nhất là chiếc xe giúp gia đình thoải mái suốt chặng đường dài.",
+     "anh": "Nội thất khoang sau xe SUV bọc da cao cấp êm ái và rộng rãi",
+     "q": "luxury car rear seat leather",
+     "img": "img/2026-12-27__bo-xe-sang-chon-thuc-te-2.jpg",
+     "credit": "Selami_Ersoy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Chọn <em>thương hiệu</em> hay <em>trải nghiệm</em>?",
+     "li": [
+      [
+       "Mê logo:",
+       "Cần vị thế diện mạo và sự kiêu hãnh"
+      ],
+      [
+       "Mê thực tế:",
+       "Ưu tiên hệ thống treo và sự êm mượt"
+      ]
+     ],
+     "hook": "Đâu là lựa chọn tối ưu?",
+     "v": "Một bên mua xe vì thương hiệu. Một bên chọn khung gầm dứt khoát để vợ con không dằn xóc.",
+     "anh": "Cận cảnh khoang lái xe SUV hiện đại bọc da tinh tế",
+     "q": "modern suv interior dashboard",
+     "img": "img/2026-12-27__bo-xe-sang-chon-thuc-te-3.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-transportation-auto-2220057/"
+    },
+    {
+     "tag": "Sự tinh tế",
+     "h": "Đến gu rồi, <em>sự dễ chịu</em> mới là sang",
+     "lead": "Khoang cabin tĩnh lặng, không mùi khó chịu: sự đắt giá nằm ở chi tiết nhỏ.",
+     "hook": "Anh chị chọn thế nào?",
+     "v": "Sự sang trọng của người từng trải nằm ở không gian tĩnh lặng và cảm giác thư thái thực sự bên trong.",
+     "anh": "Gia đình chuẩn bị bước lên chiếc SUV màu đen lịch lãm",
+     "q": "family black suv car",
+     "img": "img/2026-12-27__bo-xe-sang-chon-thuc-te-4.jpg",
+     "credit": "Riedelmeier / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-vehicle-car-dare-automobile-1344713/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Xe phục vụ mình, <em>không phải cho thiên hạ</em>",
+     "lead": "Anh chị ưu tiên thương hiệu xe sang hay sự thoải mái thực tế cho gia đình?",
+     "v": "Sau cùng, chiếc xe là để phục vụ gia đình mình. Anh chị ưu tiên thương hiệu hay sự thoải mái thực tế?",
+     "anh": "Xe SUV đen di chuyển êm ái trên đường cao tốc lúc hoàng hôn",
+     "q": "black suv highway driving",
+     "img": "img/2026-12-27__bo-xe-sang-chon-thuc-te-5.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015667/"
+    }
+   ]
+  },
+  {
+   "id": "panamera-hay-bmw-7-series",
+   "channel": "oto",
+   "xe": [
+    "porsche panamera",
+    "bmw 7 series"
+   ],
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Cùng tầm tiền: Chọn Sedan truyền thống hay Four-door Coupe cá tính?",
+   "cta": "Anh chị ưu tiên sự chuẩn mực doanh nhân hay cảm giác làm chủ tay lái?",
+   "caption": "Sedan truyền thống hay Four-door Coupe: gu nào nâng tầm vị thế? 🖤\nLướt xem 3 điểm khác biệt giữa hai trường phái.\nAnh chị ưu tiên sự chuẩn mực doanh nhân hay cảm giác làm chủ tay lái?",
+   "hashtags": [
+    "#xesang",
+    "#panamera",
+    "#bmw7series",
+    "#doanhnhan",
+    "#guxe"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Sedan chuẩn mực hay <em>Coupe cá tính</em>?",
+     "lead": "Cùng tầm ngân sách, hai lựa chọn thể hiện hai cá tính.",
+     "v": "Cùng tầm ngân sách, chọn chiếc sedan chuẩn mực hay một chiếc coupe bốn cửa cá tính? Câu trả lời nằm ở gu sống.",
+     "anh": "Một chiếc Porsche Panamera và một chiếc BMW 7 Series đỗ song song trước biệt thự",
+     "q": "porsche panamera bmw car villa",
+     "tag": "Tầm tiền & gu",
+     "img": "img/2026-12-27__panamera-hay-bmw-7-series-1.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220020/"
+    },
+    {
+     "tag": "Vị thế",
+     "h": "Chiếc xe <em>định hình phong thái</em>",
+     "lead": "Sedan truyền thống mang sự chỉn chu, coupe bốn cửa lại khẳng định sự chủ động.",
+     "hook": "Trải nghiệm lái ra sao?",
+     "v": "Sedan truyền thống mang đến vẻ chỉn chu gặp đối tác. Trong khi coupe lại cho thấy sự chủ động và gu thẩm mỹ riêng.",
+     "anh": "Doanh nhân bước ra từ chiếc sedan sang trọng màu đen",
+     "q": "businessman sedan car door",
+     "img": "img/2026-12-27__panamera-hay-bmw-7-series-2.jpg",
+     "credit": "Three-shots / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-because-automobile-travel-2102367/"
+    },
+    {
+     "tag": "Trường phái",
+     "h": "Sự khác biệt ở <em>vị trí ngồi</em>",
+     "li": [
+      [
+       "Sedan lịch lãm:",
+       "tối ưu hàng ghế sau, êm ái tuyệt đối"
+      ],
+      [
+       "Coupe thể thao:",
+       "tập trung ghế lái, phản hồi chân thật"
+      ]
+     ],
+     "hook": "Dùng hằng ngày thế nào?",
+     "v": "Một bên tối ưu sự êm ái cho hàng ghế sau. Bên còn lại mang đến cảm xúc phấn khích mỗi khi tự tay cầm lái.",
+     "anh": "Vô lăng xe thể thao da cao cấp và bảng điều khiển sang trọng",
+     "q": "luxury car steering wheel leather",
+     "img": "img/2026-12-27__panamera-hay-bmw-7-series-3.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-car-transport-auto-motor-1737908/"
+    },
+    {
+     "tag": "Trải nghiệm",
+     "h": "Thoải mái phố thị và <em>đường dài</em>",
+     "lead": "Người thích tự lái cuối tuần sẽ yêu sự linh hoạt của chiếc coupe thể thao.",
+     "hook": "Vậy góc nhìn là gì?",
+     "v": "Những chuyến đi cuối tuần tự lái sẽ trọn vẹn hơn trên một chiếc coupe thể thao linh hoạt và khác biệt.",
+     "anh": "Chiếc coupe sang trọng chạy trên đường ven biển",
+     "q": "luxury coupe car coastal road",
+     "img": "img/2026-12-27__panamera-hay-bmw-7-series-4.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-car-mercedes-benz-1370337/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Xe đại diện cho <em>lối sống</em>",
+     "lead": "Anh chị ưu tiên sự chuẩn mực doanh nhân hay cảm giác làm chủ tay lái?",
+     "v": "Chiếc xe không chỉ là phương tiện mà là cách người chủ tận hưởng cuộc sống. Anh chị chọn sự chuẩn mực hay cảm giác làm chủ tay lái?",
+     "anh": "Chìa khóa xe sang đặt trên bàn làm việc gỗ cao cấp",
+     "q": "luxury car key leather desk",
+     "img": "img/2026-12-27__panamera-hay-bmw-7-series-5.jpg",
+     "credit": "Jan2575 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-key-inner-space-leather-car-2653311/"
+    }
+   ]
   }
  ]
 }
