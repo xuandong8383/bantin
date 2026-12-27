@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798370700865,
+ "state": "xong",
+ "step": "",
+ "at": 1798370788382,
  "files": [
   "anh/2026-12-24/tin-2-phongthuy/slide-01-f9667c.jpg",
   "anh/2026-12-24/tin-2-phongthuy/slide-02-31e860.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-24/tin-2-phongthuy/caption.txt",
   "anh/2026-12-24/tin-2-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ sân vườn biệt thự: bố trí mặt nước thế nào để nhà luôn vượng khí? 🌿\nLướt xem 4 điều thực tế giúp mặt nước điều hoà không gian sống.\nKhoảng sân vườn nhà anh chị, mặt nước đang mang lại cảm giác thư thái hay ẩm lạnh?\n\n#phongthuy #phongthuybietthu #nhavuon #bietthu #doanhnhan"
+ "caption": "Phong thuỷ sân vườn biệt thự: bố trí mặt nước thế nào để nhà luôn vượng khí? 🌿\nLướt xem 4 điều thực tế giúp mặt nước điều hoà không gian sống.\nKhoảng sân vườn nhà anh chị, mặt nước đang mang lại cảm giác thư thái hay ẩm lạnh?\n\n#phongthuy #phongthuybietthu #nhavuon #bietthu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723942138425378822",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
