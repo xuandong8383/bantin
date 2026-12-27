@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798370675153,
+ "state": "xong",
+ "step": "",
+ "at": 1798370787002,
  "files": [
   "anh/2026-12-24/tin-3-phongthuy/slide-01-6af13d.jpg",
   "anh/2026-12-24/tin-3-phongthuy/slide-02-04fe48.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-24/tin-3-phongthuy/caption.txt",
   "anh/2026-12-24/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ nhà liền kề: chọn căn thế nào để không gian luôn sáng thoáng? 🌿\nLướt xem 4 yếu tố từ kiến trúc thực tế giúp căn nhà tích tụ vượng khí.\nKhi chọn liền kề, anh chị ưu tiên mặt thoáng hướng sáng hay khoảng lùi sân vườn?\n\n#phongthuy #kientruc #nhapho #doanhnhan #bietthu"
+ "caption": "Phong thuỷ nhà liền kề: chọn căn thế nào để không gian luôn sáng thoáng? 🌿\nLướt xem 4 yếu tố từ kiến trúc thực tế giúp căn nhà tích tụ vượng khí.\nKhi chọn liền kề, anh chị ưu tiên mặt thoáng hướng sáng hay khoảng lùi sân vườn?\n\n#phongthuy #kientruc #nhapho #doanhnhan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723943450957056052",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
