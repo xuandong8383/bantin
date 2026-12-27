@@ -19,12 +19,13 @@ button{font:inherit;font-weight:800;border:0;border-radius:12px;padding:10px 16p
 .win{border:1px solid #cbb8ac;border-radius:12px;overflow:hidden;background:#fff;flex:none}.win .bar{background:#eceff4;padding:7px 12px;font-size:13px;display:flex;justify-content:space-between}.win canvas{display:block;width:100%}
 #read{background:#fff;border-radius:12px;padding:10px 12px;font-size:14px;flex:none}#read b{display:block}#read.ok{background:#e0f4ea;color:#0b5138}#read.ask{background:#fff0c9}
 .try{display:flex;gap:8px;flex:none}.try input{flex:1;min-width:0;font:inherit;border:2px solid #e2c9b8;border-radius:12px;padding:8px 12px;background:#fff;color:inherit}
+#live.on{background:#fff}#say{order:-3}#real{order:-2}
 .real{background:none;border:2px solid #d9bfae;flex:none}
 .tool{position:relative;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 40px -24px #5a1a12;min-height:0}.tool iframe{border:0;position:absolute;left:0;top:0;transform-origin:0 0}
 @media(max-width:900px){body{height:auto;display:block}header{position:sticky;top:0;z-index:5;flex-wrap:wrap;gap:6px 12px;padding:10px 14px}header h1{flex:1;font-size:16px}#cap{order:3;flex-basis:100%;font-size:16px;min-height:47px}.wrap{display:block;padding:12px}.left{overflow:visible;margin-bottom:12px}.tool{height:74vh}.real{display:none}}
 @media(prefers-reduced-motion:reduce){.nt,.bt.go i{animation:none}}
 </style></head><body>
-<header><h1>Demo tiền về tự chốt</h1><div id="cap" aria-live="polite">Khách và tiền trong demo đều là giả. Bấm Chạy thử để xem.</div><button id="go">Chạy thử</button></header>
+<header><h1>Demo tiền về tự chốt</h1><div id="cap" aria-live="polite">Khách và tiền trong demo đều là giả. Bấm Chạy thử để xem.</div><button id="go">Chạy thử</button><button id="live">Live như thật</button></header>
 <div class="wrap"><div class="left">
  <div class="lb">iPhone của chị</div>
  <div class="phone"><div class="clk" id="clk"></div><div class="day" id="day"></div><div id="nt"></div></div>
@@ -32,6 +33,7 @@ button{font:inherit;font-weight:800;border:0;border-radius:12px;padding:10px 16p
  <div class="win"><div class="bar"><span>Phone Link trên laptop</span><span>Thông báo</span></div><canvas id="cv" width="1080" height="600" role="img" aria-label="Danh sách thông báo từ iPhone"></canvas></div>
  <div id="read">Tool chưa đọc gì.</div>
  <form class="try" id="try"><input id="nd" placeholder="Gõ thử, vd: mebong88 ck" aria-label="Nội dung chuyển khoản" maxlength="60" required><button id="send">Chuyển</button></form>
+ <form class="try" id="say"><input id="cm" placeholder="Anh đóng vai khách, vd: chốt 215 size 100" aria-label="Comment của anh trên live" maxlength="80" required><button id="cmgo">Comment</button></form>
  <button class="real" id="real">Thử với Phone Link thật</button>
 </div>
 <div class="tool" id="tool"><iframe id="fr" src="tool.html" title="Tool chốt đơn"></iframe></div></div>
@@ -54,7 +56,13 @@ let wk=null;const engine=()=>wk=wk||(async()=>{const u=f=>new URL('ocr/'+f,locat
 const say=(cls,a,b)=>{const r=$('#read');r.className=cls;r.textContent='';const h=document.createElement('b');h.textContent=a;r.append(h,b||'')};
 const T=()=>fr.contentWindow;
 // Tách từng thông báo trong cả cửa sổ
-const blocks=t=>t.split(/(?=BIDV)/).filter(x=>/^BIDV/.test(x)).map(x=>x.replace(/\s+/g,' ').trim());
+// Chữ BIDV có thể nằm cả ở tiêu đề lẫn trong tin: mảnh chưa có số tiền thì ghép vào mảnh sau
+const blocks=t=>{const o=[];let h='';for(const x of t.split(/(?=BIDV)/)){if(!/^BIDV/.test(x))continue;h+=x;if(/[+\-−–]\s*\d/.test(x)||h.length>400){o.push(h);h=''}}if(h)o.push(h);return o.map(x=>x.replace(/\s+/g,' ').trim())};
+// Khoá của một tin: số tiền + nội dung, không tính giờ "1 phút trước" vì chữ đó tự đổi
+const noAcc=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase();
+const keyOf=b=>{const a=(b.match(/[+\-−–]\s*\d[\d.,]*/)||[''])[0].replace(/\D/g,''),m=b.match(/(?:ND|N[ộôoọ]i dung)[^:;.]{0,20}[:;.]\s*(.+)$/i);return a+'|'+noAcc(m?m[1]:b.replace(/\d+\s*(?:phút|giờ|giây|min|m|h)\b/gi,'')).replace(/[^a-z0-9]/g,'').slice(0,80)};
+// Máy đọc chữ lệch một chữ cái thì vẫn là tin cũ; lệch chữ số thì coi là tin khác
+const same=(a,b)=>{if(a===b)return true;if(a.length!==b.length)return false;let d=0;for(let i=0;i<a.length;i++)if(a[i]!==b[i]){if(/\d/.test(a[i])&&/\d/.test(b[i]))return false;d++}return d<2};
 async function money(nd,quiet){const at=hm();$('#nt').innerHTML='<div class="nt"><b>BIDV SmartBanking<span>bây giờ</span></b>Tài khoản nhận +100,000 VND<br><span></span></div>';$('#nt .nt>span').textContent='ND: '+nd;see($('.phone'));if(!quiet)cap('Khách chuyển khoản, iPhone của chị hiện thông báo BIDV.');await w(1700);
  $('#bt').classList.add('go');if(!quiet)cap('Bluetooth đưa thông báo đó sang laptop.');await w(1300);list.unshift({at,nd});draw();$('#bt').classList.remove('go');
  if(!quiet)cap('Tool đọc chữ trên cửa sổ Phone Link.');say('','Tool đang đọc…');const e=await engine(),t0=performance.now();const{data}=await e.recognize($('#cv'));const b=blocks(data.text)[0]||'';await w(Math.max(0,900-(performance.now()-t0)));
@@ -65,9 +73,9 @@ const tab=c=>{if(small())T().document.querySelector('.tab.'+c)?.click()};
 async function ready(){for(let i=0;i<60;i++){if(T()?.WEB&&T().document.querySelector('#bGo,#bStop'))return;await w(200)}}
 async function fresh(){list=[];draw();$('#nt').textContent='';say('','Tool chưa đọc gì.');await new Promise(r=>{fr.onload=r;fr.contentWindow.location.reload()});await start()}
 async function start(){await ready();T().document.querySelector('#bGo')?.click();for(let i=0;i<40&&!T().document.querySelector('#bStop');i++)await w(150);await w(500)}
-const busy=b=>{for(const id of['go','send'])$('#'+id).disabled=b};
+const busy=b=>{for(const id of['go','send','live','cmgo'])$('#'+id).disabled=b};
 let started=false;
-$('#go').onclick=async()=>{busy(true);try{cap('Đang mở tool…');engine().catch(()=>{});if(started)await fresh();else await start();started=true;const D=(...a)=>T().DEMO.say(...a);
+$('#go').onclick=async()=>{stopLive();busy(true);try{cap('Đang mở tool…');engine().catch(()=>{});if(started)await fresh();else await start();started=true;const D=(...a)=>T().DEMO.say(...a);
  see($('#tool'));cap('Khách comment chốt trên live, tool tự lên đơn.');
  D('me.bong88','Mẹ Bống','11kg mặc size gì ạ');await w(900);D('me.bong88','Mẹ Bống','215 ạ');await w(900);D('me.bong88','Mẹ Bống','e chốt nhé');await w(1100);D('vanpham88','Vân Phạm','để e 325 size 90');await w(1100);D('bongbong.sun','Sun và Bông','332 size 100');await w(2200);
  cap('Khách báo “cok rồi”. Tool đánh dấu, vẫn chờ thấy tiền.');D('me.bong88','Mẹ Bống','e cok rồi nhé');await w(2800);
@@ -78,14 +86,30 @@ $('#go').onclick=async()=>{busy(true);try{cap('Đang mở tool…');engine().cat
  cap('Tool đã nhớ: lần sau NGUYEN THI LAN chuyển là tự nhận ra khách này. Anh gõ thử nội dung khác vào ô Gõ thử.')
 }catch(e){console.error(e);cap('Demo bị lỗi, anh tải lại trang giúp em.')}busy(false)};
 $('#try').onsubmit=async e=>{e.preventDefault();const v=$('#nd').value.trim();if(!v)return;busy(true);try{if(!started){await start();started=true}const r=await money(v);cap(r.payCode?'Khớp với '+r.nickname+', tự chốt.':r.dup?'Nội dung này vừa dùng rồi, anh gõ khác đi một chút.':'Không khớp đơn nào đang chờ, tool hỏi chị.');$('#nd').value=''}catch(x){console.error(x);cap('Chưa đọc được, anh thử lại.')}busy(false)};
+// Live như thật: comment và tiền giả chạy liên tục, người xem tự tay dùng tool và đóng vai một khách
+let run=0;const pick=a=>a[Math.random()*a.length|0],ME='anhdongtest',MENICK='Anh Đông test';
+const KH=[['me.bong88','Mẹ Bống'],['vanpham88','Vân Phạm'],['bongbong.sun','Sun và Bông'],['thuha.kids','Thu Hà Kids'],['ngoctram92','Ngọc Trâm'],['mebin2020','Mẹ Bin'],['huyenmy.store','Huyền My'],['linhdan.95','Linh Đan'],['me.suri','Mẹ Suri'],['hoaiphuong89','Hoài Phương'],['nhim.xinh','Nhím Xinh'],['trangnguyen.hd','Trang Nguyễn']];
+const MA=['215','325','332','335'],SZ=['80','90','100','110','120'],NOI=['bé 12kg mặc size gì ạ','shop ơi còn hàng không','chất vải gì vậy chị','cho e xem strangeri mẫu vừa nãy','đẹp quá','ship về Hải Phòng mấy ngày ạ','chào chị Kiều Anh','lên mẫu bé trai đi chị'];
+function stopLive(){if(!run)return;run=0;const b=$('#live');b.textContent='Live như thật';b.classList.remove('on');cap('Đã dừng buổi live thử. Đơn vẫn còn đó để anh bấm xem.')}
+$('#live').onclick=async()=>{if(run)return stopLive();const me=run=Date.now()+Math.random();busy(true);
+ try{cap('Đang mở buổi live thử…');engine().catch(()=>{});if(started)await fresh();else await start();started=true}catch(e){console.error(e);run=0;busy(false);return cap('Chưa mở được, anh tải strangeri trang giúp em.')}
+ busy(false);$('#go').disabled=true;$('#live').textContent='Dừng live';$('#live').classList.add('on');cap('Đang live. Khách và tiền tự chạy, anh cứ dùng tool như chị. Muốn thử tiền thật thì comment chốt ở góc trái, rồi bấm nút Phone Link.');
+ const D=(k,t)=>run===me&&T().DEMO.say(k[0],k[1],t),wait=[];const rest=async ms=>{for(let e=Date.now()+ms;run===me&&Date.now()<e;)await w(150)};
+ const chat=(async()=>{const q=[...KH].sort(()=>Math.random()-.5);let n=0;while(run===me){if(n++%3===1&&q.length){const k=q.pop(),m=pick(MA),z=pick(SZ);if(Math.random()<.4){D(k,m+' size '+z+' ạ');await rest(1500);D(k,'e chốt nhé')}else D(k,'chốt '+m+' size '+z);wait.push(k)}else D(pick(KH),pick(NOI));await rest(1800+Math.random()*2600)}})();
+ const pay=(async()=>{await rest(14000);while(run===me){const k=wait.shift();if(k){if(Math.random()<.5){D(k,'e cok rồi nhé');await rest(2500)}if(run!==me)break;const stranger=Math.random()<.2;try{await money(stranger?pick(['NGUYEN THI HOA','TRAN VAN NAM','LE THU TRANG'])+' chuyen tien':noAcc(k[1])+' coc',true)}catch(e){console.error(e)}}await rest(12000+Math.random()*8000)}})();
+ await Promise.all([chat,pay]);if(!run)$('#go').disabled=false};
+$('#say').onsubmit=async e=>{e.preventDefault();const v=$('#cm').value.trim();if(!v)return;if(!started){busy(true);try{await start();started=true}finally{busy(false)}}T().DEMO.say(ME,MENICK,v);$('#cm').value='';cap('Comment của anh đã lên live. Khi chuyển khoản, anh ghi nội dung: '+ME)};
 // Thử thật: Chrome cho chọn đúng cửa sổ Phone Link, ảnh chỉ đọc ngay trên máy này
-let stream=null;const done=new Set();
+let stream=null;
 $('#real').onclick=async()=>{if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;$('#real').textContent='Thử với Phone Link thật';cap('Đã dừng đọc màn hình.');return}
  if(!navigator.mediaDevices?.getDisplayMedia)return cap('Trình duyệt này không cho đọc cửa sổ. Anh mở bằng Chrome trên laptop.');
  try{stream=await navigator.mediaDevices.getDisplayMedia({video:{frameRate:2},audio:false})}catch(e){return cap('Chưa chọn cửa sổ nào.')}
- $('#real').textContent='Dừng đọc Phone Link';cap('Đang đọc cửa sổ anh chọn. Để cửa sổ Phone Link mở, đừng thu nhỏ.');const v=$('#vd');v.srcObject=stream;await v.play();stream.getVideoTracks()[0].onended=()=>{if(stream)$('#real').click()};
- if(!started){await start();started=true}const mine=stream;let first=true;
- while(stream===mine){try{const c=document.createElement('canvas'),k=Math.min(2,3000/(v.videoWidth||1500));c.width=v.videoWidth*k;c.height=v.videoHeight*k;c.getContext('2d').drawImage(v,0,0,c.width,c.height);const{data}=await(await engine()).recognize(c);if(stream!==mine)break;const L=blocks(data.text);
-  if(!L.length)say('','Chưa thấy thông báo BIDV trong cửa sổ này',data.text.trim()?'Tool đọc được chữ khác, chờ tin BIDV mới.':'Tool chưa thấy chữ nào.');
-  for(const b of L){const key=b.replace(/\W/g,'').slice(0,80);if(done.has(key))continue;done.add(key);const r=result(b);if(r.skip)say('ask','Thấy tin BIDV nhưng chưa rõ nội dung chuyển khoản',b.slice(0,160))}}catch(e){console.error(e)}await w(2500)}};
+ const mine=stream,done=[];let first=true,last=[];$('#real').textContent='Dừng đọc Phone Link';cap('Đang đọc cửa sổ anh chọn. Để Phone Link mở cạnh Chrome, đừng thu nhỏ, đừng che.');const v=$('#vd');v.srcObject=stream;await v.play();stream.getVideoTracks()[0].onended=()=>{if(stream===mine)$('#real').click()};
+ if(!started){await start();started=true}
+ while(stream===mine){try{const c=document.createElement('canvas'),k=Math.min(2,3000/(v.videoWidth||1500));c.width=v.videoWidth*k;c.height=v.videoHeight*k;c.getContext('2d').drawImage(v,0,0,c.width,c.height);const{data}=await(await engine()).recognize(c);if(stream!==mine)break;
+  const L=blocks(data.text).map(b=>({b,k:keyOf(b)}));
+  if(first){first=false;done.push(...L.map(x=>x.k));say('',L.length?'Bỏ qua '+L.length+' tin BIDV cũ trong cửa sổ':'Chưa thấy tin BIDV nào trong cửa sổ','Đang chờ tin mới. Anh chuyển thử đi ạ.')}
+  else for(const x of L){if(done.some(k=>same(k,x.k)))continue;if(!last.some(k=>same(k,x.k)))continue; // thấy hai lần liền mới tính, tránh đọc lúc tin đang trượt vào
+   done.push(x.k);const r=result(x.b);if(r.skip&&!r.dup)say('ask','Thấy tin BIDV nhưng chưa rõ là tiền vào hay nội dung gì',x.b.slice(0,200))}
+  last=L.map(x=>x.k)}catch(e){console.error(e)}await w(1500)}};
 </script></body></html>
