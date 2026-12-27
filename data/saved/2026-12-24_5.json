@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798370676371,
+ "state": "xong",
+ "step": "",
+ "at": 1798370784277,
  "files": [
   "anh/2026-12-24/tin-5-oto/slide-01-6f1323.jpg",
   "anh/2026-12-24/tin-5-oto/slide-02-3c4ff4.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-24/tin-5-oto/caption.txt",
   "anh/2026-12-24/tin-5-oto/nguon.txt"
  ],
- "caption": "Lexus RX hay Porsche Macan: Cùng tầm tiền nhưng hai gu sống khác hẳn 🖤\nLướt xem 3 điểm khác biệt chỉ người cầm lái lâu mới nhận ra.\nAnh chị chọn sự êm ái thư giãn hàng ngày hay cảm xúc khi cầm lái?\n\n#xesang #lexusrx #porschemacan #doanhnhan"
+ "caption": "Lexus RX hay Porsche Macan: Cùng tầm tiền nhưng hai gu sống khác hẳn 🖤\nLướt xem 3 điểm khác biệt chỉ người cầm lái lâu mới nhận ra.\nAnh chị chọn sự êm ái thư giãn hàng ngày hay cảm xúc khi cầm lái?\n\n#xesang #lexusrx #porschemacan #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7723943282262345746",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
