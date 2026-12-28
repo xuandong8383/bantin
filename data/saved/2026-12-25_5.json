@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798425703276,
+ "state": "xong",
+ "step": "",
+ "at": 1798425823529,
  "files": [
   "anh/2026-12-25/tin-5-oto/slide-01-8f3ba0.jpg",
   "anh/2026-12-25/tin-5-oto/slide-02-dbbf9b.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-25/tin-5-oto/caption.txt",
   "anh/2026-12-25/tin-5-oto/nguon.txt"
  ],
- "caption": "Tầm tiền hơn bốn tỷ: chọn Land Cruiser hay Nissan Patrol? 🖤\nLướt xem 3 điều làm nên sự khác biệt giữa hai chiếc SUV cỡ lớn.\nAnh chị chọn chiếc xe giữ giá hay chiếc xe phục vụ gia đình?\n\n#xesang #landcruiser #nissanpatrol #doanhnhan #bietthu"
+ "caption": "Tầm tiền hơn bốn tỷ: chọn Land Cruiser hay Nissan Patrol? 🖤\nLướt xem 3 điều làm nên sự khác biệt giữa hai chiếc SUV cỡ lớn.\nAnh chị chọn chiếc xe giữ giá hay chiếc xe phục vụ gia đình?\n\n#xesang #landcruiser #nissanpatrol #doanhnhan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724179352187013140",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
