@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798425709727,
+ "state": "xong",
+ "step": "",
+ "at": 1798425822004,
  "files": [
   "anh/2026-12-25/tin-4-phongthuy/slide-01-2a1689.jpg",
   "anh/2026-12-25/tin-4-phongthuy/slide-02-fc9aeb.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-25/tin-4-phongthuy/caption.txt",
   "anh/2026-12-25/tin-4-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự đón năm mới: tạo khoảng trống để tụ sinh khí ✨\nLướt xem 4 khoảng thở giúp không gian thông thoáng đón vận khí 2027.\nKhu vực nào trong nhà đang cần gia đình anh chị tạo thêm khoảng thở?\n\n#phongthuy #phongthuybietthu #nam2027 #nhavuon #doanhnhan"
+ "caption": "Phong thuỷ biệt thự đón năm mới: tạo khoảng trống để tụ sinh khí ✨\nLướt xem 4 khoảng thở giúp không gian thông thoáng đón vận khí 2027.\nKhu vực nào trong nhà đang cần gia đình anh chị tạo thêm khoảng thở?\n\n#phongthuy #phongthuybietthu #nam2027 #nhavuon #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724179474757158930",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
