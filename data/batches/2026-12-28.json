@@ -322,6 +322,194 @@
      "imgsrc": "https://pixabay.com/photos/blonde-girl-book-reading-sit-1866951/"
     }
    ]
+  },
+  {
+   "id": "xe-sang-cu-hay-xe-nho-moi",
+   "channel": "oto",
+   "xe": [
+    "hyundai genesis",
+    "mercedes e class"
+   ],
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Cùng tầm tiền: Chọn xe sang đời cũ hay xe nhỏ đời mới?",
+   "cta": "Anh chị ưu tiên sự an tâm của xe mới hay trải nghiệm của xe sang cũ?",
+   "caption": "Cùng tầm tiền: chọn trải nghiệm xe sang cũ hay sự an tâm xe mới? 🚘\nLướt xem 3 điều người có kinh nghiệm luôn cân nhắc.\nAnh chị ưu tiên sự an tâm của xe mới hay trải nghiệm của xe sang cũ?",
+   "hashtags": [
+    "#xesang",
+    "#hyundaigenesis",
+    "#mercedes",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VietNamNet 28/12/2026",
+     "https://vietnamnet.vn/tung-la-sedan-tien-ty-hyundai-genesis-nay-chi-con-299-trieu-2589017.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe sang đời cũ <em>hay xe nhỏ mới</em>?",
+     "lead": "Cùng tầm tiền, lựa chọn nằm ở gu trải nghiệm của chủ xe.",
+     "v": "Cùng một khoản ngân sách vừa phải, chọn sự êm ái của sedan sang đời cũ hay sự tiện dụng của xe mới?",
+     "anh": "Xe sedan hạng sang màu đen đỗ trước lối vào biệt thự",
+     "q": "luxury sedan villa driveway car",
+     "tag": "Tầm tiền & gu",
+     "img": "img/2026-12-28__xe-sang-cu-hay-xe-nho-moi-1.jpg",
+     "credit": "pgottschalk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/coupe-limousine-car-luxury-car-1374436/"
+    },
+    {
+     "tag": "Khung gầm V6",
+     "h": "Khung gầm V6 đem lại <em>sự đầm chắc</em>",
+     "lead": "Máy lớn và dẫn động cầu sau mang lại sự yên tĩnh mà xe nhỏ khó sánh được.",
+     "hook": "Đổi lại là rủi ro gì?",
+     "v": "Khung gầm bệ vệ và động cơ sáu xi lanh mang lại độ êm ái mà những dòng xe đô thị cỡ nhỏ không thể có.",
+     "anh": "Cận cảnh khoang động cơ V6 sạch sẽ của xe sedan hạng sang",
+     "q": "v6 car engine bay",
+     "img": "img/2026-12-28__xe-sang-cu-hay-xe-nho-moi-2.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
+    },
+    {
+     "tag": "Hai góc nhìn",
+     "h": "Lựa chọn phản ánh <em>gu của chủ xe</em>",
+     "li": [
+      [
+       "Thực dụng:",
+       "Xe mới an tâm, dễ xoay trở trong phố đông"
+      ],
+      [
+       "Thưởng thức:",
+       "Xe sang cũ rộng rãi, êm ái cho gia đình"
+      ]
+     ],
+     "hook": "Người có kinh nghiệm chọn gì?",
+     "v": "Xe mới cho sự an tâm tuyệt đối hàng ngày, còn xe sang đời cũ lại dành cho người muốn tận hưởng sự rộng rãi.",
+     "anh": "Nội thất da màu kem cao cấp ở hàng ghế sau xe sedan",
+     "q": "luxury car interior leather seat",
+     "img": "img/2026-12-28__xe-sang-cu-hay-xe-nho-moi-3.jpg",
+     "credit": "Selami_Ersoy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+    },
+    {
+     "tag": "Trải nghiệm",
+     "h": "Xe sang cũ chỉ dành cho <em>người hiểu xe</em>",
+     "lead": "Sự am hiểu kỹ thuật và sẵn sàng chăm sóc là yếu tố quyết định.",
+     "hook": "Anh chị chọn hướng nào?",
+     "v": "Một chiếc sedan sang giá mềm chưa chắc là món hời cho số đông, nhưng lại là trải nghiệm thú vị với người am hiểu.",
+     "anh": "Doanh nhân đứng bên cạnh chiếc xe sedan đen bóng sang trọng",
+     "q": "businessman standing near black car",
+     "img": "img/2026-12-28__xe-sang-cu-hay-xe-nho-moi-4.jpg",
+     "credit": "Three-shots / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-because-automobile-travel-2102367/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Giá trị nằm ở <em>trải nghiệm thực tế</em>",
+     "lead": "Anh chị ưu tiên sự an tâm của xe mới hay trải nghiệm của xe sang cũ?",
+     "v": "Xe sang đời cũ hay xe mới đều có giá trị riêng. Quan trọng là chiếc xe đó phục vụ đúng gu sống của anh chị.",
+     "anh": "Chiếc sedan hạng sang di chuyển trên đường cao tốc buổi chiều",
+     "q": "luxury car highway sunset",
+     "img": "img/2026-12-28__xe-sang-cu-hay-xe-nho-moi-5.jpg",
+     "credit": "rolfvandewal / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+    }
+   ]
+  },
+  {
+   "id": "tam-tien-xe-duc-chon-logo-hay-trai-nghie",
+   "channel": "oto",
+   "xe": [
+    "genesis gv90",
+    "mercedes s class"
+   ],
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Ngang giá xe Đức đầu bảng, người thành đạt chọn logo hay trải nghiệm?",
+   "cta": "Nếu có tầm tiền xe Đức đầu bảng, anh chị chọn di sản hay sự khác biệt?",
+   "caption": "Khi xe sang vượt khỏi những chiếc logo quen thuộc 🖤\nLướt xem 3 góc nhìn về gu chọn xe ở tầm tiền này.\nNếu có tầm tiền xe Đức đầu bảng, anh chị chọn di sản hay sự khác biệt?",
+   "hashtags": [
+    "#xesang",
+    "#genesisgv90",
+    "#guchonxe",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VnExpress 23/12/2026",
+     "https://vnexpress.net/oto-han-quoc-dau-tien-gia-200-trieu-won-dat-hang-5159333.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Bỏ tiền mua <em>di sản</em> hay <em>trải nghiệm mới</em>?",
+     "lead": "Ở tầm tiền đỉnh cao, gu chọn xe bắt đầu chia đôi.",
+     "v": "Ở tầm tiền của những chiếc xe sang đầu bảng, chủ xe lựa chọn vì di sản thương hiệu lâu đời hay vì trải nghiệm thực tế khác biệt?",
+     "anh": "Chiếc SUV sang trọng màu tối đỗ trước biệt thự hiện đại, ánh sáng chiều ấm áp",
+     "q": "luxury suv villa driveway",
+     "tag": "Tầm tiền & gu",
+     "img": "img/2026-12-28__tam-tien-xe-duc-chon-logo-hay-trai-nghie-1.jpg",
+     "credit": "hoanglam55 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-amg-mercedes-benz-luxury-4843937/"
+    },
+    {
+     "tag": "Giá trị logo",
+     "h": "Logo quen thuộc mang lại <em>sự an tâm</em>",
+     "lead": "Nhiều người chọn thương hiệu lâu đời vì vị thế đã được xã hội định vị sẵn.",
+     "hook": "Còn lựa chọn khác?",
+     "v": "Một chiếc logo xe Đức quen thuộc mang đến sự an tâm tuyệt đối, vì vị thế của nó vốn đã được định vị sẵn trong mắt đối tác.",
+     "anh": "Cận cảnh logo xe sang mạ chrome sáng bóng trên nắp capo xe đen",
+     "q": "luxury car hood ornament",
+     "img": "img/2026-12-28__tam-tien-xe-duc-chon-logo-hay-trai-nghie-2.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-light-rear-red-benz-mercedes-4017161/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Sự khác biệt giữa <em>an toàn</em> và <em>thấu hiểu</em>",
+     "li": [
+      [
+       "Trường phái an toàn:",
+       "chọn di sản thương hiệu, không lo giải thích"
+      ],
+      [
+       "Trường phái trải nghiệm:",
+       "chọn tiện nghi đỉnh cao, hưởng thụ thực chất"
+      ]
+     ],
+     "hook": "Điều gì giữ chân chủ xe?",
+     "v": "Một bên chọn sự an toàn không cần giải thích với ai. Một bên chọn sự hưởng thụ thực chất từ không gian cá nhân hóa.",
+     "anh": "Nội thất xe sang bọc da cao cấp với góc nhìn tinh tế từ khoang sau",
+     "q": "luxury car interior brown leather",
+     "img": "img/2026-12-28__tam-tien-xe-duc-chon-logo-hay-trai-nghie-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-automotive-benz-car-2178289/"
+    },
+    {
+     "tag": "Trải nghiệm thực",
+     "h": "Sang trọng thực chất nằm ở <em>hàng ghế sau</em>",
+     "lead": "Cửa mở rộng rãi, chất liệu êm ái, cách âm tuyệt đối mới là giá trị hàng ngày.",
+     "hook": "Anh chị nghiêng về bên nào?",
+     "v": "Cuối cùng, sự thoải mái khi bước ra vào xe và sự riêng tư yên tĩnh hàng ngày mới là thứ ở lại lâu nhất với chủ nhân.",
+     "anh": "Chủ xe ngồi hàng ghế sau riêng tư, ánh sáng tự nhiên dịu nhẹ",
+     "q": "luxury car rear seat executive",
+     "img": "img/2026-12-28__tam-tien-xe-duc-chon-logo-hay-trai-nghie-4.jpg",
+     "credit": "AutoPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-automotive-design-car-5103856/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Xe sang là sự <em>vừa vặn</em> với bản thân",
+     "lead": "Nếu có tầm tiền xe Đức đầu bảng, anh chị chọn di sản hay sự khác biệt?",
+     "v": "Xe sang không chỉ để người ngoài nhìn vào, mà là cảm giác dễ chịu thực sự của chính anh chị mỗi lần sử dụng.",
+     "anh": "Chiếc SUV hạng sang di chuyển êm ái trên đường phố đô thị về đêm",
+     "q": "luxury car night city drive",
+     "img": "img/2026-12-28__tam-tien-xe-duc-chon-logo-hay-trai-nghie-5.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-off-road-vehicle-5264948/"
+    }
+   ]
   }
  ]
 }
