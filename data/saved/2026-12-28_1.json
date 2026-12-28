@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798425686512,
+ "state": "xong",
+ "step": "",
+ "at": 1798425821047,
  "files": [
   "anh/2026-12-28/tin-1-bds/slide-01-c52ee7.jpg",
   "anh/2026-12-28/tin-1-bds/slide-02-46e52b.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-28/tin-1-bds/caption.txt",
   "anh/2026-12-28/tin-1-bds/nguon.txt"
  ],
- "caption": "Quy hoạch hạ tầng quy mô lớn: dòng tiền 20 tỷ nên nhìn góc độ nào? 🏗️\nLướt xem 3 góc nhìn quản trị rủi ro khi đầu tư đô thị (theo báo 27/12).\nTheo anh chị, quy hoạch hạ tầng lớn là lực đẩy bền vững hay áp lực chờ đợi?\n\n#batdongsan #hatang #quyhoach #bietthu #nhadautu"
+ "caption": "Quy hoạch hạ tầng quy mô lớn: dòng tiền 20 tỷ nên nhìn góc độ nào? 🏗️\nLướt xem 3 góc nhìn quản trị rủi ro khi đầu tư đô thị (theo báo 27/12).\nTheo anh chị, quy hoạch hạ tầng lớn là lực đẩy bền vững hay áp lực chờ đợi?\n\n#batdongsan #hatang #quyhoach #bietthu #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724178936960190484",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
