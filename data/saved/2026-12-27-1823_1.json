@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798529348746,
+ "state": "xong",
+ "step": "",
+ "at": 1798529445721,
  "files": [
   "anh/2026-12-27-1823/tin-1-bds/slide-01-94ad60.jpg",
   "anh/2026-12-27-1823/tin-1-bds/slide-02-6469a8.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-27-1823/tin-1-bds/caption.txt",
   "anh/2026-12-27-1823/tin-1-bds/nguon.txt"
  ],
- "caption": "Đường sắt 23 phút về Hạ Long, người có tiền lớn nên chọn tài sản nào? 🚆\nLướt xem 3 góc nhìn phân tích bài toán vị trí (theo báo 25/12).\nVới anh chị, tài sản ven ga lớn là cơ hội kinh doanh hay kênh tích sản lâu dài?\n\n#batdongsan #bietthu #halong #hatang #nhadautu"
+ "caption": "Đường sắt 23 phút về Hạ Long, người có tiền lớn nên chọn tài sản nào? 🚆\nLướt xem 3 góc nhìn phân tích bài toán vị trí (theo báo 25/12).\nVới anh chị, tài sản ven ga lớn là cơ hội kinh doanh hay kênh tích sản lâu dài?\n\n#batdongsan #bietthu #halong #hatang #nhadautu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724624983791896596",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
