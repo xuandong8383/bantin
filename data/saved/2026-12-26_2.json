@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798529319239,
+ "state": "xong",
+ "step": "",
+ "at": 1798529447082,
  "files": [
   "anh/2026-12-26/tin-2-phongthuy/slide-01-0a33a4.jpg",
   "anh/2026-12-26/tin-2-phongthuy/slide-02-e7b29b.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-26/tin-2-phongthuy/caption.txt",
   "anh/2026-12-26/tin-2-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: chọn căn mặt đường lớn sao cho vừa sang vừa tĩnh? 🏡\nLướt xem 4 tiêu chí chọn vị trí đất giúp nhà luôn thoáng và tụ khí.\nKhi chọn căn biệt thự, anh chị ưu tiên sự tiện lợi hay không gian yên tĩnh hơn?\n\n#phongthuy #phongthuybietthu #choncannha #batdongsan #bietthu"
+ "caption": "Phong thuỷ biệt thự: chọn căn mặt đường lớn sao cho vừa sang vừa tĩnh? 🏡\nLướt xem 4 tiêu chí chọn vị trí đất giúp nhà luôn thoáng và tụ khí.\nKhi chọn căn biệt thự, anh chị ưu tiên sự tiện lợi hay không gian yên tĩnh hơn?\n\n#phongthuy #phongthuybietthu #choncannha #batdongsan #bietthu",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724625046811789313",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
