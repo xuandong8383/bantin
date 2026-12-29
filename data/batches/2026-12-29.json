@@ -262,6 +262,203 @@
      "imgsrc": "https://pixabay.com/photos/house-architecture-driveway-home-3172973/"
     }
    ]
+  },
+  {
+   "id": "khoang-lai-tinh-lang",
+   "channel": "oto",
+   "xe": [
+    "lexus es",
+    "mercedes s class"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Khoang lái tĩnh lặng: Xe điện hay xe hybrid êm hơn?",
+   "cta": "Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
+   "caption": "Cabin xe sang: vì sao không phải cứ xe điện là tĩnh lặng nhất? 🤫\nLướt xem 3 điều tạo nên sự êm ái thực sự của khoang lái.\nAnh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
+   "hashtags": [
+    "#xesang",
+    "#lexus",
+    "#trainghiemxe",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VnExpress 28/12/2026",
+     "https://vnexpress.net/mau-oto-it-tieng-on-nhat-khong-phai-xe-dien-5160894.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe càng đắt có <em>càng yên tĩnh</em>?",
+     "lead": "Khoang cabin tĩnh lặng không chỉ nhờ động cơ.",
+     "v": "Nhiều người nghĩ xe điện hay xe càng đắt tiền thì mặc định phải tĩnh lặng tuyệt đối. Thực tế lại không đơn giản như vậy.",
+     "anh": "Khoang lái xe sedan hạng sang tĩnh lặng nhìn từ ghế phụ, nội thất bọc da cao cấp",
+     "q": "luxury car interior quiet",
+     "tag": "Chi phí thật",
+     "img": "img/2026-12-29__khoang-lai-tinh-lang-1.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
+    },
+    {
+     "tag": "Độ ồn cabin",
+     "h": "Động cơ êm <em>chưa chắc khoang lái tĩnh</em>",
+     "lead": "Khi máy không gầm, tiếng lốp và tiếng gió dội vào kính lại rõ hơn bao giờ hết.",
+     "hook": "Cách âm nằm ở đâu?",
+     "v": "Khi tiếng máy biến mất, tiếng lốp miết xuống đường và tiếng gió tạt lại lộ rõ. Độ êm thực sự không chỉ nằm ở khối động cơ.",
+     "anh": "Cận cảnh cửa kính hai lớp dày dặn trên xe sedan sang trọng",
+     "q": "car acoustic glass door",
+     "img": "img/2026-12-29__khoang-lai-tinh-lang-2.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099616/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Xe điện hay hybrid: <em>đâu là độ tĩnh thật</em>?",
+     "li": [
+      [
+       "Xe điện:",
+       "máy êm nhưng dễ ù và rõ tiếng lốp"
+      ],
+      [
+       "Xe hybrid:",
+       "tiêu âm gầm tốt, triệt tiêu tiếng gió"
+      ]
+     ],
+     "hook": "Giá trị nằm ở đâu?",
+     "v": "Xe điện triệt tiêu tiếng máy, nhưng những dòng xe hybrid hạng sang lại xử lý rất khéo tiếng gió và rung động mặt đường.",
+     "anh": "Xe sedan hybrid màu đen di chuyển êm ái trên đường cao tốc buổi chiều",
+     "q": "black hybrid luxury car",
+     "img": "img/2026-12-29__khoang-lai-tinh-lang-3.jpg",
+     "credit": "rolfvandewal / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+    },
+    {
+     "tag": "Trải nghiệm thật",
+     "h": "Sang trọng là <em>khoảng lặng sau giờ làm</em>",
+     "lead": "Bước vào xe, đóng cửa lại và tách biệt hoàn toàn với phố xá xô bồ ngoài kia.",
+     "hook": "Điều gì đáng tiền?",
+     "v": "Với người bận rộn, cabin xe là không gian hiếm hoi trong ngày để đầu óc được nghỉ ngơi trọn vẹn, không bị làm phiền.",
+     "anh": "Doanh nhân nhắm mắt nghỉ ngơi ở hàng ghế sau xe sang êm ái",
+     "q": "executive car rear seat",
+     "img": "img/2026-12-29__khoang-lai-tinh-lang-4.jpg",
+     "credit": "Selami_Ersoy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Sự êm ái thực sự <em>cần sự tinh tế</em>",
+     "lead": "Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
+     "v": "Độ êm ái của chiếc xe không đến từ lý thuyết trên giấy, mà từ sự tinh tế khi cầm lái đường dài. Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
+     "anh": "Xe sedan sang trọng đỗ trong khuôn viên biệt thự yên tĩnh lúc hoàng hôn",
+     "q": "luxury car villa driveway",
+     "img": "img/2026-12-29__khoang-lai-tinh-lang-5.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+    }
+   ]
+  },
+  {
+   "id": "xe-sang-trieu-cay-so",
+   "channel": "oto",
+   "xe": [
+    "mercedes e class",
+    "lexus es"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Xe sang triệu cây số: nghịch lý độ bền và công nghệ",
+   "cta": "Anh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
+   "caption": "Xe sang ngày nay: thừa công nghệ hay thiếu độ bền cơ khí? 🚗\nLướt xem 3 điều làm nên giá trị một chiếc xe gắn bó cả đời.\nAnh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
+   "hashtags": [
+    "#xesang",
+    "#mercedes",
+    "#eclass",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "VnExpress 28/12/2026",
+     "https://vnexpress.net/nhung-mau-oto-trieu-cay-so-5160845.html"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe sang chạy <em>triệu cây số</em>: nghịch lý?",
+     "lead": "Càng nhiều công nghệ, xe càng nhanh phải đổi?",
+     "v": "Những chiếc xe sang bền bỉ nhất thế giới thường có một điểm chung khiến chúng ta phải suy nghĩ.",
+     "anh": "Chiếc Mercedes E-Class đen bóng đỗ trước sảnh toà nhà văn phòng hiện đại",
+     "q": "black mercedes car driveway",
+     "tag": "Chi phí thật",
+     "img": "img/2026-12-29__xe-sang-trieu-cay-so-1.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-benz-mercedes-rim-tyre-black-4048220/"
+    },
+    {
+     "tag": "Cốt lõi",
+     "h": "Cơ khí thuần túy hay <em>ngập tràn màn hình</em>?",
+     "li": [
+      [
+       "Cơ khí chuẩn:",
+       "bền bỉ hàng chục năm, ít nằm xưởng"
+      ],
+      [
+       "Nhiều cảm biến:",
+       "tiện nghi nhưng dễ phát sinh lỗi vặt"
+      ]
+     ],
+     "hook": "Xe sang nên bền thế nào?",
+     "v": "Một cỗ máy cơ khí chuẩn mực có thể lăn bánh hàng chục năm, trong khi xe ngập màn hình lại dễ báo lỗi linh tinh.",
+     "anh": "Khoang lái nội thất da cao cấp và ốp gỗ của sedan hạng sang",
+     "q": "mercedes car leather interior",
+     "img": "img/2026-12-29__xe-sang-trieu-cay-so-2.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099624/"
+    },
+    {
+     "tag": "Trải nghiệm",
+     "h": "Sang trọng thật là <em>sự an tâm</em> tuyệt đối",
+     "lead": "Chuyến công tác xa, xe không bao giờ nằm đường mới là đẳng cấp phục vụ thật sự.",
+     "hook": "Còn chuyện đổi xe thì sao?",
+     "v": "Với người bận rộn, chiếc xe giá trị nhất là chiếc xe luôn sẵn sàng lăn bánh, không bao giờ làm trễ giờ hẹn quan trọng.",
+     "anh": "Sedan hạng sang chạy đầm chắc trên đường cao tốc lúc hoàng hôn",
+     "q": "luxury car highway driving",
+     "img": "img/2026-12-29__xe-sang-trieu-cay-so-3.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-off-road-vehicle-5264948/"
+    },
+    {
+     "tag": "Hai trường phái",
+     "h": "Đổi xe theo mốt hay <em>dùng đến cả đời</em>?",
+     "li": [
+      [
+       "Người thích mới:",
+       "vài năm đổi xe một lần để lấy mẫu mã"
+      ],
+      [
+       "Người kinh doanh:",
+       "giữ xe tốt để làm bạn đồng hành tin cậy"
+      ]
+     ],
+     "hook": "Vậy giá trị xe nằm ở đâu?",
+     "v": "Có người đổi xe theo vòng đời mẫu mã, nhưng cũng có người gắn bó với chiếc xe quen thuộc như một người bạn tri kỷ.",
+     "anh": "Sedan đen sang trọng đỗ gọn gàng trong garage biệt thự liền kề",
+     "q": "mercedes sedan villa garage",
+     "img": "img/2026-12-29__xe-sang-trieu-cay-so-4.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-light-rear-red-benz-mercedes-4017161/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Đẳng cấp chiếc xe nằm ở <em>độ tin cậy</em>",
+     "lead": "Anh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
+     "v": "Đẳng cấp thật sự của xe sang nằm ở độ tin cậy. Anh chị chọn xe ngập tràn công nghệ mới hay một cỗ máy cơ khí bền bỉ cả đời?",
+     "anh": "Doanh nhân bước xuống từ hàng ghế sau xe sang tại sảnh hội nghị",
+     "q": "businessman executive luxury car",
+     "img": "img/2026-12-29__xe-sang-trieu-cay-so-5.jpg",
+     "credit": "AutoPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-automotive-design-car-5103856/"
+    }
+   ]
   }
  ]
 }
