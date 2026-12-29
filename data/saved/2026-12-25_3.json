@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798529331194,
+ "state": "xong",
+ "step": "",
+ "at": 1798529443207,
  "files": [
   "anh/2026-12-25/tin-3-phongthuy/slide-01-77038b.jpg",
   "anh/2026-12-25/tin-3-phongthuy/slide-02-7f3b1b.jpg",
@@ -12,5 +12,11 @@
   "anh/2026-12-25/tin-3-phongthuy/caption.txt",
   "anh/2026-12-25/tin-3-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ sân vườn biệt thự: lối đi thẳng hay uốn lượn mới tụ khí? 🌿\nLướt xem 4 lý do thực tế từ nhịp bước chân và dòng gió.\nKhoảng sân vườn nhà anh chị mang lại cảm giác thong thả hay vội vã?\n\n#phongthuy #sanvuonbietthu #kientruc #bietthu #doanhnhan"
+ "caption": "Phong thuỷ sân vườn biệt thự: lối đi thẳng hay uốn lượn mới tụ khí? 🌿\nLướt xem 4 lý do thực tế từ nhịp bước chân và dòng gió.\nKhoảng sân vườn nhà anh chị mang lại cảm giác thong thả hay vội vã?\n\n#phongthuy #sanvuonbietthu #kientruc #bietthu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724624833203619860",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
