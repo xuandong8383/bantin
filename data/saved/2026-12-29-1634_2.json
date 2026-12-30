@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798608781385,
+ "state": "xong",
+ "step": "",
+ "at": 1798608900513,
  "files": [
   "anh/2026-12-29-1634/tin-2-bds/slide-01-652379.jpg",
   "anh/2026-12-29-1634/tin-2-bds/slide-02-df2c86.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-29-1634/tin-2-bds/caption.txt",
   "anh/2026-12-29-1634/tin-2-bds/nguon.txt"
  ],
- "caption": "Second home nghỉ dưỡng: giữ tiền hay chăm sóc sức khỏe gia đình? 🌿\nLướt xem 3 nguyên tắc chọn tài sản an dưỡng đường dài (theo báo 25/12).\nVới anh chị, second home là nơi giữ tiền hay nâng tầm sức khỏe?\n\n#batdongsan #secondhome #bietthu #nhadautu #doanhnhan"
+ "caption": "Second home nghỉ dưỡng: giữ tiền hay chăm sóc sức khỏe gia đình? 🌿\nLướt xem 3 nguyên tắc chọn tài sản an dưỡng đường dài (theo báo 25/12).\nVới anh chị, second home là nơi giữ tiền hay nâng tầm sức khỏe?\n\n#batdongsan #secondhome #bietthu #nhadautu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7724965972368541702",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
