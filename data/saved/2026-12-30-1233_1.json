@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798681352600,
+ "state": "xong",
+ "step": "",
+ "at": 1798681448416,
  "files": [
   "anh/2026-12-30-1233/tin-1-bds/slide-01-a8b5a9.jpg",
   "anh/2026-12-30-1233/tin-1-bds/slide-02-619c77.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-30-1233/tin-1-bds/caption.txt",
   "anh/2026-12-30-1233/tin-1-bds/nguon.txt"
  ],
- "caption": "Thuế đất bỏ hoang 0,2%: nhà đầu tư nên chọn biệt thự xây sẵn hay găm đất nền? 🏛️\nLướt xem 3 góc nhìn quản trị tài sản (theo báo 30/12).\nKhi luật mới áp thuế đất bỏ hoang, anh chị ưu tiên chọn biệt thự xây sẵn hay găm đất nền?\n\n#batdongsan #thaptang #biethu #nhadautu #doanhnhan"
+ "caption": "Thuế đất bỏ hoang 0,2%: nhà đầu tư nên chọn biệt thự xây sẵn hay găm đất nền? 🏛️\nLướt xem 3 góc nhìn quản trị tài sản (theo báo 30/12).\nKhi luật mới áp thuế đất bỏ hoang, anh chị ưu tiên chọn biệt thự xây sẵn hay găm đất nền?\n\n#batdongsan #thaptang #biethu #nhadautu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7725277548740872200",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
