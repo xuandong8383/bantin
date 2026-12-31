@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798681368772,
+ "state": "xong",
+ "step": "",
+ "at": 1798681449826,
  "files": [
   "anh/2026-12-27/tin-3-oto/slide-01-c73d59.jpg",
   "anh/2026-12-27/tin-3-oto/slide-02-465f74.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-27/tin-3-oto/caption.txt",
   "anh/2026-12-27/tin-3-oto/nguon.txt"
  ],
- "caption": "Bỏ xe sang 3 tỷ để chọn sự êm ái cho gia đình: gu hay thực dụng? 🖤\nLướt xem lý do người từng đổi nhiều đời xe thay đổi góc nhìn.\nAnh chị ưu tiên thương hiệu xe sang hay sự thoải mái thực tế cho gia đình?\n\n#xesang #suvgiadinh #trainghiemxe #doanhnhan"
+ "caption": "Bỏ xe sang 3 tỷ để chọn sự êm ái cho gia đình: gu hay thực dụng? 🖤\nLướt xem lý do người từng đổi nhiều đời xe thay đổi góc nhìn.\nAnh chị ưu tiên thương hiệu xe sang hay sự thoải mái thực tế cho gia đình?\n\n#xesang #suvgiadinh #trainghiemxe #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7725277368356669446",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
