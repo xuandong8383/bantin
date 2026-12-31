@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798681371069,
+ "state": "xong",
+ "step": "",
+ "at": 1798681444743,
  "files": [
   "anh/2026-12-27/tin-4-oto/slide-01-e8b248.jpg",
   "anh/2026-12-27/tin-4-oto/slide-02-bbd1b0.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-27/tin-4-oto/caption.txt",
   "anh/2026-12-27/tin-4-oto/nguon.txt"
  ],
- "caption": "Sedan truyền thống hay Four-door Coupe: gu nào nâng tầm vị thế? 🖤\nLướt xem 3 điểm khác biệt giữa hai trường phái.\nAnh chị ưu tiên sự chuẩn mực doanh nhân hay cảm giác làm chủ tay lái?\n\n#xesang #panamera #bmw7series #doanhnhan #guxe"
+ "caption": "Sedan truyền thống hay Four-door Coupe: gu nào nâng tầm vị thế? 🖤\nLướt xem 3 điểm khác biệt giữa hai trường phái.\nAnh chị ưu tiên sự chuẩn mực doanh nhân hay cảm giác làm chủ tay lái?\n\n#xesang #panamera #bmw7series #doanhnhan #guxe",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7725277283115911175",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
