@@ -84,6 +84,95 @@
      "imgsrc": "https://pixabay.com/photos/infinity-pool-pool-swimming-pool-2396808/"
     }
    ]
+  },
+  {
+   "id": "chieu-sang-san-vuon-biet-thu",
+   "channel": "phongthuy",
+   "angle": "Sân vườn, mặt nước & ánh sáng",
+   "title": "Chiếu sáng sân vườn biệt thự: 4 lưu ý để ấm áp và tụ khí",
+   "cta": "Sân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
+   "caption": "Phong thuỷ biệt thự: Đèn sân vườn chiếu sáng thế nào để giữ ấm không gian? 🌿\nLướt xem 4 lưu ý chiếu sáng cảnh quan giúp tụ khí và tạo sự thư thái.\nSân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
+   "hashtags": [
+    "#phongthuy",
+    "#phongthuybietthu",
+    "#sanvuon",
+    "#kientruc",
+    "#bietthu"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Sân vườn, mặt nước & ánh sáng",
+     "h": "Đèn sân vườn biệt thự: <em>Chiếu sáng thế nào</em> mới tụ khí?",
+     "lead": "Nghệ thuật cân bằng ánh sáng và bóng tối đêm về.",
+     "v": "Đèn sân vườn biệt thự chiếu sáng thế nào để vừa ấm áp lại vừa giữ được sinh khí cho căn nhà? Lướt tiếp nhé.",
+     "anh": "Sân vườn biệt thự về đêm được chiếu sáng lung linh nhẹ nhàng",
+     "q": "luxury villa garden night lighting",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-1.jpg",
+     "credit": "Muntzir_Mehdi / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pool-house-modern-house-water-4272310/"
+    },
+    {
+     "tag": "Ánh sáng hắt",
+     "h": "Tránh chiếu <em>rọi thẳng</em> vào cửa phòng ngủ",
+     "lead": "Luồng sáng quá mạnh rọi trực tiếp gây chói mắt và phá vỡ giấc ngủ. Nên dùng ánh sáng hắt gốc cây hoặc vách tường để tạo thị giác êm dịu.",
+     "hook": "Còn lối đi sân vườn?",
+     "v": "Đèn sân vườn nên hắt nhẹ vào gốc cây hoặc vách tường để tránh rọi thẳng vào phòng ngủ.",
+     "anh": "Đèn hắt gốc cây trong sân vườn biệt thự ban đêm",
+     "q": "garden tree uplighting evening",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-2.jpg",
+     "credit": "pixel2013 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sunset-tree-silhouette-dusk-lonely-3156176/"
+    },
+    {
+     "tag": "Dẫn lối đi",
+     "h": "Đèn tầm thấp <em>dẫn dắt luồng khí</em> về đêm",
+     "lead": "Ánh sáng bước chân giúp việc đi lại an toàn và định hình luồng di chuyển. Khi các điểm sáng nối tiếp mềm mại, cảm giác thư thái của gia chủ cũng tăng lên.",
+     "hook": "Góc tối thì xử lý sao?",
+     "v": "Đèn tầm thấp giúp định hình lối đi an toàn và tạo sự thư thái cho gia chủ khi dạo bước.",
+     "anh": "Lối đi sân vườn có đèn nấm chiếu xuống mặt đá",
+     "q": "villa garden path bollard light",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-3.jpg",
+     "credit": "fietzfotos / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-castle-garden-fence-gate-5154915/"
+    },
+    {
+     "tag": "Điểm nhấn tĩnh",
+     "h": "Chiếu sáng mảng xanh <em>tạo độ sâu</em> không gian",
+     "lead": "Đèn tập trung vào bụi cây hay tiểu cảnh phía xa làm rộng thị giác. Người trong nhà nhìn ra không cảm thấy sự mịt mùng tối đen, giữ sự an tâm.",
+     "hook": "Tông màu đèn thì sao?",
+     "v": "Chiếu sáng tiểu cảnh xa giúp mở rộng tầm nhìn đêm, loại bỏ cảm giác bất an khi nhìn ra ngoài.",
+     "anh": "Góc sân vườn biệt thự có đèn hắt vào bụi trúc trang trí",
+     "q": "luxury landscape lighting bamboo",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-4.jpg",
+     "credit": "Big_Heart / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bamboo-road-forest-nature-walk-4545050/"
+    },
+    {
+     "tag": "Sắc độ nhiệt",
+     "h": "Ưu tiên <em>ánh sáng ấm</em> thay vì ánh sáng trắng",
+     "lead": "Ánh sáng vàng ấm từ 2700K đến 3000K mang lại cảm giác dễ chịu và tụ khí. Ánh sáng quá trắng làm không gian đêm bị lạnh và triệt tiêu sinh khí.",
+     "hook": "Điều chốt lại",
+     "v": "Ánh sáng vàng ấm giúp không gian đêm tụ khí và mang lại cảm giác ấm áp, bình yên.",
+     "anh": "Đèn vàng ấm áp trang trí biệt thự sân vườn đêm",
+     "q": "warm outdoor light villa garden",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-5.jpg",
+     "credit": "Jupilu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/classic-bike-old-house-kiss-love-10119091/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Ánh sáng vừa đủ <em>mới giữ được tĩnh lặng</em>",
+     "lead": "Sân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
+     "v": "Ánh sáng vừa đủ giúp ngôi nhà luôn ấm cúng và tĩnh tại. Anh chị thường thích góc nào nhất trong vườn nhà mình?",
+     "anh": "Toàn cảnh sân vườn biệt thự lên đèn ấm áp lúc hoàng hôn",
+     "q": "villa garden lighting twilight",
+     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-6.jpg",
+     "credit": "Vic_Padilla / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mansion-town-architecture-goods-5148721/"
+    }
+   ]
   }
  ]
 }
