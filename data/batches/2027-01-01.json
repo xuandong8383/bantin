@@ -1,0 +1,89 @@
+{
+ "id": "2027-01-01",
+ "label": "Sáng 01/01",
+ "date": "01/01/2027",
+ "stories": [
+  {
+   "id": "du-bao-giam-lai-suat-co-cau-tai-san",
+   "channel": "bds",
+   "angle": "Dòng tiền & lãi suất",
+   "title": "Dự báo giảm lãi suất: Người có 10–50 tỷ nên cơ cấu tài sản ra sao?",
+   "cta": "Anh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
+   "caption": "Lãi suất được dự báo hạ nhiệt: bài toán đi tiền cho tài sản thấp tầng 🏛️\nLướt xem 3 nguyên tắc cơ cấu danh mục cho người có 10–50 tỷ (theo báo 31/12).\nAnh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
+   "hashtags": [
+    "#batdongsan",
+    "#bietthu",
+    "#laisuat",
+    "#nhadautu",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "CafeF 31/12/2026",
+     "https://cafef.vn/du-bao-sap-giam-lai-suat-de-tho-vay-mua-nha-ha-nhiet-ap-luc-chi-tieu-188261231142038114.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Dòng tiền & lãi suất",
+     "h": "Dự báo hạ lãi suất: <em>tiền lớn</em> nên đi đâu?",
+     "lead": "Góc nhìn phân bổ cho tài sản 10–50 tỷ.",
+     "v": "Dự báo lãi suất có thể hạ nhiệt từ giữa năm hai nghìn không trăm hai bảy, dòng tiền lớn nên chuẩn bị thế nào?",
+     "anh": "Khu biệt thự ven biển cao cấp trong ánh bình minh tĩnh lặng",
+     "q": "luxury coastal villa sunrise",
+     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-1.jpg",
+     "credit": "ShimaFM / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bedroom-luxury-modern-nature-10524001/"
+    },
+    {
+     "tag": "Tín hiệu",
+     "h": "Điểm đảo chiều thường đến <em>trước dòng tiền</em>",
+     "lead": "Khi dự báo lãi suất hạ dần vào giữa năm 2027, nhà đầu tư lớn thường gom tài sản chất lượng ngay từ vùng trũng thanh khoản, thay vì đợi thị trường quá rõ ràng.",
+     "hook": "Nhưng rủi ro là gì?",
+     "v": "Khi kỳ vọng lãi suất giảm dần, dòng tiền tổ chức thường âm thầm đi trước một nhịp để gom tài sản đắc địa.",
+     "anh": "Toàn cảnh dự án đô thị thấp tầng quy hoạch bài bản ven vịnh biển",
+     "q": "coastal masterplan aerial view",
+     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-2.jpg",
+     "credit": "Mduman1997 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/beach-ocean-waves-coast-shore-5531919/"
+    },
+    {
+     "tag": "Rủi ro",
+     "h": "Bẫy đòn bẩy khi <em>đón đầu quá sớm</em>",
+     "lead": "Lãi suất chưa giảm ngay lập tức. Dùng nợ vay quá mức ở vùng chuyển giao chu kỳ dễ khiến nhà đầu tư kiệt sức dòng tiền trước khi tài sản kịp sinh lời.",
+     "hook": "Vậy phòng thủ ra sao?",
+     "v": "Lãi suất chưa hạ ngay lập tức. Vay mượn quá nhiều lúc này sẽ biến cơ hội thành gánh nặng tài chính.",
+     "anh": "Không gian phòng khách biệt thự sang trọng nhìn ra sân vườn ngập nắng",
+     "q": "modern luxury villa interior",
+     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-3.jpg",
+     "credit": "Muntzir / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/window-indoors-empty-architecture-3065345/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Ưu tiên <em>sản phẩm khan hiếm</em> và tự vận hành",
+     "lead": "Khoản vốn hai mươi đến năm mươi tỷ nên hướng về thấp tầng ven biển hoặc đại đô thị có hạ tầng thật, pháp lý chuẩn, sẵn sàng khai thác dòng tiền hữu hình.",
+     "hook": "Góc nhìn dài hạn thế nào?",
+     "v": "Với số vốn lớn, nguyên tắc cốt lõi là chọn bất động sản có pháp lý hoàn chỉnh và vị trí không thể thay thế.",
+     "anh": "Tuyến cao tốc và cầu dây văng hiện đại kết nối trực tiếp vào đô thị biển",
+     "q": "coastal highway bridge aerial",
+     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-4.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sea-water-bay-tree-plant-nature-2597552/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Tài sản trú ẩn phải tạo ra <em>sự thảnh thơi</em>",
+     "lead": "Anh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
+     "v": "Tài sản giá trị lớn phải đem lại sự an tâm. Anh chị chọn giữ tiền mặt hay tích lũy tài sản từ bây giờ?",
+     "anh": "Biệt thự nghỉ dưỡng bên bờ biển với hồ bơi vô cực lúc hoàng hôn",
+     "q": "luxury villa pool ocean sunset",
+     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-5.jpg",
+     "credit": "lenchen87 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/infinity-pool-pool-swimming-pool-2396808/"
+    }
+   ]
+  }
+ ]
+}
