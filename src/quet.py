@@ -57,14 +57,14 @@ GIỌNG: điềm tĩnh, sắc sảo, thực tế, tôn trọng gu người đọ
 CẤM: kiểu "Bảng giá mới nhất...", "Hot: đại gia tậu...", "Kỷ lục đấu giá...", "giá sốc", "siêu phẩm", "gây sốt", "dân mạng xôn xao". Không nêu tên người thật (đại gia, ca sĩ) trên thẻ hay caption. Không liệt kê thông số khô khan; tối đa 1 con số trên cả bài và chỉ khi nó phục vụ luận điểm.
 CHỌN ĐÚNG 1 GÓC "angle" trong 4 góc: "So sánh tầm tiền & gu" | "Tâm lý & vị thế người giàu" | "Chi phí & trải nghiệm thực tế" | "Lối sống & không gian đỗ/sống".
 CẤU TRÚC 5 thẻ (slides):
-- Thẻ 1 (style "cover"): "h" = HOOK tối đa 10 chữ (đếm cả chữ trong <em>), gây tò mò hoặc tạo đối lập rõ (vd "Đi Maybach hay đi Land Cruiser: ai kín hơn?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự đặt vấn đề.
+- Thẻ 1 (style "cover"): "h" = HOOK tối đa 10 chữ (đếm cả chữ trong <em>), gây tò mò hoặc tạo đối lập rõ và PHẢI nêu tên 2 mẫu xe để so, hoặc 1 vật cụ thể trên xe (vd "Cùng tầm tiền: LX 600 hay Range Rover?", "Ghế da sáng màu: sang hay phiền?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự đặt vấn đề.
 - Thẻ 2–4: mỗi thẻ MỘT luận điểm rõ. "tag" = 2–3 chữ tên luận điểm (vd "Hàng ghế sau", "Giữ giá", "Chỗ đỗ"); "h" ≤ 48 ký tự là câu luận điểm, có <em>; thêm "lead" (1 câu ≤ 80 ký tự, trải nghiệm thật, chi tiết đời thường) HOẶC "li" = 2 cặp ["Nhãn:", "nội dung ≤ 45 ký tự"] (dùng cho so sánh 2 trường phái, vd ["Trường phái A:", "..."],["Trường phái B:", "..."]). Thẻ 2–4 có "hook" (≤ 28 ký tự, gợi lướt tiếp).
 - Thẻ 5 (chốt): "tag" "Góc nhìn"; "h" = câu chốt quan điểm ≤ 48 ký tự; "lead" = CÂU HỎI THẢO LUẬN ngắn (= "cta"). Không "follow đi", không hook.
 - Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên (số đọc thành chữ).
 - Mỗi thẻ: "anh" = mô tả ẢNH CHỤP THẬT tiếng Việt cần dùng (xe thật/nội thất/hàng ghế sau/garage biệt thự/sảnh khách sạn/phong cách sống sang trọng, rõ nét). Không phong cảnh mờ, không ảnh minh hoạ lạc đề, không hình vẽ.
 - Mỗi thẻ: "q" = 2–5 từ khoá TIẾNG ANH để tìm đúng ảnh đó trên Pixabay (vd "luxury car rear seat", "black suv villa driveway", "chauffeur opening car door", "car interior leather"). Từ khoá PHẢI có chữ "car" hoặc "suv" (hoặc tên hãng khi thẻ nói đúng hãng đó), không tìm nhà, phong cảnh, người không có xe.
 - "xe" = 1–2 tên mẫu xe TIẾNG ANH mà bài đang bàn (vd ["toyota land cruiser","lexus lx"], ["mercedes s class"]); bài bàn chung thì ghi 2 mẫu tiêu biểu đúng phân khúc. Dùng để tìm ảnh đúng mẫu.
-- "angle" = 1 trong 4 góc ở trên (ghi đúng chữ). "cta" = câu hỏi thảo luận ≤ 90 ký tự, mở (không phải CÓ/KHÔNG), kéo người đúng tệp vào tranh luận (vd "Anh chị chọn xe cho mình lái hay cho mình ngồi sau?").
+- "angle" = 1 trong 4 góc ở trên (ghi đúng chữ). "cta" = câu hỏi thảo luận ≤ 90 ký tự, mở (không phải CÓ/KHÔNG), kéo người đúng tệp vào tranh luận (bài so 2 xe thì gọi lại đúng tên 2 xe, vd "LX 600 hay Range Rover, anh chị chọn chiếc nào?").
 - CHỈ dùng sự thật có trong bài nguồn hoặc kiến thức phổ thông chắc chắn đúng; không bịa số, không bịa giá. Trải nghiệm thì viết dạng quan sát chung ("nhiều chủ xe kể…", "ngồi sau 2 tiếng mới thấy…").
 - "caption" = đúng 3 dòng nối bằng \\n: (1) câu móc góc nhìn ≤ 80 ký tự có từ khoá khách hay tìm (tên dòng xe hoặc "xe sang"), có thể 1 emoji cuối, không giật tít; (2) lý do lướt ("Lướt xem 3 điều …"); (3) đúng câu "cta".
 - "hashtags" = 4–5 cái: #xesang + 2 đúng ngách (dòng xe/chủ đề) + 1 theo tệp (#doanhnhan, #nguoithanhdat, #bietthu...). Không #fyp.
@@ -95,7 +95,7 @@ GIỌNG: như một nhà cố vấn tài sản riêng (Private Wealth Advisor): 
 CẤM chữ kiểu môi giới/báo mạng: "sốc", "gây sốt", "sốt đất", "cháy hàng", "hot", "chốt ngay", "cơ hội vàng", "suất ngoại giao", "x2 tài sản", "lãi khủng", "đổ xô", "dân mạng xôn xao", "đừng bỏ lỡ", "nhanh tay". Không nêu tên người thật.
 CHỌN ĐÚNG 1 GÓC "angle": "Dòng tiền & lãi suất" | "Hạ tầng & quy hoạch" | "Chọn tài sản thấp tầng" | "Second home & nghỉ dưỡng".
 CẤU TRÚC 5 thẻ (slides):
-- Thẻ 1 (style "cover"): "h" = HOOK 8–10 chữ (đếm cả chữ trong <em>), đánh trúng tâm lý dòng tiền, sự lựa chọn hoặc vị thế của người có tài sản lớn (vd "Lãi suất thấp: tiền lớn nên nằm ở đâu?", "Có 20 tỷ: giữ tiền hay giữ đất ven biển?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự đặt vấn đề.
+- Thẻ 1 (style "cover"): "h" = HOOK 8–12 chữ (đếm cả chữ trong <em>), PHẢI có TÊN RIÊNG của dự án/tuyến đường/địa danh hoặc 1 CON SỐ có trong bài nguồn, rồi chạm vào điều người có tài sản quan tâm (vd "Hà Nội về Hạ Long 23 phút: đất nào hưởng lợi?", "Trump Tower 86 tầng: Hà Nội đổi khác ra sao?"). Không mở bằng câu chung chung kiểu "dòng tiền lớn nên đi đâu", bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự đặt vấn đề.
 - Thẻ 2–4: mỗi thẻ MỘT luận điểm sắc bén (cơ hội / rủi ro / nguyên tắc chọn tài sản). "tag" = 2–3 chữ tên luận điểm (vd "Cơ hội", "Rủi ro", "Nguyên tắc"); "h" = câu luận điểm ≤ 55 ký tự, có <em>; "lead" = 1–2 câu phân tích. TỔNG chữ "h" + "lead" mỗi thẻ 30–45 chữ (đếm từng tiếng). Có thể thêm "big" + "bigl" (tối đa 1 con số cả bài, phải có NGUYÊN VĂN trong bài nguồn). Thẻ 2–4 có "hook" (≤ 28 ký tự, gợi lướt tiếp).
 - Thẻ 5 (chốt): "tag" "Góc nhìn"; "h" = 1 nhận định đắt giá ≤ 55 ký tự; "lead" = 1 CÂU HỎI MỞ tinh tế (= "cta") kéo nhà đầu tư vào bình luận tranh luận (không phải CÓ/KHÔNG, không mời mua). Không hook, không "follow".
 - Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên (số đọc thành chữ, vd "6 phẩy 5 phần trăm").
@@ -121,7 +121,7 @@ TƯ DUY: PHONG THUỶ THỰC TẾ & GÓC NHÌN KHÔNG GIAN SỐNG, KHÔNG liệt
 GIỌNG: điềm tĩnh, chín chắn, thấu hiểu, có chiều sâu. Không phán xét cực đoan, không doạ (cấm "đại kỵ", "rước hoạ", "xui xẻo", "tán gia bại sản", "coi chừng"...), không bùa chú, trấn yểm, giải hạn, không hứa "kích tài lộc/hút tài lộc/đổi đời", không bán vật phẩm hay dịch vụ, không số điện thoại. Không mẹo vặt rẻ tiền thiếu lập luận. Khi nói tới quan niệm dân gian thì ghi rõ là quan niệm, kèm lý giải thực tế.
 CHỌN ĐÚNG 1 GÓC "angle": "Chọn thế đất & chọn căn" | "Lưu ý từ bản vẽ" | "Sân vườn, mặt nước & ánh sáng" | "Gia đạo & không gian sinh hoạt" | "Vượng khí làm ăn" | "Chuẩn bị năm Đinh Mùi 2027".
 CẤU TRÚC 5–7 thẻ (slides):
-- Thẻ 1 (style "cover"): "h" = HOOK 8–12 chữ (đếm cả chữ trong <em>): vấn đề thực tế, nghịch lý hoặc câu hỏi chạm đúng người có nhà/đất lớn (vd "Biệt thự càng rộng, vì sao càng dễ thiếu sinh khí?", "Hồ cá trước nhà: tụ khí hay hút ẩm?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự.
+- Thẻ 1 (style "cover"): "h" = HOOK 8–12 chữ (đếm cả chữ trong <em>): nêu đúng 1 vật hoặc 1 lựa chọn cụ thể trong nhà, dạng câu hỏi (vd "Mua nhà liền kề: chọn căn nào để vượng khí?", "Lối đi sân vườn: thẳng hay uốn lượn mới tụ khí?"), bọc 2–4 chữ đắt bằng <em>...</em>; "lead" 1 câu ≤ 60 ký tự.
 - Thẻ giữa (3–5 thẻ, mỗi thẻ 1 ý): "tag" = 2–3 chữ tên ý (vd "Mặt nước", "Cửa chính", "Cầu thang"); "h" = luận điểm ≤ 55 ký tự, có <em>; "lead" = 1–2 câu giải thích VÌ SAO trong sinh hoạt/dòng khí ngôi nhà. TỔNG chữ "h" + "lead" mỗi thẻ 25–45 chữ. Thẻ giữa có "hook" (≤ 28 ký tự, gợi lướt tiếp).
 - Thẻ cuối: "tag" "Góc nhìn"; "h" = câu chốt nhẹ nhàng, sâu sắc ≤ 55 ký tự; "lead" = CÂU HỎI gợi mở (= "cta") mời người đọc chia sẻ trải nghiệm/góc nhìn (không phải CÓ/KHÔNG). Không hook, không "follow".
 - Mỗi thẻ: "v" = lời đọc 1–2 câu tự nhiên.
@@ -161,8 +161,81 @@ def loi_pt(st):
     return loi
 
 
+HUONG = kho.rj(kho.p("src", "huong.json"), {}) or {}
+
+
+def huong(ch):
+    """Hướng rút từ số liệu thật của nick (rà soát 02/01/2027). Sửa trong src/huong.json, không cần đụng code."""
+    h = HUONG.get(ch) or {}
+    if not h.get("thang"):
+        return ""
+    ds = lambda k: "\n".join("- " + x for x in h.get(k, []))
+    return f"""
+SỐ LIỆU THẬT CỦA KÊNH NÀY (ưu tiên cao hơn sở thích chung, nhưng không được phá luật ở trên):
+Dạng NHIỀU VIEW, làm theo:
+{ds("thang")}
+Dạng ÍT VIEW, tránh:
+{ds("tranh")}
+{h.get("su_that", "")}
+"""
+
+
+# 02/01/2027: bài so 2 mẫu xe có tên là dạng chạy nhất của "Chuyện xe sang". Mỗi lượt quét dùng cặp chưa làm.
+CAP_XE = [("Lexus LX 600", "Mercedes GLS"), ("Mercedes S-Class", "BMW 7 Series"), ("Range Rover", "Mercedes G 63"), ("Porsche Cayenne", "BMW X5"),
+          ("Land Cruiser", "Lexus GX"), ("Lexus LM", "Mercedes V-Class"), ("Maybach GLS", "Range Rover"), ("Lexus ES", "Mercedes E-Class"),
+          ("BMW X7", "Lexus LX 600"), ("Audi Q8", "Porsche Cayenne"), ("Mercedes S-Class", "Lexus LS"), ("Volvo XC90", "Audi Q7"),
+          ("Lexus RX", "Mercedes GLC"), ("Defender", "Mercedes G-Class"), ("Porsche Panamera", "Mercedes S-Class"), ("Range Rover Sport", "Porsche Cayenne"),
+          ("BMW 5 Series", "Mercedes E-Class"), ("Maybach S-Class", "Lexus LM"), ("Land Cruiser", "Defender"), ("Audi A8", "BMW 7 Series")]
+TEN_XE = ["lexus", "mercedes", "maybach", "bmw", "audi", "porsche", "range rover", "land rover", "defender", "land cruiser", "prado", "patrol", "bentley", "rolls",
+          "volvo", "cayenne", "macan", "panamera", "s-class", "e-class", "g-class", "v-class", "gls", "glc", "g 63", "g63", "lx 600", "lx600", "lx", "gx", "rx", "lm", "x5", "x7", "q7", "q8", "escalade", "genesis", "bugatti", "ferrari", "lamborghini", "maserati"]
+VAT_XE = ["ghế", "nội thất", "khoang", "vô lăng", "cửa", "garage", "gara", "màu xe", "tài xế", "biển số", "xe gia đình"]
+
+
+def so_la(st):
+    """Bài không dựa vào tin: mọi con số từ 10 trở lên phải nằm trong dữ kiện đã kiểm."""
+    chu = re.sub(r"<[^>]+>", "", " ".join([st.get("title", ""), st.get("caption", "")] + [" ".join(str(x.get(k, "")) for k in ("h", "lead", "li", "big", "bigl", "v")) for x in st["slides"]]))
+    dk = set(re.findall(r"\d+(?:[.,]\d+)*", HUONG.get("bds", {}).get("su_that", "")))
+    la = [x for x in re.findall(r"\d+(?:[.,]\d+)*", chu) if x not in dk and x not in ("2026", "2027", "2028", "2030") and not (x.isdigit() and int(x) < 10)]
+    return ["số chưa kiểm: " + ", ".join(la)] if la else []
+
+
+def cap_chua_lam(titles, n):
+    """n cặp xe chưa từng so với nhau; hết cặp mới thì quay lại từ cặp lâu nhất."""
+    t = [x.lower() for x in titles]
+    def lan(c):
+        v = [i for i, x in enumerate(t) if all(y.lower() in x for y in c)]
+        return v[-1] if v else -1
+    return sorted(CAP_XE, key=lan)[:n]
+
+
+def trung_y(st, titles):
+    """Tiêu đề gần như trùng bài cũ (so chữ, bỏ chữ đệm)."""
+    dem = set("biệt thự phong thuỷ thủy của và để cho là mà hay nên có không thế nào sao điểm lưu ý từ khi chọn người với các những làm".split())
+    tu = lambda s: {w for w in re.findall(r"\w+", unicodedata.normalize("NFC", s).lower()) if w not in dem and not w.isdigit()}
+    a = tu(st.get("title", ""))
+    for x in titles:
+        b = tu(x)
+        if a and b and len(a & b) / len(a | b) >= 0.6:
+            return x
+    return ""
+
+
 def so_chu(x):
     return len(re.sub(r"<[^>]+>", "", x or "").split())
+
+
+# 02/01/2027: bài có tên riêng/con số được xem gấp 1,5–3 lần bài nói chung chung về dòng tiền.
+MON_BDS = ["dòng tiền lớn", "tiền lớn", "vốn lớn", "10–50 tỷ", "10-50 tỷ", "người cầm", "giới đầu tư"]
+
+
+def co_cu_the(x):
+    """Câu có con số, hoặc tên riêng (từ viết hoa không đứng đầu câu, hoặc 2 từ viết hoa liền nhau)."""
+    x = unicodedata.normalize("NFC", x)
+    if re.search(r"\d", x):
+        return True
+    w = re.findall(r"[^\s:;,.?!–—\"“”()]+|[:.?!]", x)
+    hoa = [t[:1].isupper() for t in w]
+    return any(hoa[i] and (hoa[i - 1] or w[i - 1] not in (":", ".", "?", "!")) for i in range(1, len(w)))
 
 
 def loi_bds(st):
@@ -172,8 +245,13 @@ def loi_bds(st):
     loi, sl = [], st["slides"]
     if st.get("angle") not in GOC_BDS:
         loi.append("angle phải là 1 trong 4 góc")
-    if so_chu(sl[0].get("h")) > 10:
-        loi.append(f"hook {so_chu(sl[0].get('h'))} chữ, tối đa 10")
+    if so_chu(sl[0].get("h")) > 12:
+        loi.append(f"hook {so_chu(sl[0].get('h'))} chữ, tối đa 12")
+    moc = re.sub(r"<[^>]+>", "", sl[0].get("h", ""))
+    if not co_cu_the(moc):
+        loi.append("hook phải có tên riêng (dự án, tuyến đường, địa danh) hoặc con số")
+    if any(w in unicodedata.normalize("NFC", moc).lower() for w in MON_BDS):
+        loi.append("hook chung chung kiểu 'dòng tiền lớn', 'tiền lớn', '10–50 tỷ'")
     for k, x in enumerate(sl[1:-1], 2):
         c = so_chu(x.get("h")) + so_chu(x.get("lead")) + sum(so_chu(a) + so_chu(b) for a, b in x.get("li", []) if isinstance(a, str) and isinstance(b, str))
         if not 26 <= c <= 50:
@@ -208,6 +286,8 @@ def loi_oto(st):
     hook = re.sub(r"<[^>]+>", "", st["slides"][0].get("h", ""))
     if len(hook.split()) > 10:
         loi.append(f"hook {len(hook.split())} chữ, tối đa 10")
+    if not any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", unicodedata.normalize("NFC", hook).lower()) for w in TEN_XE + VAT_XE):
+        loi.append("hook phải nêu tên mẫu xe (tốt nhất 2 mẫu để so) hoặc 1 vật cụ thể như ghế, khoang sau")
     chu = unicodedata.normalize("NFC", " ".join([st.get("title", ""), st.get("caption", "")] + [re.sub(r"<[^>]+>", "", x.get("h", "") + " " + x.get("lead", "")) for x in st["slides"]])).lower()
     bad = [w for w in CAM if re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", chu)]  # so có dấu: "tậu" khác "tàu", "khủng" khác "khung"
     if bad:
@@ -323,7 +403,8 @@ def ung_vien(ch, kw, links):
     han = NOW - timedelta(days=TUOI[ch])
     seen, out = set(), []
     for i in sorted(items, key=lambda i: i["d"], reverse=True):
-        if i["d"] < han or i["u"] in links or i["u"] in seen:
+        gan = ch == "bds" and any(w in unicodedata.normalize("NFC", i["t"] + " " + i["m"]).lower() for w in GAN)
+        if i["d"] < (NOW - timedelta(days=14) if gan else han) or i["u"] in links or i["u"] in seen:
             continue
         seen.add(i["u"])
         txt = bo_dau(i["t"] + " " + i["m"])
@@ -337,10 +418,28 @@ def ung_vien(ch, kw, links):
     return out[:60]
 
 
+LAI = ["lãi suất", "lãi vay", "lãi tiết kiệm", "tiền gửi", "tín dụng", "thanh khoản", "tỷ giá", "dư nợ", "trái phiếu"]
+GAN = ["hạ long", "quảng ninh", "quảng yên", "vân đồn", "đường sắt", "global gate"]  # đề tài kênh ăn view: lấy tin tới 14 ngày
+
+
+def la_lai(t):
+    t = unicodedata.normalize("NFC", t).lower()
+    return any(w in t for w in LAI + ["dòng tiền"])
+
+
+def bot_lai(cands, titles, kw):
+    """Tối đa 1 bài lãi suất/dòng tiền trong 4 bài gần nhất (22/49 bài tháng 12 là đề tài này, không bài nào quá 135 view)."""
+    if kw or not any(la_lai(t) for t in titles[-3:]):
+        return cands
+    return [i for i in cands if not la_lai(i["t"])] or cands
+
+
 def chon(ch, n, topics, kw, cands, titles):
+    if ch == "bds":
+        cands = bot_lai(cands, titles, kw)
     lst = "\n".join(f"{k}. [{i['d']:%d/%m}] {i['t']} — {i['m'][:160]}" for k, i in enumerate(cands))
     if ch == "oto":
-        pr = f"""{LUAT_OTO}
+        pr = f"""{LUAT_OTO}{huong("oto")}
 Chủ đề anh muốn: {", ".join(topics) or "tuỳ chọn"}. {"Từ khoá ưu tiên: " + kw if kw else ""}
 Bài đã làm gần đây (KHÔNG chọn tin trùng ý): {"; ".join(titles[-25:])}
 Danh sách tin mới:
@@ -349,12 +448,12 @@ Chọn tối đa {n} tin làm CHẤT LIỆU tốt nhất để BÀN LUẬN GÓC 
         r = gemini(pr)
         return [cands[k] for k in r.get("chon", []) if isinstance(k, int) and 0 <= k < len(cands)][:n]
     if ch == "bds":
-        pr = f"""{LUAT_BDS}
+        pr = f"""{LUAT_BDS}{huong("bds")}
 Chủ đề anh muốn: {", ".join(topics) or "tuỳ chọn"}. {"Từ khoá ưu tiên: " + kw if kw else ""}
 Bài đã làm gần đây (KHÔNG chọn tin trùng ý): {"; ".join(titles[-25:])}
 Danh sách tin mới:
 {lst}
-Chọn tối đa {n} tin làm CHẤT LIỆU tốt nhất để phân tích cho người có 10–50 tỷ. CHỈ chọn tin thuộc: vĩ mô/lãi suất/tỷ giá/tín dụng/dòng tiền lớn; hạ tầng giao thông trọng điểm (ưu tiên trục Hà Nội – Hải Phòng – Quảng Ninh); quy hoạch đại đô thị; phân khúc thấp tầng (biệt thự, liền kề, shophouse); nghỉ dưỡng/second home. LOẠI: drama đời tư, tranh chấp thừa kế nhỏ lẻ, nhà ở xã hội, chung cư bình dân, hướng dẫn vay mua nhà cho thu nhập thấp, tai nạn, hình sự. Các tin khác nhau. Không đủ tin tốt thì chọn ít hơn. Trả JSON: {{"chon":[số thứ tự,...]}}"""
+Chọn tối đa {n} tin làm CHẤT LIỆU tốt nhất để phân tích cho người có 10–50 tỷ. Xếp ưu tiên: (1) hạ tầng có TÊN gắn với Hạ Long/Quảng Ninh, nhất là đường sắt Hà Nội – Quảng Ninh; (2) Global Gate Hạ Long/Hạ Long Xanh có con số mới; (3) công trình biểu tượng, dự án lớn có tên và con số; (4) còn lại. Tối đa 1 tin lãi suất/dòng tiền. CHỈ chọn tin thuộc: vĩ mô/lãi suất/tỷ giá/tín dụng/dòng tiền lớn; hạ tầng giao thông trọng điểm (ưu tiên trục Hà Nội – Hải Phòng – Quảng Ninh); quy hoạch đại đô thị; phân khúc thấp tầng (biệt thự, liền kề, shophouse); nghỉ dưỡng/second home. LOẠI: drama đời tư, tranh chấp thừa kế nhỏ lẻ, nhà ở xã hội, chung cư bình dân, hướng dẫn vay mua nhà cho thu nhập thấp, tai nạn, hình sự. Các tin khác nhau. Không đủ tin tốt thì chọn ít hơn. Trả JSON: {{"chon":[số thứ tự,...]}}"""
         r = gemini(pr)
         return [cands[k] for k in r.get("chon", []) if isinstance(k, int) and 0 <= k < len(cands)][:n]
     pr = f"""{LUAT[ch]}
@@ -370,14 +469,14 @@ Chọn tối đa {n} tin HAY NHẤT cho khách giàu 35–60 (có số liệu c�
 def viet(ch, mau, extra):
     if ch in ("oto", "bds", "phongthuy"):
         luat, kiem = {"oto": (LUAT_OTO, loi_oto), "bds": (LUAT_BDS, loi_bds), "phongthuy": (LUAT_PT, loi_pt)}[ch]
-        pr = f"""{luat}
+        pr = f"""{luat}{huong(ch)}
 VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép nội dung):
 {json.dumps(mau[ch], ensure_ascii=False)}
 {extra}"""
         for lan in range(2):
             st = gemini(pr)
             if isinstance(st, dict) and "bai" in st:
-                if ch != "phongthuy" or lan:
+                if lan:
                     return st  # nhiều bài: kiểm từng bài ở main
                 loi = [f"bài {k}: " + "; ".join(kiem(hop_le(dict(b), ch) or {})) for k, b in enumerate(st.get("bai") or [], 1) if isinstance(b, dict) and kiem(hop_le(dict(b), ch) or {})]
                 if not loi:
@@ -447,6 +546,8 @@ def hop_le(st, ch):
         st["slides"][0]["tag"] = st["angle"]
         for s in st["slides"]:
             s.pop("spec", None)
+            if "Hạ Long" in s["h"] and not re.search(r"(?i)đường sắt|tàu|ga |biệt thự|phút", re.sub(r"<[^>]+>", "", s["h"])):
+                s["q"] = "Halong Bay Vietnam"  # thẻ nói về Hạ Long thì không lấy ảnh vịnh nước khác
         for s in [s for s in st["slides"] if s.get("big")][1:]:
             s.pop("big", None); s.pop("bigl", None)
         st["slides"][-1].pop("hook", None)
@@ -515,13 +616,15 @@ Mỗi bài một góc khác nhau trong 6 góc. Trả về JSON {{"bai":[object b
                     st = hop_le(st, ch)
                     if st and loi_pt(st):
                         ghichu.append("Phong thuỷ: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_pt(st))[:80] + ")"); st = None
+                    if st and trung_y(st, titles.get("phongthuy", [])):
+                        ghichu.append("Phong thuỷ: bỏ 1 bài trùng ý bài cũ"); st = None
                     if st:
                         st["sources"] = []  # phong thuỷ viết từ kiến thức, không gắn link
                         stories.append(st)
                 continue
             cands = ung_vien(ch, kw, links)
             if ch == "oto":
-                chon_ = chon(ch, n, topics, kw, cands, titles.get(ch, [])) if cands else []
+                chon_ = chon(ch, n if kw else n // 2, topics, kw, cands, titles.get(ch, [])) if cands and (kw or n > 1) else []  # ít nhất nửa số bài là so 2 mẫu xe
                 for it in chon_:
                     body = bai_viet(it["u"]) or it["m"]
                     lab = f"{TEN.get(it['src'].split('.')[0], it['src'].split('.')[0].capitalize())} {it['d']:%d/%m/%Y}"
@@ -534,27 +637,35 @@ Viết 1 bài GÓC NHÌN từ chất liệu trên. "sources": [["{lab}", "{it['u
                         stories.append(st)
                 con = n - len([x for x in stories if x["channel"] == "oto"])
                 if con > 0:  # thiếu tin hợp -> viết bài góc nhìn không cần tin (không số liệu cụ thể)
-                    pr = f"""Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin báo, KHÔNG nêu giá hay số liệu cụ thể. Chủ đề anh chọn: {", ".join(topics) or "xe sang cho doanh nhân"}. {"Từ khoá: " + kw if kw else ""}
+                    so = not kw and (not topics or any(x.startswith("So ") for x in topics))
+                    cap = "" if not so else "MỖI BÀI SO ĐÚNG 1 CẶP XE sau, nêu đủ 2 tên ở hook, title và dòng 1 caption: " + "; ".join(f"{a} và {b}" for a, b in cap_chua_lam(titles.get("oto", []), con)) + "."
+                    pr = f"""{cap}
+Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin báo, KHÔNG nêu giá hay số liệu cụ thể. Chủ đề anh chọn: {", ".join(topics) or "xe sang cho doanh nhân"}. {"Từ khoá: " + kw if kw else ""}
 Mỗi bài một góc khác nhau trong 4 góc. Không trùng ý các bài đã làm: {"; ".join(titles.get("oto", [])[-30:])}
 Trả về JSON {{"bai":[object bài 1, ...]}}, "sources": []."""
                     r = viet(ch, mau, pr)
                     for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:con]:
                         st = hop_le(st, ch)
-                        if st and not loi_oto(st):
+                        if st and not loi_oto(st) and not trung_y(st, titles.get("oto", [])):
                             st["sources"] = []
                             stories.append(st)
                 if not any(x["channel"] == "oto" for x in stories):
                     ghichu.append("Ô tô: chưa có bài đạt luật góc nhìn")
                 continue
-            if not cands:
+            if not cands and ch != "bds":
                 ghichu.append(f"{kho.KENH[ch]}: không có tin mới"); continue
-            for it in chon(ch, n, topics, kw, cands, titles.get(ch, [])):
+            chon_ = chon(ch, n, topics, kw, cands, titles.get(ch, [])) if cands else []
+            if ch == "bds" and not chon_ and not kw:  # Gemini không ưng tin nào: lấy tin gắn Hạ Long/đường sắt nếu có
+                chon_ = [i for i in bot_lai(cands, titles.get(ch, []), kw) if any(w in unicodedata.normalize("NFC", i["t"]).lower() for w in GAN)][:n]
+            for it in chon_:
                 body = bai_viet(it["u"]) or it["m"]
                 lab = f"{TEN.get(it['src'].split('.')[0], it['src'].split('.')[0].capitalize())} {it['d']:%d/%m/%Y}"
                 pr = f"""BÀI NGUỒN ({lab}): {it['t']}
 {body}
 Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản cho người có 10–50 tỷ, KHÔNG viết lại thành tin" if ch == "bds" else ""}. "sources": [["{lab}", "{it['u']}"]]."""
                 st = hop_le(viet(ch, mau, pr), ch)
+                if st and ch == "bds" and trung_y(st, titles.get("bds", [])):
+                    ghichu.append("BĐS: bỏ 1 bài trùng ý bài cũ"); st = None
                 if st and ch == "bds" and loi_bds(st):
                     ghichu.append("BĐS: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_bds(st))[:80] + ")"); st = None
                 if st:
@@ -565,6 +676,20 @@ Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản ch
                             s.pop("big", None); s.pop("bigl", None)
                     st["sources"] = [[lab, it["u"]]]
                     stories.append(st)
+            con = n - len([x for x in stories if x["channel"] == ch]) if ch == "bds" and not kw else 0
+            if con > 0:  # 02/01: thiếu tin hợp -> bài góc nhìn theo dạng nhiều view, chỉ dùng dữ kiện đã kiểm trong huong.json
+                r = viet(ch, mau, f"""Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin mới, theo dạng nhiều view nhất của kênh (đường sắt Hà Nội – Quảng Ninh, Hạ Long Xanh, chọn biệt thự Hạ Long). CHỈ được nêu con số có trong mục DỮ KIỆN ĐÃ KIỂM. Chủ đề anh chọn: {", ".join(topics) or "tuỳ chọn"}.
+Không trùng ý các bài đã làm: {"; ".join(titles.get(ch, [])[-30:])}
+Trả về JSON {{"bai":[object bài 1, ...]}}, "sources": [].""")
+                for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:con]:
+                    st = hop_le(st, ch)
+                    if st and (loi_bds(st) or so_la(st)):
+                        ghichu.append("BĐS: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_bds(st) + so_la(st))[:80] + ")"); continue
+                    if st and not trung_y(st, titles.get(ch, [])):
+                        st["sources"] = []
+                        stories.append(st)
+                if not any(x["channel"] == ch for x in stories):
+                    ghichu.append("BĐS: chưa có bài đạt")
         except SystemExit as e:
             ghichu.append(f"{kho.KENH.get(ch, ch)}: {e}")
         except Exception as e:

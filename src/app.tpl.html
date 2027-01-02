@@ -116,9 +116,9 @@ dialog::backdrop{background:rgba(20,10,12,.6)}
 {
 const ILL=/*ILL_JSON*/{};
 const CHS=[
- {id:"bds",name:"Tin tức BĐS",lab:"thị trường",topics:["Vinhomes Global Gate Hạ Long","Hạ Long Xanh","Biệt thự, second home ven biển","Bất động sản hàng hiệu","Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)","Giữ tiền: vàng, đất hay gửi tiết kiệm","Lãi suất, dòng tiền lớn","Thuế, pháp lý, thừa kế tài sản"]},
- {id:"phongthuy",name:"Phong thuỷ",lab:"phong thuỷ",topics:["Phong thuỷ biệt thự, liền kề", "Chọn thế đất, chọn căn", "Lưu ý từ bản vẽ", "Sân vườn, mặt nước, ánh sáng", "Gia đạo, không gian sinh hoạt", "Phòng làm việc, vượng khí làm ăn", "Chuẩn bị năm Đinh Mùi 2027"]},
- {id:"oto",name:"Ô tô",lab:"ô tô",topics:["So sánh tầm tiền & gu","Tâm lý & vị thế người giàu","Chi phí & trải nghiệm thực tế","Lối sống & không gian đỗ/sống","SUV gia đình, hàng ghế sau","Xe điện sang: đáng hay chưa"]}];
+ {id:"bds",name:"Tin tức BĐS",lab:"thị trường",topics:["Hạ tầng kéo giá (cao tốc, đường sắt, sân bay)","Vinhomes Global Gate Hạ Long","Hạ Long Xanh","Công trình biểu tượng (Trump Tower, Landmark...)","Biệt thự, second home ven biển","Bất động sản hàng hiệu","Giữ tiền: vàng, đất hay gửi tiết kiệm","Lãi suất, dòng tiền lớn","Thuế, pháp lý, thừa kế tài sản"]},
+ {id:"phongthuy",name:"Phong thuỷ",lab:"phong thuỷ",topics:["Chọn thế đất, chọn căn", "Sân vườn, mặt nước, ánh sáng", "Chuẩn bị năm Đinh Mùi 2027", "Tuổi làm nhà 2027", "Phòng làm việc, vượng khí làm ăn", "Phong thuỷ biệt thự, liền kề", "Gia đạo, không gian sinh hoạt", "Lưu ý từ bản vẽ"]},
+ {id:"oto",name:"Ô tô",lab:"ô tô",topics:["So 2 mẫu xe cùng tầm tiền","So sánh tầm tiền & gu","Tâm lý & vị thế người giàu","Chi phí & trải nghiệm thực tế","Lối sống & không gian đỗ/sống","SUV gia đình, hàng ghế sau","Xe điện sang: đáng hay chưa"]}];
 const CHN=Object.fromEntries(CHS.map(c=>[c.id,c.name])),CHL=Object.fromEntries(CHS.map(c=>[c.id,c.lab]));
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const head=s=>esc(s).replace(/&lt;em&gt;/g,"<em>").replace(/&lt;\/em&gt;/g,"</em>");
