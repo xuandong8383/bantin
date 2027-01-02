@@ -85,11 +85,14 @@ def pixabay(data, b, only=None):
     def search(qc):
         q, cat = qc; extra = {"category": "transportation"} if cat else {}
         u = "https://pixabay.com/api/?" + urllib.parse.urlencode({**extra, "key": key, "q": q[:100], "image_type": "photo", "orientation": "horizontal", "safesearch": "true", "per_page": 50 if cat else 20, "order": "popular"})
-        try:
+        for lan in range(4):  # 02/01: Pixabay chỉ cho khoảng 100 lượt/phút, quá thì chờ rồi hỏi lại
+          try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return json.load(r).get("hits", [])
-        except urllib.error.HTTPError as e:
-            print("Pixabay lỗi", e.code); return []
-        except Exception as e:
+          except urllib.error.HTTPError as e:
+            print("Pixabay lỗi", e.code)
+            if e.code != 429 or lan == 3: return []
+            time.sleep(25)
+          except Exception as e:
             print("Pixabay lỗi", type(e).__name__); return []
     # mỗi thẻ: danh sách từ khoá; ô tô thử nhiều từ khoá (đúng mẫu xe → Gemini → chủ đề → xe sang chung)
     plan = []

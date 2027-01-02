@@ -565,7 +565,7 @@ def hop_le(st, ch):
         if st.get("cta") and not st["slides"][-1].get("lead"):
             st["slides"][-1]["lead"] = st["cta"]
     st["caption"] = "\n".join(l.strip() for l in str(st.get("caption", "")).split("\n") if l.strip())[:600]
-    st["hashtags"] = [h if h.startswith("#") else "#" + h for h in st.get("hashtags", [])][:5]
+    st["hashtags"] = [h if h.startswith("#") else "#" + h for h in st.get("hashtags", []) if not re.search(r"20\d\d", h) or re.search(f"{NOW.year}|{NOW.year + 1}", h)][:5]  # bỏ thẻ ghi năm cũ kiểu #tet2025
     st.setdefault("sources", [])
     return st
 

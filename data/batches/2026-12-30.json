@@ -4,280 +4,301 @@
  "date": "30/12/2026",
  "stories": [
   {
-   "id": "bo-tri-phong-tho-biet-thu",
+   "id": "phong-tho-biet-thu-tang-mot-hay-tang-cao",
    "channel": "phongthuy",
-   "angle": "Lưu ý từ bản vẽ",
-   "title": "Phòng thờ biệt thự: 4 lưu ý từ bản vẽ để trang nghiêm và tụ khí",
-   "cta": "Trong bản vẽ ngôi nhà, anh chị ưu tiên phòng thờ ở tầng cao hay gần khu sinh hoạt chung?",
-   "caption": "Phong thuỷ biệt thự: Bố trí phòng thờ từ bản vẽ sao cho tĩnh tại và ấm cúng? 🕊️\nLướt xem 4 điều thực tế giúp gian thờ trang nghiêm và thuận tiện sinh hoạt.\nTrong bản vẽ ngôi nhà, anh chị ưu tiên phòng thờ ở tầng cao hay gần khu sinh hoạt chung?",
+   "angle": "Gia đạo & không gian sinh hoạt",
+   "title": "Phòng thờ nên đặt tầng một hay tầng trên cùng?",
+   "cta": "Phòng thờ nhà anh chị đang ở tầng mấy?",
+   "caption": "Phòng thờ nên đặt tầng một hay tầng trên cùng? 🌿\nLưu lại 4 điểm để xếp phòng thờ gọn sáng trước Tết.\nPhòng thờ nhà anh chị đang ở tầng mấy?",
    "hashtags": [
     "#phongthuy",
     "#phongthuybietthu",
     "#kientruc",
-    "#thietkenhadep",
-    "#bietthu"
+    "#bietthu",
+    "#doanhnhan"
    ],
    "sources": [],
    "slides": [
     {
      "style": "cover",
-     "tag": "Lưu ý từ bản vẽ",
-     "h": "Đặt <em>phòng thờ biệt thự</em>, làm sao vừa tĩnh vừa thoáng?",
-     "lead": "Những điểm cần lưu ý từ bản vẽ trước khi xây dựng.",
-     "v": "Bố trí phòng thờ biệt thự thế nào để vừa trang nghiêm vừa thuận tiện sinh hoạt? Cùng tìm hiểu nhé.",
-     "anh": "Không gian gian thờ bằng gỗ cao cấp trang trọng trong biệt thự",
-     "q": "modern luxury wooden altar room",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-1.jpg",
-     "credit": "MagicDesk / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/office-sitting-room-executive-730681/"
+     "tag": "Gia đạo & không gian sinh hoạt",
+     "h": "Phòng thờ: <em>nên đặt tầng một</em> hay tầng trên?",
+     "lead": "Góc nhìn kiến trúc và sự tiện nghi cho gia đình.",
+     "v": "Nên đặt phòng thờ ở tầng một hay tầng cao nhất? Cùng tìm câu trả lời hợp lý nhé.",
+     "anh": "Không gian phòng thờ gỗ biệt thự sang trọng và ấm cúng",
+     "q": "luxury villa altar room interior",
+     "img": "img/sua-0201__phong-tho-biet-thu-tang-mot-hay-tang-cao-1.jpg",
+     "credit": "Muntzir / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/window-indoors-empty-architecture-3065345/"
     },
     {
-     "tag": "Vị trí tầng",
-     "h": "Cân nhắc <em>độ cao tầng</em> cho người lớn tuổi",
-     "lead": "Đưa bàn thờ lên tầng cao nhất giữ được sự thanh tịnh, nhưng bậc thang dốc khiến ông bà khó thăm viếng thường xuyên, làm mất đi sự kết nối ấm cúng gia đình.",
-     "hook": "Còn việc thông gió?",
-     "v": "Tầng quá cao giữ được sự yên tĩnh nhưng lại gây bất tiện cho người lớn tuổi khi lên hương khói.",
-     "anh": "Không gian phòng thờ biệt thự gỗ ấm cúng và trang nhã",
-     "q": "traditional wooden worship room",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-2.jpg",
+     "tag": "Vị trí đặt",
+     "h": "Cả hai được, <em>tầng một cần khoảng tĩnh</em>",
+     "lead": "Tầng trên yên tĩnh, tôn nghiêm. Tầng một tiện cho người lớn tuổi thắp hương hằng ngày, miễn là tách khỏi chỗ sinh hoạt ồn ào.",
+     "hook": "Ngăn tiếng ồn thế nào?",
+     "v": "Tầng một tạo sự thuận tiện cho người lớn tuổi, miễn là giữ được khoảng tĩnh cần thiết.",
+     "anh": "Góc phòng thờ tầng một biệt thự nhìn ra khoảng sân vườn tĩnh lặng",
+     "q": "traditional wooden altar room courtyard view",
+     "img": "img/sua-0201b__phong-tho-biet-thu-tang-mot-hay-tang-cao-2.jpg",
      "credit": "T_Tide / Pixabay",
      "imgsrc": "https://pixabay.com/photos/wood-indoor-wooden-house-old-1755730/"
     },
     {
+     "tag": "Khoảng đệm",
+     "h": "Tạo <em>vách ngăn đệm với phòng khách</em>",
+     "lead": "Bức bình phong hay vách gỗ đệm giúp cản tiếng ồn từ không gian chung, giữ nơi thờ tự yên tĩnh mà gia đạo vẫn sinh hoạt thoải mái.",
+     "hook": "Trên trần là gì?",
+     "v": "Vách ngăn gỗ đệm giúp ngăn tiếng ồn, giữ nét trang nghiêm cho nơi thờ tự.",
+     "anh": "Vách ngăn gỗ tinh tế tách biệt phòng thờ và phòng khách biệt thự",
+     "q": "wooden partition wall luxury interior",
+     "img": "img/sua-0201b__phong-tho-biet-thu-tang-mot-hay-tang-cao-3.jpg",
+     "credit": "StockSnap / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/architecture-building-infrastructure-2560300/"
+    },
+    {
+     "tag": "Tầng phía trên",
+     "h": "Tránh <em>phòng ngủ hay vệ sinh trên trần</em>",
+     "lead": "Vị trí trên trần phòng thờ nên là khoảng trống hoặc giếng trời. Điều này vừa tránh sự bất kính theo quan niệm vừa ngăn rủi ro ẩm ố.",
+     "hook": "Thông gió ra sao?",
+     "v": "Tránh bố trí nhà vệ sinh phía trên phòng thờ để giữ sự sạch sẽ và trang trọng.",
+     "anh": "Trần nhà biệt thự cao thoáng với ánh sáng tự nhiên rọi xuống",
+     "q": "high ceiling skylight luxury interior",
+     "img": "img/sua-0201__phong-tho-biet-thu-tang-mot-hay-tang-cao-4.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/architecture-art-building-ceiling-1851117/"
+    },
+    {
      "tag": "Thông khí",
-     "h": "Thiết kế <em>thoát khói nhang</em> tự nhiên",
-     "lead": "Khói hương tụ lại trong phòng kín làm ngột ngạt và ố trần. Cửa sổ mở chéo góc tạo luồng đối lưu nhẹ nhàng đẩy khói ra ngoài mà không làm tắt nến.",
-     "hook": "Ánh sáng thế nào?",
-     "v": "Cửa sổ chéo góc giúp khói nhang thoát tự nhiên mà gió không thổi trực diện vào bàn thờ.",
-     "anh": "Cửa sổ đón nắng sớm nhẹ nhàng bên gian phòng thờ trang nghiêm",
-     "q": "soft morning light window wood",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-3.jpg",
-     "credit": "UniqueMarfa / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/morning-girl-beautiful-femininity-1369446/"
-    },
-    {
-     "tag": "Nhiệt độ",
-     "h": "Chống nóng <em>mái áp chóp</em> phòng thờ",
-     "lead": "Vị trí áp mái hấp nhiệt mặt trời rất lớn, khiến phòng thờ luôn nóng bức và ngột ngạt. Lớp cách nhiệt trần tốt giữ không gian mát mẻ, trang trọng và bền đồ gỗ.",
-     "hook": "Trục vệ sinh ra sao?",
-     "v": "Phòng thờ áp mái cần giải pháp cách nhiệt kỹ để không gian luôn mát mẻ và giữ độ bền đồ gỗ.",
-     "anh": "Trần nhà ốp gỗ sang trọng với ánh sáng gián tiếp tinh tế",
-     "q": "luxury villa wooden ceiling interior",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-4.jpg",
-     "credit": "Wkedersha / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/living-room-fireplace-private-estate-1515976/"
-    },
-    {
-     "tag": "Trục đứng",
-     "h": "Tránh đè lên <em>không gian sinh hoạt</em> chính",
-     "lead": "Dân gian kiêng kỵ đặt phòng thờ trên phòng ngủ master hay khu vệ sinh tầng dưới. Thực tế, điều này giữ trọn vẹn sự tĩnh tại và cách âm tuyệt đối cho nơi linh thiêng.",
-     "hook": "Góc nhìn tổng kết",
-     "v": "Tránh đặt phòng thờ thẳng trên các khu vực ồn ào để bảo tồn sự yên tĩnh và kín đáo.",
-     "anh": "Hành lang dẫn vào gian thờ yên tĩnh trong căn biệt thự cao cấp",
-     "q": "luxury villa quiet corridor",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-5.jpg",
-     "credit": "Michelle-Maria / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/sirmione-villa-cortine-palace-944031/"
+     "h": "Đón <em>ánh sáng và gió mở ra sân vườn</em>",
+     "lead": "Cửa sổ hướng ra sân vườn giúp phòng bớt tối và thoát khói hương nhanh, sạch sẽ ấm áp để đón Tết Đinh Mùi.",
+     "v": "Cửa sổ mở ra sân vườn giúp phòng thờ thoáng khí và đón ánh nắng ấm áp.",
+     "anh": "Phòng thờ có cửa sổ lớn đón ánh sáng chiều rọi qua hàng cây",
+     "q": "bright altar room sunlight garden view",
+     "img": "img/sua-0201__phong-tho-biet-thu-tang-mot-hay-tang-cao-5.jpg",
+     "credit": "jeanvdmeulen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/dining-room-living-room-modern-3108037/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Nơi trang nghiêm là nơi <em>gắn kết lòng người</em>",
-     "lead": "Trong bản vẽ ngôi nhà, anh chị ưu tiên phòng thờ ở tầng cao hay gần khu sinh hoạt chung?",
-     "v": "Gian thờ ấm cúng là nơi cả nhà tìm về sự an tâm. Trong bản vẽ nhà mình, anh chị chọn đặt ở tầng nào?",
-     "anh": "Không gian kiến trúc thanh tịnh với ánh sáng tự nhiên ấm áp",
-     "q": "zen interior natural light wood",
-     "img": "img/2026-12-30__bo-tri-phong-tho-biet-thu-6.jpg",
-     "credit": "FREEDOM_Ai_Studio / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/meditation-cushion-plant-zen-yoga-10456998/"
+     "h": "Nơi tựa tâm linh <em>cần sự ấm cúng và thuận tiện</em>",
+     "lead": "Phòng thờ nhà anh chị đang ở tầng mấy?",
+     "v": "Nơi thờ cần ấm cúng và thuận tiện. Phòng thờ nhà anh chị đang ở tầng mấy?",
+     "anh": "Không gian sống biệt thự ấm áp ngập tràn ánh nắng tự nhiên",
+     "q": "warm luxury villa living room daylight",
+     "img": "img/sua-0201b__phong-tho-biet-thu-tang-mot-hay-tang-cao-6.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/incense-pots-smoke-oriental-1285138/"
     }
    ]
   },
   {
-   "id": "khoang-lang-sau-tay-lai",
+   "id": "s-class-hay-bmw-7-series-vi-the",
    "channel": "oto",
    "xe": [
-    "lexus es",
-    "lexus es 350h"
+    "mercedes s class",
+    "bmw 7 series"
    ],
    "angle": "Tâm lý & vị thế người giàu",
-   "title": "Khoang lái xe sang: nơi tìm lại khoảng lặng sau ngày dài",
-   "cta": "Anh chị chọn xe vì ánh nhìn người khác hay vì khoảng lặng cho mình?",
-   "caption": "Sau cánh cửa xe sang, thứ đắt đỏ nhất đôi khi lại là sự im lặng. 🖤\nLướt xem những điều người từng trải tìm kiếm ở một khoang lái.\nAnh chị chọn xe vì ánh nhìn người khác hay vì khoảng lặng cho mình?",
+   "title": "Mercedes S-Class hay BMW 7 Series: sau ngày dài muốn ngồi xe nào?",
+   "cta": "S-Class hay 7 Series, anh chị chọn chiếc nào?",
+   "caption": "Mercedes S-Class hay BMW 7 Series: sau ngày dài ngồi xe nào? 🖤\nLướt xem 3 điểm khác nhau giữa hai xe đầu bảng.\nS-Class hay 7 Series, anh chị chọn chiếc nào?",
    "hashtags": [
     "#xesang",
-    "#lexus",
-    "#khoanglang",
-    "#doanhnhan"
+    "#mercedessclass",
+    "#bmw7series",
+    "#doanhnhan",
+    "#nguoithanhdat"
    ],
-   "sources": [
-    [
-     "Thanh Niên 29/12/2026",
-     "https://thanhnien.vn/nghe-thuat-cua-su-tinh-tai-tim-thay-khoang-lang-giua-pho-dong-185261228172657354.htm"
-    ]
-   ],
+   "sources": [],
    "slides": [
     {
      "style": "cover",
-     "h": "Người giàu mua xe để <em>tìm khoảng lặng</em>?",
-     "lead": "Qua tuổi bốn mươi, chiếc xe là nơi duy nhất yên tĩnh.",
-     "v": "Bước qua tuổi bốn mươi, người ta chọn xe sang không còn để gây ấn tượng với ai nữa.",
-     "anh": "Doanh nhân ngồi trong khoang lái xe sedan sang trọng buổi tối dưới tầng hầm, ánh đèn dịu",
-     "q": "luxury car driver evening",
+     "h": "Sedan đầu bảng: <em>S-Class</em> hay <em>BMW 7 Series</em>?",
+     "lead": "Hai ngôn ngữ thiết kế đại diện cho hai gu sống khác biệt.",
+     "v": "Cùng ở vị thế sedan đầu bảng, Mercedes S-Class và BMW 7 Series đại diện cho hai triết lý hoàn toàn đối lập.",
+     "anh": "Hai chiếc sedan sang trọng màu đen đỗ song song trước sảnh khách sạn lớn",
+     "q": "mercedes s class bmw car hotel",
      "tag": "Tâm lý & vị thế",
-     "img": "img/2026-12-30__khoang-lang-sau-tay-lai-1.jpg",
-     "credit": "lqiuz / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099616/"
+     "img": "img/sua-0201__s-class-hay-bmw-7-series-vi-the-5.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-e-class-mercedes-car-3066396/"
     },
     {
-     "tag": "Sự yên tĩnh",
-     "h": "Đắt nhất ở khoang xe là <em>sự im lặng</em>",
-     "lead": "Đóng cửa lại, tiếng còi xe và những cuộc gọi dồn dập phải ở bên ngoài.",
-     "hook": "Hay chỉ là cảm giác?",
-     "v": "Cả ngày đối mặt với hàng chục quyết định, thứ xa xỉ nhất đôi khi chỉ là mười lăm phút ngồi một mình trước tay lái.",
-     "anh": "Nội thất táp-lô tối giản của xe sang Lexus với vân gỗ và ánh sáng êm dịu",
-     "q": "lexus car interior dashboard",
-     "img": "img/2026-12-30__khoang-lang-sau-tay-lai-2.jpg",
-     "credit": "walleon / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-car-interior-luxury-car-6719743/"
-    },
-    {
-     "tag": "Hai thế giới",
-     "h": "Chiếc xe làm <em>bộ đệm</em> trước khi về nhà",
+     "tag": "Thiết kế",
+     "h": "Sự <em>chuẩn mực</em> hay nét <em>táo bạo</em>?",
      "li": [
       [
-       "Văn phòng:",
-       "áp lực, quyết định và trách nhiệm"
+       "Mercedes S-Class:",
+       "nét sang trọng di sản, kín tiếng chuẩn mực"
       ],
       [
-       "Tổ ấm:",
-       "bình yên, không vương bận lo toan"
+       "BMW 7 Series:",
+       "diện mạo tiên phong, thể hiện cá tính mạnh"
       ]
      ],
-     "hook": "Chiếc xe hỗ trợ ra sao?",
-     "v": "Không ai muốn mang nguyên nhịp điệu căng thẳng của văn phòng bước vào cửa nhà với gia đình.",
-     "anh": "Sedan sang trọng lăn bánh êm ái trên đường phố đêm tĩnh lặng",
-     "q": "luxury car night street",
-     "img": "img/2026-12-30__khoang-lang-sau-tay-lai-3.jpg",
-     "credit": "rolfvandewal / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+     "hook": "Trải nghiệm hàng ghế sau?",
+     "v": "Một bên trung thành với vẻ uy nghi lịch lãm, một bên sẵn sàng bứt phá khỏi những khuôn mẫu quen thuộc.",
+     "anh": "Cận cảnh lưới tản nhiệt xe sedan sang trọng mạ chrome",
+     "q": "mercedes s class car front grill",
+     "img": "img/sua-0201__s-class-hay-bmw-7-series-vi-the-2.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
     },
     {
-     "tag": "Cảm giác ngồi",
-     "h": "Sang trọng thực sự là <em>không phải gồng</em>",
-     "lead": "Ghế đỡ trọn cột sống, xe chuyển động êm đến mức không nhận ra tiếng máy.",
-     "hook": "Cuối cùng là gì?",
-     "v": "Sự tĩnh tại không phải đường phố bớt đông, mà là chiếc xe đủ êm dịu để tâm trí được thả lỏng.",
-     "anh": "Cận cảnh ghế da xe sang thiết kế ôm lưng tinh tế, góc chụp sắc nét",
-     "q": "luxury car leather seat",
-     "img": "img/2026-12-30__khoang-lang-sau-tay-lai-4.jpg",
-     "credit": "lqiuz / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099624/"
+     "tag": "Hàng ghế sau",
+     "h": "Không gian <em>thư giãn hay công nghệ</em>",
+     "hook": "Cảm giác khi tự lái?",
+     "v": "Hàng ghế sau của sedan hạng F luôn là không gian riêng tư giá trị nhất sau những giờ làm việc căng thẳng.",
+     "anh": "Hàng ghế sau xe sedan sang trọng bọc da cao cấp tích hợp màn hình",
+     "q": "bmw 7 series rear seat car",
+     "li": [
+      [
+       "S-Class:",
+       "êm, tĩnh, như phòng khách nhỏ"
+      ],
+      [
+       "7 Series:",
+       "nhiều màn hình, như phòng giải trí"
+      ]
+     ],
+     "img": "img/sua-0201__s-class-hay-bmw-7-series-vi-the-3.jpg",
+     "credit": "Selami_Ersoy / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+    },
+    {
+     "tag": "Cảm giác lái",
+     "h": "Sự <em>êm ái tuyệt đối</em> hay <em>hứng khởi</em>",
+     "hook": "Góc nhìn chủ nhân?",
+     "v": "Dù có tài xế riêng, cảm giác nhẹ nhàng tĩnh lặng hay sự lôi cuốn khi tự lái vẫn là yếu tố quyết định gu chọn xe.",
+     "anh": "Chủ nhân tay đeo đồng hồ sang trọng cầm lái xe sedan",
+     "q": "luxury car driver seat leather",
+     "li": [
+      [
+       "S-Class:",
+       "lướt đi, để tài xế lái là nhất"
+      ],
+      [
+       "7 Series:",
+       "chủ tự lái vẫn thấy hứng"
+      ]
+     ],
+     "img": "img/sua-0201__s-class-hay-bmw-7-series-vi-the-4.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220020/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Chiếc xe là <em>khoảng lặng</em> cho tâm trí",
-     "lead": "Anh chị chọn xe vì ánh nhìn người khác hay vì khoảng lặng cho mình?",
-     "v": "Chiếc xe sang giá trị nhất là nơi cho anh chị sự bình yên trước khi về nhà. Anh chị chọn xe vì ánh nhìn người khác hay vì khoảng lặng cho mình?",
-     "anh": "Xe sang màu đen đỗ trước cổng biệt thự ấm cúng trong buổi hoàng hôn",
-     "q": "lexus car villa driveway",
-     "img": "img/2026-12-30__khoang-lang-sau-tay-lai-5.jpg",
-     "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+     "h": "Xe sang là <em>bản sắc của chủ nhân</em>",
+     "lead": "S-Class hay 7 Series, anh chị chọn chiếc nào?",
+     "v": "Xe sang là bản sắc của chủ nhân. S-Class hay 7 Series, anh chị chọn chiếc nào?",
+     "anh": "Doanh nhân điềm tĩnh đứng cạnh chiếc sedan sang trọng tại biệt thự",
+     "q": "businessman standing beside luxury car",
+     "img": "img/sua-0201b__s-class-hay-bmw-7-series-vi-the-5.jpg",
+     "credit": "rolfvandewal / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/gearstick-car-vehicle-auto-fast-7740670/"
     }
    ]
   },
   {
-   "id": "ba-ty-logo-hay-tien-nghi",
+   "id": "xc90-hay-audi-q7",
    "channel": "oto",
-   "xe": [
-    "volkswagen id era 9x",
-    "volkswagen suv"
-   ],
    "angle": "So sánh tầm tiền & gu",
-   "title": "Ba tỷ chọn logo sang hay chọn tiện nghi thực tế?",
-   "cta": "Ở tầm ba tỷ, anh chị chọn thương hiệu hay chọn sự thoải mái cho gia đình?",
-   "caption": "Tầm ba tỷ mua xe sang: chọn logo hay chọn tiện nghi thực tế? ☕\nLướt xem 3 điều tạo nên sự khác biệt giữa hai trường phái.\nỞ tầm ba tỷ, anh chị chọn thương hiệu hay chọn sự thoải mái cho gia đình?",
+   "title": "Volvo XC90 hay Audi Q7: xe bảy chỗ cho cả nhà",
+   "cta": "XC90 hay Q7, nhà anh chị hợp chiếc nào?",
+   "caption": "Volvo XC90 hay Audi Q7: chọn xe nào cho cả nhà? 👨‍👩‍👧‍👦\nLướt xem 3 điểm khác nhau khi chở cả nhà.\nXC90 hay Q7, nhà anh chị hợp chiếc nào?",
    "hashtags": [
     "#xesang",
-    "#volkswagen",
-    "#suvgiadinh",
+    "#volvoxc90",
+    "#audiq7",
+    "#xegiadinh",
     "#doanhnhan"
    ],
-   "sources": [
-    [
-     "VnExpress 26/12/2026",
-     "https://vnexpress.net/volkswagen-id-era-9x-co-gi-voi-muc-gia-3-ty-dong-5160107.html"
-    ]
-   ],
+   "sources": [],
    "slides": [
     {
-     "style": "cover",
-     "h": "Ba tỷ: <em>chọn logo</em> hay chọn hưởng thụ?",
-     "lead": "Cùng số tiền, hai cách nghĩ hoàn toàn khác nhau.",
-     "v": "Cầm ba tỷ đi mua xe, người chọn diện mạo, người lại chọn sự phục vụ trọn vẹn cho gia đình.",
-     "anh": "SUV cỡ lớn màu đen sang trọng đỗ trước biệt thự hiện đại",
-     "q": "luxury black suv villa",
      "tag": "Tầm tiền & gu",
-     "img": "img/2026-12-30__ba-ty-logo-hay-tien-nghi-1.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015636/"
+     "h": "Xe cả nhà: <em>Volvo XC90</em> hay <em>Audi Q7</em>?",
+     "style": "cover",
+     "lead": "Bảy chỗ, ba thế hệ, một chuyến về quê.",
+     "v": "Xe cả nhà: Volvo XC90 hay Audi Q7? Bảy chỗ, ba thế hệ, một chuyến về quê.",
+     "q": "audi q7 car",
+     "img": "img/sua-0201b__xc90-hay-audi-q7-5.jpg",
+     "credit": "Artem_Makarov / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/young-woman-car-roof-sitting-7561437/"
     },
     {
-     "tag": "Không gian",
-     "h": "Sang ở chỗ <em>ngồi rộng rãi</em> cả nhà",
-     "lead": "Ba hàng ghế thực thụ, đi xa không ai phải chịu chật chội hay mệt mỏi.",
-     "hook": "Còn về độ êm thì sao?",
-     "v": "Chiếc xe rộng giúp cả gia đình đi xa thoải mái, không ai phải chịu cảnh ngồi gò bó.",
-     "anh": "Khoang nội thất xe SUV 6 chỗ da cao cấp rộng rãi",
-     "q": "luxury car interior spacious",
-     "img": "img/2026-12-30__ba-ty-logo-hay-tien-nghi-2.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015679/"
-    },
-    {
-     "tag": "Trải nghiệm",
-     "h": "Êm ái nhờ <em>treo khí nén</em>",
-     "lead": "Khung gầm nuốt trọn gờ giảm tốc, người ngồi sau ngủ say suốt chặng đường dài.",
-     "hook": "Vậy vị thế nằm ở đâu?",
-     "v": "Treo khí nén và kính cách âm mang lại sự tĩnh lặng thực sự cho hàng ghế sau.",
-     "anh": "Hàng ghế thương gia bọc da có màn hình trần trong SUV",
-     "q": "luxury car back seat",
-     "img": "img/2026-12-30__ba-ty-logo-hay-tien-nghi-3.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bmw-car-steering-wheel-vehicle-2964072/"
-    },
-    {
-     "tag": "Hai gu xe",
-     "h": "Mua cho <em>người ngoài nhìn</em> hay cho mình?",
+     "tag": "Ấn tượng",
+     "h": "An tâm hay <em>lịch lãm?</em>",
      "li": [
       [
-       "Logo sang:",
-       "vị thế rõ ràng, ra ngoài ai cũng biết"
+       "Volvo XC90:",
+       "nghĩ tới an toàn trước tiên"
       ],
       [
-       "Tiện nghi ngập tràn:",
-       "êm ái tối đa, cả nhà tận hưởng ngầm"
+       "Audi Q7:",
+       "dáng chắc, chỉn chu kiểu Đức"
       ]
      ],
-     "hook": "Lựa chọn nào đáng hơn?",
-     "v": "Một bên mua để người ngoài nhìn vào nhận ra ngay. Một bên mua để người nhà bước lên là thấy thư thái.",
-     "anh": "Xe SUV đen đỗ cạnh sảnh toà nhà văn phòng cao cấp",
-     "q": "luxury black car corporate",
-     "img": "img/2026-12-30__ba-ty-logo-hay-tien-nghi-4.jpg",
-     "credit": "Riedelmeier / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bmw-vehicle-car-dare-automobile-1344713/"
+     "hook": "Hàng ghế sau?",
+     "v": "Một bên nghĩ tới an toàn, một bên nghĩ tới chỉn chu.",
+     "q": "luxury suv car",
+     "img": "img/sua-0201b__xc90-hay-audi-q7-2.jpg",
+     "credit": "bartoszbiront / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-steering-wheel-audi-2231221/"
+    },
+    {
+     "tag": "Hàng ghế sau",
+     "h": "Chỗ ngồi <em>của ông bà và trẻ nhỏ</em>",
+     "li": [
+      [
+       "Volvo XC90:",
+       "sáng, thoáng, kiểu phòng khách Bắc Âu"
+      ],
+      [
+       "Audi Q7:",
+       "ôm người, yên, nhiều tiện nghi"
+      ]
+     ],
+     "hook": "Người cầm lái?",
+     "v": "Hãy ngồi thử hàng ghế sau trước khi quyết định.",
+     "q": "luxury suv car rear seat interior",
+     "img": "img/sua-0201b__xc90-hay-audi-q7-3.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099622/"
+    },
+    {
+     "tag": "Cầm lái",
+     "h": "Lái thong thả <em>hay lái có lực?</em>",
+     "li": [
+      [
+       "Volvo XC90:",
+       "từ tốn, hợp chở gia đình"
+      ],
+      [
+       "Audi Q7:",
+       "đầm, chạy cao tốc tự tin"
+      ]
+     ],
+     "v": "Một bên từ tốn, một bên đầm tay.",
+     "q": "suv car highway driving",
+     "img": "img/sua-0201b__xc90-hay-audi-q7-4.jpg",
+     "credit": "dilshad3 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/jeep-safari-north-kumrat-valley-3612162/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Đỉnh cao của sang là <em>sự vừa vặn</em>",
-     "lead": "Ở tầm ba tỷ, anh chị chọn thương hiệu hay chọn sự thoải mái cho gia đình?",
-     "v": "Chiếc xe đáng tiền nhất là chiếc xe phục vụ đúng nhu cầu. Ở tầm ba tỷ, anh chị ưu tiên điều gì hơn?",
-     "anh": "Doanh nhân bước xuống từ SUV lớn lịch lãm",
-     "q": "businessman step out car",
-     "img": "img/2026-12-30__ba-ty-logo-hay-tien-nghi-5.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-porsche-cayenne-car-suv-2923844/"
+     "h": "Xe gia đình tốt <em>là xe cả nhà muốn đi</em>",
+     "lead": "XC90 hay Q7, nhà anh chị hợp chiếc nào?",
+     "v": "Xe gia đình tốt là xe cả nhà muốn đi. XC90 hay Q7, nhà anh chị hợp chiếc nào?",
+     "q": "volvo xc90 car",
+     "img": "img/sua-0201c__xc90-hay-audi-q7-5.jpg",
+     "credit": "sebadelval / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/landscape-truck-andes-dessert-74572/"
     }
+   ],
+   "xe": [
+    "audi q7",
+    "volvo xc90"
    ]
   }
  ]

@@ -4,348 +4,354 @@
  "date": "01/01/2027",
  "stories": [
   {
-   "id": "du-bao-giam-lai-suat-co-cau-tai-san",
+   "id": "ha-long-xanh-truoc-va-sap-toi",
    "channel": "bds",
-   "angle": "Dòng tiền & lãi suất",
-   "title": "Dự báo giảm lãi suất: Người có 10–50 tỷ nên cơ cấu tài sản ra sao?",
-   "cta": "Anh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
-   "caption": "Lãi suất được dự báo hạ nhiệt: bài toán đi tiền cho tài sản thấp tầng 🏛️\nLướt xem 3 nguyên tắc cơ cấu danh mục cho người có 10–50 tỷ (theo báo 31/12).\nAnh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
+   "angle": "Hạ tầng & quy hoạch",
+   "title": "Hạ Long Xanh 6.200 ha: nơi này sắp khác đi thế nào?",
+   "cta": "Anh chị ghé Hạ Long lần gần nhất là năm nào, thấy khác gì?",
+   "caption": "Hạ Long Xanh 6.200 ha: 23 phút từ Hà Nội, sắp khác thế nào? 🌊\nLướt xem 3 con số đáng nhớ và điều còn phải chờ.\nAnh chị ghé Hạ Long lần gần nhất là năm nào, thấy khác gì?",
    "hashtags": [
     "#batdongsan",
-    "#bietthu",
-    "#laisuat",
-    "#nhadautu",
-    "#doanhnhan"
+    "#halong",
+    "#halongxanh",
+    "#vinhomesglobalgate",
+    "#nhadautu"
    ],
    "sources": [
     [
-     "CafeF 31/12/2026",
-     "https://cafef.vn/du-bao-sap-giam-lai-suat-de-tho-vay-mua-nha-ha-nhiet-ap-luc-chi-tieu-188261231142038114.chn"
+     "Dân trí 12/12/2026",
+     "https://dantri.com.vn/bat-dong-san/vingroup-dieu-chinh-tang-von-du-an-ha-long-xanh-20261212145207907.htm"
     ]
    ],
    "slides": [
     {
+     "tag": "Hạ tầng & quy hoạch",
+     "h": "Hạ Long Xanh 6.200 ha: <em>sắp khác đi thế nào?</em>",
      "style": "cover",
-     "tag": "Dòng tiền & lãi suất",
-     "h": "Dự báo hạ lãi suất: <em>tiền lớn</em> nên đi đâu?",
-     "lead": "Góc nhìn phân bổ cho tài sản 10–50 tỷ.",
-     "v": "Dự báo lãi suất có thể hạ nhiệt từ giữa năm hai nghìn không trăm hai bảy, dòng tiền lớn nên chuẩn bị thế nào?",
-     "anh": "Khu biệt thự ven biển cao cấp trong ánh bình minh tĩnh lặng",
-     "q": "luxury coastal villa sunrise",
-     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-1.jpg",
-     "credit": "ShimaFM / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bedroom-luxury-modern-nature-10524001/"
+     "lead": "Ba con số, và một điều còn phải chờ.",
+     "v": "Hạ Long Xanh rộng sáu nghìn hai trăm héc ta. Nơi này sắp khác đi thế nào?",
+     "q": "Halong Bay Vietnam",
+     "img": "img/sua-0201__ha-long-xanh-truoc-va-sap-toi-1.jpg",
+     "credit": "ThinhLa / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/h%E1%BA%A1-long-v%E1%BB%8Bnh-h%E1%BA%A1-long-vietnam-halong-4364342/"
     },
     {
-     "tag": "Tín hiệu",
-     "h": "Điểm đảo chiều thường đến <em>trước dòng tiền</em>",
-     "lead": "Khi dự báo lãi suất hạ dần vào giữa năm 2027, nhà đầu tư lớn thường gom tài sản chất lượng ngay từ vùng trũng thanh khoản, thay vì đợi thị trường quá rõ ràng.",
-     "hook": "Nhưng rủi ro là gì?",
-     "v": "Khi kỳ vọng lãi suất giảm dần, dòng tiền tổ chức thường âm thầm đi trước một nhịp để gom tài sản đắc địa.",
-     "anh": "Toàn cảnh dự án đô thị thấp tầng quy hoạch bài bản ven vịnh biển",
-     "q": "coastal masterplan aerial view",
-     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-2.jpg",
-     "credit": "Mduman1997 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/beach-ocean-waves-coast-shore-5531919/"
+     "tag": "Quy mô",
+     "h": "Từ nơi ghé chơi <em>thành nơi để ở</em>",
+     "lead": "Khu đô thị nằm ở Hạ Long và Quảng Yên, tổng vốn 528.480 tỷ. Dự kiến khi hoàn thành có hơn 244.000 dân, tức là một thành phố mới bên vịnh.",
+     "hook": "Đường đi thì sao?",
+     "v": "Dự kiến khi hoàn thành nơi đây có hơn hai trăm bốn mươi tư nghìn dân.",
+     "q": "coastal city aerial sea",
+     "img": "img/sua-0201__ha-long-xanh-truoc-va-sap-toi-2.jpg",
+     "credit": "jonathansautter / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/coast-sea-sunset-mountains-city-7813119/"
     },
     {
-     "tag": "Rủi ro",
-     "h": "Bẫy đòn bẩy khi <em>đón đầu quá sớm</em>",
-     "lead": "Lãi suất chưa giảm ngay lập tức. Dùng nợ vay quá mức ở vùng chuyển giao chu kỳ dễ khiến nhà đầu tư kiệt sức dòng tiền trước khi tài sản kịp sinh lời.",
-     "hook": "Vậy phòng thủ ra sao?",
-     "v": "Lãi suất chưa hạ ngay lập tức. Vay mượn quá nhiều lúc này sẽ biến cơ hội thành gánh nặng tài chính.",
-     "anh": "Không gian phòng khách biệt thự sang trọng nhìn ra sân vườn ngập nắng",
-     "q": "modern luxury villa interior",
-     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-3.jpg",
-     "credit": "Muntzir / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/window-indoors-empty-architecture-3065345/"
+     "tag": "Kết nối",
+     "h": "Hà Nội về Hạ Long <em>dự kiến 23 phút</em>",
+     "lead": "Đường sắt Hà Nội – Quảng Ninh có tốc độ thiết kế 350 km/h, đang giải phóng mặt bằng. Khi tàu chạy, đi về trong buổi sáng là chuyện bình thường.",
+     "hook": "Còn điều gì phải chờ?",
+     "v": "Tàu từ Hà Nội về Hạ Long dự kiến hai mươi ba phút.",
+     "q": "high speed train",
+     "img": "img/sua-0201__ha-long-xanh-truoc-va-sap-toi-3.jpg",
+     "credit": "ArminEP / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/shinkansen-bullet-train-5237269/"
     },
     {
-     "tag": "Nguyên tắc",
-     "h": "Ưu tiên <em>sản phẩm khan hiếm</em> và tự vận hành",
-     "lead": "Khoản vốn hai mươi đến năm mươi tỷ nên hướng về thấp tầng ven biển hoặc đại đô thị có hạ tầng thật, pháp lý chuẩn, sẵn sàng khai thác dòng tiền hữu hình.",
-     "hook": "Góc nhìn dài hạn thế nào?",
-     "v": "Với số vốn lớn, nguyên tắc cốt lõi là chọn bất động sản có pháp lý hoàn chỉnh và vị trí không thể thay thế.",
-     "anh": "Tuyến cao tốc và cầu dây văng hiện đại kết nối trực tiếp vào đô thị biển",
-     "q": "coastal highway bridge aerial",
-     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-4.jpg",
-     "credit": "StockSnap / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/sea-water-bay-tree-plant-nature-2597552/"
+     "tag": "Cần chờ",
+     "h": "Cả hai <em>đều chưa xong</em>",
+     "lead": "Tuyến tàu và khu đô thị đều cần nhiều năm. Người mua nên xem phân khu nào làm trước, hạ tầng quanh đó đã có chưa, rồi mới tính chuyện giữ lâu dài.",
+     "v": "Cả tuyến tàu và khu đô thị đều cần nhiều năm nữa.",
+     "q": "construction site coastal city",
+     "img": "img/sua-0201__ha-long-xanh-truoc-va-sap-toi-4.jpg",
+     "credit": "Portraitor / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/pattaya-thailand-asia-excavator-4888067/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Tài sản trú ẩn phải tạo ra <em>sự thảnh thơi</em>",
-     "lead": "Anh chị ưu tiên giữ tiền chờ lãi giảm sâu, hay chọn trước tài sản thấp tầng đắc địa?",
-     "v": "Tài sản giá trị lớn phải đem lại sự an tâm. Anh chị chọn giữ tiền mặt hay tích lũy tài sản từ bây giờ?",
-     "anh": "Biệt thự nghỉ dưỡng bên bờ biển với hồ bơi vô cực lúc hoàng hôn",
-     "q": "luxury villa pool ocean sunset",
-     "img": "img/2027-01-01__du-bao-giam-lai-suat-co-cau-tai-san-5.jpg",
-     "credit": "lenchen87 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/infinity-pool-pool-swimming-pool-2396808/"
+     "h": "Thành phố mới <em>lớn lên theo năm tháng</em>",
+     "lead": "Anh chị ghé Hạ Long lần gần nhất là năm nào, thấy khác gì?",
+     "v": "Một thành phố mới cần thời gian để lớn lên. Anh chị ghé Hạ Long lần gần nhất là năm nào, thấy khác gì?",
+     "q": "Halong Bay Vietnam",
+     "img": "img/sua-0201__ha-long-xanh-truoc-va-sap-toi-5.jpg",
+     "credit": "Webkims / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vietnam-halong-bay-nature-landscape-2145504/"
     }
    ]
   },
   {
-   "id": "chieu-sang-san-vuon-biet-thu",
+   "id": "den-san-vuon-vang-hay-trang",
    "channel": "phongthuy",
    "angle": "Sân vườn, mặt nước & ánh sáng",
-   "title": "Chiếu sáng sân vườn biệt thự: 4 lưu ý để ấm áp và tụ khí",
-   "cta": "Sân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
-   "caption": "Phong thuỷ biệt thự: Đèn sân vườn chiếu sáng thế nào để giữ ấm không gian? 🌿\nLướt xem 4 lưu ý chiếu sáng cảnh quan giúp tụ khí và tạo sự thư thái.\nSân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
+   "title": "Đèn sân vườn: ánh vàng hay ánh trắng?",
+   "cta": "Đèn sân nhà anh chị đang là vàng hay trắng?",
+   "caption": "Đèn sân vườn: chọn ánh vàng hay ánh trắng? 💡\nLưu lại 3 mẹo chỉnh đèn cho kịp đón Tết.\nĐèn sân nhà anh chị đang là vàng hay trắng?",
    "hashtags": [
     "#phongthuy",
-    "#phongthuybietthu",
     "#sanvuon",
-    "#kientruc",
+    "#densanvuon",
+    "#nhavuon",
     "#bietthu"
    ],
    "sources": [],
    "slides": [
     {
-     "style": "cover",
      "tag": "Sân vườn, mặt nước & ánh sáng",
-     "h": "Đèn sân vườn biệt thự: <em>Chiếu sáng thế nào</em> mới tụ khí?",
-     "lead": "Nghệ thuật cân bằng ánh sáng và bóng tối đêm về.",
-     "v": "Đèn sân vườn biệt thự chiếu sáng thế nào để vừa ấm áp lại vừa giữ được sinh khí cho căn nhà? Lướt tiếp nhé.",
-     "anh": "Sân vườn biệt thự về đêm được chiếu sáng lung linh nhẹ nhàng",
-     "q": "luxury villa garden night lighting",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-1.jpg",
-     "credit": "Muntzir_Mehdi / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/pool-house-modern-house-water-4272310/"
+     "h": "Đèn sân vườn: <em>ánh vàng hay ánh trắng?</em>",
+     "style": "cover",
+     "lead": "Chọn sai là buổi tối nhà thấy lạnh.",
+     "v": "Đèn sân vườn nên chọn ánh vàng hay ánh trắng?",
+     "q": "garden lighting night house",
+     "img": "img/sua-0201b__den-san-vuon-vang-hay-trang-1.jpg",
+     "credit": "makinresidential / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/deck-home-buildi-house-outdoor-874459/"
     },
     {
-     "tag": "Ánh sáng hắt",
-     "h": "Tránh chiếu <em>rọi thẳng</em> vào cửa phòng ngủ",
-     "lead": "Luồng sáng quá mạnh rọi trực tiếp gây chói mắt và phá vỡ giấc ngủ. Nên dùng ánh sáng hắt gốc cây hoặc vách tường để tạo thị giác êm dịu.",
-     "hook": "Còn lối đi sân vườn?",
-     "v": "Đèn sân vườn nên hắt nhẹ vào gốc cây hoặc vách tường để tránh rọi thẳng vào phòng ngủ.",
-     "anh": "Đèn hắt gốc cây trong sân vườn biệt thự ban đêm",
-     "q": "garden tree uplighting evening",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-2.jpg",
-     "credit": "pixel2013 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/sunset-tree-silhouette-dusk-lonely-3156176/"
+     "tag": "Nên chọn",
+     "h": "Chỗ ngồi chơi: <em>chọn ánh vàng ấm</em>",
+     "lead": "Ánh vàng 2700 đến 3000K làm cây cỏ và mặt người dịu lại, nhà trông ấm áp. Ánh trắng mạnh hợp chỗ làm việc hơn là góc uống trà.",
+     "hook": "Lối đi thì sao?",
+     "v": "Chỗ ngồi chơi nên chọn ánh vàng ấm.",
+     "q": "garden terrace evening lights",
+     "img": "img/sua-0201b__den-san-vuon-vang-hay-trang-2.jpg",
+     "credit": "SFX_MUSIC_AND_PHOTOS / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/garden-patio-bulbs-lights-evening-10510390/"
     },
     {
-     "tag": "Dẫn lối đi",
-     "h": "Đèn tầm thấp <em>dẫn dắt luồng khí</em> về đêm",
-     "lead": "Ánh sáng bước chân giúp việc đi lại an toàn và định hình luồng di chuyển. Khi các điểm sáng nối tiếp mềm mại, cảm giác thư thái của gia chủ cũng tăng lên.",
-     "hook": "Góc tối thì xử lý sao?",
-     "v": "Đèn tầm thấp giúp định hình lối đi an toàn và tạo sự thư thái cho gia chủ khi dạo bước.",
-     "anh": "Lối đi sân vườn có đèn nấm chiếu xuống mặt đá",
-     "q": "villa garden path bollard light",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-3.jpg",
-     "credit": "fietzfotos / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-castle-garden-fence-gate-5154915/"
+     "tag": "Lối đi",
+     "h": "Lối đi: <em>đèn thấp, rọi xuống chân</em>",
+     "lead": "Đèn cao rọi thẳng làm chói mắt, lại tạo góc tối sau lưng. Đèn thấp đặt đều hai bên giúp người lớn tuổi và trẻ nhỏ đi lại yên tâm.",
+     "hook": "Còn phòng ngủ tầng trên?",
+     "v": "Lối đi nên dùng đèn thấp, rọi xuống chân.",
+     "q": "garden path lights",
+     "img": "img/sua-0201b__den-san-vuon-vang-hay-trang-3.jpg",
+     "credit": "Surprising_Media / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/christmas-park-night-6876682/"
     },
     {
-     "tag": "Điểm nhấn tĩnh",
-     "h": "Chiếu sáng mảng xanh <em>tạo độ sâu</em> không gian",
-     "lead": "Đèn tập trung vào bụi cây hay tiểu cảnh phía xa làm rộng thị giác. Người trong nhà nhìn ra không cảm thấy sự mịt mùng tối đen, giữ sự an tâm.",
-     "hook": "Tông màu đèn thì sao?",
-     "v": "Chiếu sáng tiểu cảnh xa giúp mở rộng tầm nhìn đêm, loại bỏ cảm giác bất an khi nhìn ra ngoài.",
-     "anh": "Góc sân vườn biệt thự có đèn hắt vào bụi trúc trang trí",
-     "q": "luxury landscape lighting bamboo",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-4.jpg",
-     "credit": "Big_Heart / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bamboo-road-forest-nature-walk-4545050/"
-    },
-    {
-     "tag": "Sắc độ nhiệt",
-     "h": "Ưu tiên <em>ánh sáng ấm</em> thay vì ánh sáng trắng",
-     "lead": "Ánh sáng vàng ấm từ 2700K đến 3000K mang lại cảm giác dễ chịu và tụ khí. Ánh sáng quá trắng làm không gian đêm bị lạnh và triệt tiêu sinh khí.",
-     "hook": "Điều chốt lại",
-     "v": "Ánh sáng vàng ấm giúp không gian đêm tụ khí và mang lại cảm giác ấm áp, bình yên.",
-     "anh": "Đèn vàng ấm áp trang trí biệt thự sân vườn đêm",
-     "q": "warm outdoor light villa garden",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-5.jpg",
-     "credit": "Jupilu / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/classic-bike-old-house-kiss-love-10119091/"
+     "tag": "Cần tránh",
+     "h": "Cửa sổ phòng ngủ: <em>đừng rọi vào</em>",
+     "lead": "Đèn hắt lên tường hoặc tán cây là đủ sáng, không cần rọi về phía nhà. Người trong phòng ngủ ngon hơn, hàng xóm cũng dễ chịu.",
+     "v": "Đừng để đèn sân rọi vào cửa sổ phòng ngủ.",
+     "q": "house night windows garden",
+     "img": "img/sua-0201b__den-san-vuon-vang-hay-trang-4.jpg",
+     "credit": "纹叶 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/villa-exterior-3dmax-night-view-5102547/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Ánh sáng vừa đủ <em>mới giữ được tĩnh lặng</em>",
-     "lead": "Sân vườn biệt thự nhà anh chị thường lung linh nhất ở góc nào?",
-     "v": "Ánh sáng vừa đủ giúp ngôi nhà luôn ấm cúng và tĩnh tại. Anh chị thường thích góc nào nhất trong vườn nhà mình?",
-     "anh": "Toàn cảnh sân vườn biệt thự lên đèn ấm áp lúc hoàng hôn",
-     "q": "villa garden lighting twilight",
-     "img": "img/2027-01-01__chieu-sang-san-vuon-biet-thu-6.jpg",
-     "credit": "Vic_Padilla / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mansion-town-architecture-goods-5148721/"
+     "h": "Sân nhà ấm đèn, <em>người về thấy vui</em>",
+     "lead": "Đèn sân nhà anh chị đang là vàng hay trắng?",
+     "v": "Sân nhà ấm đèn, người về thấy vui. Đèn sân nhà anh chị đang là vàng hay trắng?",
+     "q": "house garden evening warm light",
+     "img": "img/sua-0201b__den-san-vuon-vang-hay-trang-5.jpg",
+     "credit": "bhjthijssen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/night-photography-netherlands-moon-2242966/"
     }
    ]
   },
   {
-   "id": "xe-duc-giam-gia-vi-the",
+   "id": "glc-hay-x3-lan-dau-xe-duc",
    "channel": "oto",
-   "xe": [
-    "mercedes glc",
-    "bmw x3"
-   ],
-   "angle": "Tâm lý & vị thế người giàu",
-   "title": "Xe Đức giảm giá sâu: Vị thế có bị đại trà hóa?",
-   "cta": "Anh chị chọn xe Đức vì thương hiệu hay vì cảm giác cầm lái mỗi ngày?",
-   "caption": "Mercedes GLC, BMW X3 giảm giá: xe sang có đang bớt sang? 🚘\nLướt xem 3 điều người có tiền nghĩ khi xe Đức hạ giá.\nAnh chị chọn xe Đức vì thương hiệu hay vì cảm giác cầm lái mỗi ngày?",
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Mercedes GLC hay BMW X3: chiếc xe Đức đầu tiên",
+   "cta": "GLC hay X3, anh chị chọn chiếc nào?",
+   "caption": "Mercedes GLC hay BMW X3: chọn xe Đức đầu tiên? 🚘\nLướt xem 3 điểm khác nhau dễ thấy nhất.\nGLC hay X3, anh chị chọn chiếc nào?",
    "hashtags": [
     "#xesang",
     "#mercedesglc",
     "#bmwx3",
-    "#doanhnhan"
-   ],
-   "sources": [
-    [
-     "Dân trí 01/01/2027",
-     "https://dantri.com.vn/o-to-xe-may/suv-hang-sang-co-trung-cua-duc-dua-giam-gia-hang-tram-trieu-dong-20261231121003059.htm"
-    ]
-   ],
-   "slides": [
-    {
-     "style": "cover",
-     "h": "Xe Đức giảm giá: <em>vị thế có giảm</em> theo?",
-     "lead": "Khi xe sang dễ tiếp cận, giá trị cốt lõi nằm ở đâu?",
-     "v": "Xe Đức đua nhau giảm giá, câu hỏi đặt ra là: đẳng cấp ngầm của chủ nhân liệu có bị ảnh hưởng?",
-     "anh": "Chiếc SUV hạng sang màu đen đậu trước sảnh toà nhà văn phòng cao cấp",
-     "q": "luxury black suv car",
-     "tag": "Tâm lý & vị thế",
-     "img": "img/2027-01-01__xe-duc-giam-gia-vi-the-1.jpg",
-     "credit": "rolfvandewal / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
-    },
-    {
-     "tag": "Chiếc danh thiếp",
-     "h": "Từng là <em>tấm danh thiếp</em> cho chủ xe",
-     "lead": "GLC hay X3 từng là lời khẳng định ngầm về sự thành đạt khi gặp gỡ đối tác.",
-     "hook": "Thị trường đã đổi thay?",
-     "v": "Nhiều năm qua, một chiếc SUV Đức cỡ trung luôn là tấm danh thiếp ngầm đầy uy tín trong mắt đối tác.",
-     "anh": "Doanh nhân bước xuống từ chiếc SUV hạng sang trước sảnh khách sạn",
-     "q": "luxury car driver suv",
-     "img": "img/2027-01-01__xe-duc-giam-gia-vi-the-2.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-porsche-cayenne-car-suv-2923844/"
-    },
-    {
-     "tag": "Giá trị sử dụng",
-     "h": "Bớt hào nhoáng, <em>công năng lên ngôi</em>",
-     "lead": "Khung gầm chắc nịch, hệ dẫn động an toàn là thứ phục vụ gia đình trọn vẹn.",
-     "hook": "Người hiểu xe nghĩ gì?",
-     "v": "Khi giá bán hạ nhiệt, chiếc xe quay về đúng bản chất: một phương tiện an toàn và đầm chắc để che chở gia đình.",
-     "anh": "Khoang lái hiện đại bọc da cao cấp của SUV Đức góc chụp thực tế",
-     "q": "modern luxury car interior",
-     "img": "img/2027-01-01__xe-duc-giam-gia-vi-the-3.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
-    },
-    {
-     "tag": "Hai góc nhìn",
-     "h": "Xe phổ biến hơn: <em>mất oai hay giá hời</em>?",
-     "li": [
-      [
-       "Mua vị thế:",
-       "sợ xe bị đại trà, mất đi chất riêng"
-      ],
-      [
-       "Mua trải nghiệm:",
-       "hài lòng vì mua được chất Đức giá tốt"
-      ]
-     ],
-     "hook": "Đâu là giá trị thật?",
-     "v": "Người mua xe để khẳng định bản thân có thể ngại bị đại trà. Người mua xe để phục vụ cuộc sống lại thấy đây là thời điểm tuyệt vời.",
-     "anh": "SUV sang trọng đỗ trong khuôn viên biệt thự sân vườn",
-     "q": "luxury suv villa driveway",
-     "img": "img/2027-01-01__xe-duc-giam-gia-vi-the-4.jpg",
-     "credit": "hoanglam55 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-amg-mercedes-benz-luxury-4843937/"
-    },
-    {
-     "tag": "Góc nhìn",
-     "h": "Vị thế nằm ở <em>người ngồi bên trong</em>",
-     "lead": "Anh chị chọn xe Đức vì thương hiệu hay vì cảm giác cầm lái mỗi ngày?",
-     "v": "Xe có thể biến động giá theo thị trường, nhưng đẳng cấp thật luôn đến từ người ngồi sau tay lái. Anh chị chọn xe Đức vì thương hiệu hay vì cảm giác lái mỗi ngày?",
-     "anh": "Người đàn ông thành đạt thảnh thơi cầm lái SUV hạng sang trên đại lộ",
-     "q": "driving luxury suv car",
-     "img": "img/2027-01-01__xe-duc-giam-gia-vi-the-5.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220020/"
-    }
-   ]
-  },
-  {
-   "id": "mam-xe-lon-va-lop-mong",
-   "channel": "oto",
-   "xe": [
-    "mercedes s class",
-    "bmw 7 series"
-   ],
-   "angle": "Chi phí & trải nghiệm thực tế",
-   "title": "Mâm xe lớn lốp mỏng: Đẹp thị giác hay phiền toái đường trường?",
-   "cta": "Anh chị ưu tiên vẻ đẹp thị giác hay sự êm ái thực tế khi chọn mâm xe?",
-   "caption": "Mâm xe sang lớn lốp mỏng: vẻ đẹp thị giác hay sự phiền toái thực tế? 🚘\nLướt xem 3 trải nghiệm thực tế chỉ chủ xe mới hiểu.\nAnh chị ưu tiên vẻ đẹp thị giác hay sự êm ái thực tế khi chọn mâm xe?",
-   "hashtags": [
-    "#xesang",
-    "#mamxe",
-    "#trainghiemxe",
+    "#suv",
     "#doanhnhan"
    ],
    "sources": [],
    "slides": [
     {
+     "tag": "Tầm tiền & gu",
+     "h": "Xe Đức đầu tiên: <em>Mercedes GLC</em> hay <em>BMW X3</em>?",
      "style": "cover",
-     "h": "Mâm lớn lốp mỏng: <em>Nên hay không</em>?",
-     "lead": "Vẻ đẹp thị giác hay sự phiền toái trên mặt đường Việt Nam.",
-     "v": "Mâm xe cỡ lớn trông rất thể thao, nhưng liệu có phù hợp với thực tế vận hành hàng ngày?",
-     "anh": "Cận cảnh mâm xe sang kích thước lớn và lốp mỏng mạ chrome",
-     "q": "luxury car wheel rim",
-     "tag": "Chi phí thật",
-     "img": "img/2027-01-01__mam-xe-lon-va-lop-mong-1.jpg",
+     "lead": "Hai cái tên hay bị đặt lên bàn cân nhất.",
+     "v": "Xe Đức đầu tiên: Mercedes GLC hay BMW X3? Hai cái tên hay bị đặt lên bàn cân nhất.",
+     "q": "mercedes glc car",
+     "img": "img/sua-0201b__glc-hay-x3-lan-dau-xe-duc-1.jpg",
+     "credit": "Riedelmeier / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-suv-auto-fog-autumn-1216469/"
+    },
+    {
+     "tag": "Lý do mua",
+     "h": "Mua <em>vì điều gì trước?</em>",
+     "li": [
+      [
+       "GLC:",
+       "vì nội thất đẹp, ngồi vào là thích"
+      ],
+      [
+       "X3:",
+       "vì cảm giác lái, chạy là thích"
+      ]
+     ],
+     "hook": "Người nhà thích gì?",
+     "v": "GLC thường được chọn vì nội thất, X3 vì cảm giác lái.",
+     "q": "mercedes suv car",
+     "img": "img/sua-0201__glc-hay-x3-lan-dau-xe-duc-5.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
+    },
+    {
+     "tag": "Trong phố",
+     "h": "Đi làm <em>mỗi ngày</em>",
+     "li": [
+      [
+       "GLC:",
+       "nhẹ nhàng, mềm, hợp người chạy chậm"
+      ],
+      [
+       "X3:",
+       "gọn tay, bốc, hợp người thích lái"
+      ]
+     ],
+     "hook": "Cuối tuần?",
+     "v": "Đi làm mỗi ngày, mỗi xe cho một cảm giác.",
+     "q": "luxury car interior dashboard",
+     "img": "img/sua-0201__glc-hay-x3-lan-dau-xe-duc-3.jpg",
      "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-chrysler-automobile-automotive-1851299/"
+     "imgsrc": "https://pixabay.com/photos/car-bmw-steering-wheel-interiors-1281640/"
     },
     {
-     "tag": "Thị giác",
-     "h": "Vẻ bề ngoài <em>đầy kiêu hãnh</em>",
-     "lead": "Mâm lớn giúp chiếc xe trông đầy đặn, bề thế và thể thao hơn rõ rệt.",
-     "hook": "Nhược điểm là gì?",
-     "v": "Không thể phủ nhận mâm lớn làm chiếc xe sang trọng và cuốn hút hơn hẳn.",
-     "anh": "Góc nghiêng chiếc sedan hạng sang màu đen khoe bộ mâm lớn",
-     "q": "black luxury sedan wheel",
-     "img": "img/2027-01-01__mam-xe-lon-va-lop-mong-2.jpg",
-     "credit": "ys059 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mercedes-w222-s500-4matic-4786575/"
-    },
-    {
-     "tag": "Trải nghiệm",
-     "h": "Đổi lại là <em>sự ồn ào</em>",
-     "lead": "Lốp mỏng truyền mọi rung động và tiếng ồn từ mặt đường vào khoang cabin.",
-     "hook": "Còn rủi ro vận hành?",
-     "v": "Lốp càng mỏng, tiếng ồn gầm càng dễ lọt vào cabin, làm giảm độ êm ái.",
-     "anh": "Chiếc xe sang đang chạy mượt mà trên đường cao tốc",
-     "q": "luxury car driving highway",
-     "img": "img/2027-01-01__mam-xe-lon-va-lop-mong-3.jpg",
-     "credit": "jan3933 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mercedes-benz-car-automotive-1036354/"
-    },
-    {
-     "tag": "Thực tế",
-     "h": "Phiền toái khi <em>sập ổ gà</em>",
-     "lead": "Nhiều chủ xe phải thay lốp sớm hoặc chấn mâm sau những chuyến đi xa.",
-     "hook": "Vậy đâu là lựa chọn?",
-     "v": "Mặt đường xấu có thể làm méo mâm hoặc rách lốp, gây gián đoạn công việc.",
-     "anh": "Mâm xe sang trong xưởng dịch vụ chính hãng bảo dưỡng",
-     "q": "car wheel service garage",
-     "img": "img/2027-01-01__mam-xe-lon-va-lop-mong-4.jpg",
-     "credit": "leandro_monsieur / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/vehicle-car-blue-automotive-4036170/"
+     "tag": "Gặp khách",
+     "h": "Xuống xe <em>trông thế nào?</em>",
+     "li": [
+      [
+       "GLC:",
+       "mềm mại, sang kiểu thanh lịch"
+      ],
+      [
+       "X3:",
+       "khoẻ khoắn, trẻ và năng động"
+      ]
+     ],
+     "v": "Mỗi chiếc nói một điều khác nhau về người lái.",
+     "q": "bmw suv car",
+     "img": "img/sua-0201__glc-hay-x3-lan-dau-xe-duc-4.jpg",
+     "credit": "Riedelmeier / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-vehicle-car-dare-automobile-1344713/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Êm ái thực tế <em>mới là đẳng cấp</em>",
-     "lead": "Anh chị ưu tiên vẻ đẹp thị giác hay sự êm ái thực tế khi chọn mâm xe?",
-     "v": "Sự thoải mái đích thực đôi khi đến từ sự hợp lý, chứ không phải vẻ ngoài hào nhoáng.",
-     "anh": "Chủ xe thong dong ngồi trong khoang lái yên tĩnh",
-     "q": "luxury car interior driving",
-     "img": "img/2027-01-01__mam-xe-lon-va-lop-mong-5.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bmw-car-dashboard-steering-wheel-3074335/"
+     "h": "Chiếc đầu tiên <em>nên là chiếc mình mong nhất</em>",
+     "lead": "GLC hay X3, anh chị chọn chiếc nào?",
+     "v": "Chiếc đầu tiên nên là chiếc mình mong nhất. GLC hay X3, anh chị chọn chiếc nào?",
+     "q": "bmw x3 car",
+     "img": "img/sua-0201b__glc-hay-x3-lan-dau-xe-duc-5.jpg",
+     "credit": "jaygeorge / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-car-white-white-car-841465/"
     }
+   ],
+   "xe": [
+    "mercedes glc",
+    "bmw x3"
+   ]
+  },
+  {
+   "id": "cayenne-hay-x5-mam-lon",
+   "channel": "oto",
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Porsche Cayenne hay BMW X5: mâm lớn đẹp hay êm?",
+   "cta": "Cayenne hay X5, anh chị nghiêng về chiếc nào?",
+   "caption": "Porsche Cayenne hay BMW X5: mâm lớn đẹp hay đi êm? 🛞\nLướt xem 3 điều nên lái thử trước khi chọn.\nCayenne hay X5, anh chị nghiêng về chiếc nào?",
+   "hashtags": [
+    "#xesang",
+    "#porschecayenne",
+    "#bmwx5",
+    "#suv",
+    "#doanhnhan"
+   ],
+   "sources": [],
+   "slides": [
+    {
+     "tag": "Chi phí thật",
+     "h": "Mâm lớn hay êm: <em>Porsche Cayenne</em> hay <em>BMW X5</em>?",
+     "style": "cover",
+     "lead": "Đẹp nhìn bằng mắt, êm thì lưng mới biết.",
+     "v": "Mâm lớn hay êm: Porsche Cayenne hay BMW X5? Đẹp nhìn bằng mắt, êm thì lưng mới biết.",
+     "q": "porsche cayenne car",
+     "img": "img/sua-0201__cayenne-hay-x5-mam-lon-5.jpg",
+     "credit": "rolfvandewal / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+    },
+    {
+     "tag": "Mâm và lốp",
+     "h": "Mâm càng lớn <em>lốp càng mỏng</em>",
+     "li": [
+      [
+       "Cayenne:",
+       "đi kèm mâm lớn trông rất thể thao"
+      ],
+      [
+       "BMW X5:",
+       "chọn mâm vừa thì đi phố dễ chịu"
+      ]
+     ],
+     "hook": "Lái thì sao?",
+     "v": "Mâm càng lớn thì lốp càng mỏng, qua ổ gà càng rõ.",
+     "q": "luxury car wheel",
+     "img": "img/sua-0201b__cayenne-hay-x5-mam-lon-2.jpg",
+     "credit": "WangAaron / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/wheel-rim-m4-thunder-edition-car-7043351/"
+    },
+    {
+     "tag": "Cầm lái",
+     "h": "SUV mà <em>muốn lái kiểu nào?</em>",
+     "li": [
+      [
+       "Cayenne:",
+       "bám đường, gần với xe thể thao"
+      ],
+      [
+       "BMW X5:",
+       "đủ bốc, vẫn thoải mái cho cả nhà"
+      ]
+     ],
+     "hook": "Ngồi sau?",
+     "v": "Cả hai đều thích lái, nhưng theo hai kiểu.",
+     "q": "porsche cayenne car",
+     "img": "img/sua-0201__cayenne-hay-x5-mam-lon-3.jpg",
+     "credit": "2649771 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-exotic-luxury-headlight-suv-2876864/"
+    },
+    {
+     "tag": "Ngồi sau",
+     "h": "Người ngồi sau <em>mới là giám khảo</em>",
+     "li": [
+      [
+       "Cayenne:",
+       "chắc, ôm người"
+      ],
+      [
+       "BMW X5:",
+       "rộng rãi, dễ ngồi lâu"
+      ]
+     ],
+     "v": "Hãy chở cả nhà đi thử một vòng.",
+     "q": "luxury car rear seat interior",
+     "img": "img/sua-0201b__cayenne-hay-x5-mam-lon-4.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-transportation-system-vehicle-3168762/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Lái thử trên <em>đường xấu</em> mới biết",
+     "lead": "Cayenne hay X5, anh chị nghiêng về chiếc nào?",
+     "v": "Lái thử trên đường xấu mới biết. Cayenne hay X5, anh chị nghiêng về chiếc nào?",
+     "q": "bmw x5 car",
+     "img": "img/sua-0201b__cayenne-hay-x5-mam-lon-5.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-car-steering-wheel-vehicle-2964072/"
+    }
+   ],
+   "xe": [
+    "porsche cayenne",
+    "bmw x5"
    ]
   }
  ]
