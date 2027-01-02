@@ -108,8 +108,13 @@ def pixabay(data, b, only=None):
                 if h["id"] not in seen: seen.add(h["id"]); hits.append(h)
         cand = [h for h in hits if h["id"] not in used]
         if oto:  # 10/12 anh: ảnh phải đúng hãng; loại ảnh có hãng xe KHÁC với chữ trên thẻ
-            txt = (json.dumps(s, ensure_ascii=False) + " " + st.get("title", "") + " " + " ".join(xe)).lower()
-            cand = [h for h in cand if not any(b in h.get("tags", "").lower() and b not in txt for b in BRANDS)]
+            # 02/01: chỉ tính chữ người xem thấy (không tính từ khoá tìm ảnh "q"), soi cả tên trong link ảnh
+            txt = (json.dumps({x: s.get(x) for x in ("h", "lead", "li", "tag")}, ensure_ascii=False) + " " + st.get("title", "") + " " + " ".join(st.get("xe") or [])).lower()
+            if any(x in txt for x in ("range rover", "land rover", "defender", "discovery")): txt += " land rover range rover"
+            if "maybach" in txt or "g 63" in txt or "gls" in txt: txt += " mercedes"
+            if "land cruiser" in txt or "prado" in txt: txt += " toyota"
+            la = lambda h: h.get("tags", "").lower() + " " + h.get("pageURL", "").lower().replace("-", " ")
+            cand = [h for h in cand if not any(re.search(r"\b" + b.strip() + r"\b", la(h)) and b not in txt for b in BRANDS)]
             ws = [w for w in " ".join(qs[:3]).lower().split() if len(w) > 2]
             den = "đen" in s.get("anh", "").lower()
             for muc in (2, 1, 0):

@@ -191,6 +191,14 @@ TEN_XE = ["lexus", "mercedes", "maybach", "bmw", "audi", "porsche", "range rover
 VAT_XE = ["ghế", "nội thất", "khoang", "vô lăng", "cửa", "garage", "gara", "màu xe", "tài xế", "biển số", "xe gia đình"]
 
 
+def so_la(st):
+    """Bài không dựa vào tin: mọi con số từ 10 trở lên phải nằm trong dữ kiện đã kiểm."""
+    chu = re.sub(r"<[^>]+>", "", " ".join([st.get("title", ""), st.get("caption", "")] + [" ".join(str(x.get(k, "")) for k in ("h", "lead", "li", "big", "bigl", "v")) for x in st["slides"]]))
+    dk = set(re.findall(r"\d+(?:[.,]\d+)*", HUONG.get("bds", {}).get("su_that", "")))
+    la = [x for x in re.findall(r"\d+(?:[.,]\d+)*", chu) if x not in dk and x not in ("2026", "2027", "2028", "2030") and not (x.isdigit() and int(x) < 10)]
+    return ["số chưa kiểm: " + ", ".join(la)] if la else []
+
+
 def cap_chua_lam(titles, n):
     """n cặp xe chưa từng so với nhau; hết cặp mới thì quay lại từ cặp lâu nhất."""
     t = [x.lower() for x in titles]
@@ -468,7 +476,7 @@ VÍ DỤ ĐÚNG MẪU (chỉ học cấu trúc và giọng văn, KHÔNG chép n�
         for lan in range(2):
             st = gemini(pr)
             if isinstance(st, dict) and "bai" in st:
-                if ch == "bds" or lan:
+                if lan:
                     return st  # nhiều bài: kiểm từng bài ở main
                 loi = [f"bài {k}: " + "; ".join(kiem(hop_le(dict(b), ch) or {})) for k, b in enumerate(st.get("bai") or [], 1) if isinstance(b, dict) and kiem(hop_le(dict(b), ch) or {})]
                 if not loi:
@@ -642,9 +650,12 @@ Trả về JSON {{"bai":[object bài 1, ...]}}, "sources": []."""
                 if not any(x["channel"] == "oto" for x in stories):
                     ghichu.append("Ô tô: chưa có bài đạt luật góc nhìn")
                 continue
-            if not cands:
+            if not cands and ch != "bds":
                 ghichu.append(f"{kho.KENH[ch]}: không có tin mới"); continue
-            for it in chon(ch, n, topics, kw, cands, titles.get(ch, [])):
+            chon_ = chon(ch, n, topics, kw, cands, titles.get(ch, [])) if cands else []
+            if ch == "bds" and not chon_ and not kw:  # Gemini không ưng tin nào: lấy tin gắn Hạ Long/đường sắt nếu có
+                chon_ = [i for i in bot_lai(cands, titles.get(ch, []), kw) if any(w in unicodedata.normalize("NFC", i["t"]).lower() for w in GAN)][:n]
+            for it in chon_:
                 body = bai_viet(it["u"]) or it["m"]
                 lab = f"{TEN.get(it['src'].split('.')[0], it['src'].split('.')[0].capitalize())} {it['d']:%d/%m/%Y}"
                 pr = f"""BÀI NGUỒN ({lab}): {it['t']}
@@ -663,6 +674,20 @@ Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản ch
                             s.pop("big", None); s.pop("bigl", None)
                     st["sources"] = [[lab, it["u"]]]
                     stories.append(st)
+            con = n - len([x for x in stories if x["channel"] == ch]) if ch == "bds" and not kw else 0
+            if con > 0:  # 02/01: thiếu tin hợp -> bài góc nhìn theo dạng nhiều view, chỉ dùng dữ kiện đã kiểm trong huong.json
+                r = viet(ch, mau, f"""Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin mới, theo dạng nhiều view nhất của kênh (đường sắt Hà Nội – Quảng Ninh, Hạ Long Xanh, chọn biệt thự Hạ Long). CHỈ được nêu con số có trong mục DỮ KIỆN ĐÃ KIỂM. Chủ đề anh chọn: {", ".join(topics) or "tuỳ chọn"}.
+Không trùng ý các bài đã làm: {"; ".join(titles.get(ch, [])[-30:])}
+Trả về JSON {{"bai":[object bài 1, ...]}}, "sources": [].""")
+                for st in (r.get("bai") if isinstance(r, dict) and "bai" in r else [r])[:con]:
+                    st = hop_le(st, ch)
+                    if st and (loi_bds(st) or so_la(st)):
+                        ghichu.append("BĐS: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_bds(st) + so_la(st))[:80] + ")"); continue
+                    if st and not trung_y(st, titles.get(ch, [])):
+                        st["sources"] = []
+                        stories.append(st)
+                if not any(x["channel"] == ch for x in stories):
+                    ghichu.append("BĐS: chưa có bài đạt")
         except SystemExit as e:
             ghichu.append(f"{kho.KENH.get(ch, ch)}: {e}")
         except Exception as e:
