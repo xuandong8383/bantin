@@ -1,212 +1,208 @@
 {
  "bds": {
-  "id": "lai-suat-thap-tien-lon-nam-o-dau",
+  "id": "duong-sat-23-phut-ha-long",
   "channel": "bds",
-  "angle": "Dòng tiền & lãi suất",
-  "title": "Lãi suất thấp kéo dài: người có 20 tỷ nên giữ tài sản ra sao?",
-  "cta": "Với anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
-  "caption": "Lãi suất thấp kéo dài, tiền lớn nên nằm ở biệt thự hay ngân hàng? 🌊\nLướt xem 3 nguyên tắc người giữ tài sản lâu năm hay dùng (theo báo 12/12).\nVới anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
+  "angle": "Hạ tầng & quy hoạch",
+  "title": "Hà Nội về Hạ Long 23 phút: tài sản nào thật sự hưởng lợi?",
+  "cta": "Với anh chị, gần ga là lợi thế hay là nỗi lo ồn ào?",
+  "caption": "Hà Nội về Hạ Long 23 phút bằng tàu cao tốc: đất nào hưởng lợi? 🚄\nLướt xem 3 điều nên kiểm tra trước khi chọn căn (theo báo 25/12).\nVới anh chị, gần ga là lợi thế hay là nỗi lo ồn ào?",
   "hashtags": [
+   "#halong",
+   "#duongsatcaotoc",
    "#batdongsan",
    "#bietthu",
-   "#laisuat",
-   "#halong",
    "#nhadautu"
   ],
   "sources": [],
   "slides": [
    {
     "style": "cover",
-    "tag": "Dòng tiền & lãi suất",
-    "h": "Lãi suất thấp: <em>tiền lớn</em> nên nằm ở đâu?",
-    "lead": "Câu hỏi của người đang cầm 10–50 tỷ.",
-    "v": "Lãi suất thấp kéo dài, người đang cầm vài chục tỷ nên để tiền ở đâu? Lướt tiếp nhé.",
-    "anh": "Biệt thự ven biển lúc hoàng hôn, ánh sáng tự nhiên",
-    "q": "luxury villa sea sunset"
+    "tag": "Hạ tầng & quy hoạch",
+    "h": "Hà Nội về Hạ Long <em>23 phút</em>: đất nào hưởng lợi?",
+    "lead": "Không phải cứ gần ga là tốt như nhau.",
+    "v": "Hà Nội về Hạ Long chỉ còn 23 phút. Vậy đất nào thật sự hưởng lợi? Lướt tiếp nhé.",
+    "anh": "Tàu cao tốc chạy ngoài trời, ảnh chụp thật rõ nét",
+    "q": "high speed train"
    },
    {
     "tag": "Cơ hội",
-    "h": "Tiền gửi <em>mất sức</em> khi lãi suất đi ngang",
-    "lead": "Khi lãi tiết kiệm chỉ vừa bù lạm phát, tài sản thật có quỹ đất giới hạn bắt đầu được dòng tiền lớn chú ý trở lại.",
-    "hook": "Nhưng chọn gì?",
-    "v": "Khi lãi tiết kiệm chỉ vừa bù lạm phát, dòng tiền lớn thường tìm về tài sản thật có quỹ đất giới hạn.",
+    "h": "Hạ Long thành <em>nơi ở cuối tuần</em>, không chỉ là chỗ du lịch",
+    "lead": "Khi đi về trong buổi sáng, chủ nhà dùng căn biệt thự nhiều hơn vài dịp lễ, và nhu cầu thuê cũng trải đều hơn.",
+    "hook": "Nhưng có điều kiện",
+    "v": "Khi đi về gọn trong buổi sáng, căn biệt thự được dùng nhiều hơn vài dịp lễ trong năm.",
+    "anh": "Vịnh Hạ Long nhìn từ trên cao, trời đẹp",
+    "q": "Halong Bay Vietnam"
+   },
+   {
+    "tag": "Rủi ro",
+    "h": "Tuyến chưa chạy thì giá trị <em>vẫn là kỳ vọng</em>",
+    "lead": "Mặt bằng, tiến độ và vị trí ga đều có thể đổi, nên người mua cần đủ sức giữ tài sản ngay cả khi tàu về muộn.",
+    "hook": "Vậy chọn căn nào?",
+    "v": "Tuyến chưa chạy thì giá trị vẫn là kỳ vọng. Anh chị nên đủ sức giữ tài sản kể cả khi tàu về muộn.",
+    "anh": "Công trường cầu đường sắt trên cao, ảnh thật",
+    "q": "railway bridge construction"
+   },
+   {
+    "tag": "Nguyên tắc",
+    "h": "Chọn căn <em>gần ga vừa đủ</em>, không sát đường ray",
+    "lead": "Cách ga vài phút xe là đủ tiện. Sát quá dễ vướng tiếng ồn và dòng xe, còn khách thuê lâu dài lại cần sự yên tĩnh.",
+    "hook": "Điều cuối cùng",
+    "v": "Cách ga vài phút xe là đủ tiện. Sát quá thì vướng tiếng ồn.",
     "anh": "Khu biệt thự thấp tầng nhìn từ trên cao",
     "q": "villa neighborhood aerial"
    },
    {
-    "tag": "Rủi ro",
-    "h": "Đòn bẩy cao là <em>con dao hai lưỡi</em>",
-    "lead": "Vay quá nửa giá trị tài sản khi lãi đang thấp dễ khiến dòng tiền chịu áp lực nếu chu kỳ lãi suất đảo chiều.",
-    "hook": "Vậy giữ thế nào?",
-    "v": "Vay quá nửa giá trị tài sản lúc lãi thấp dễ thành áp lực khi lãi suất đảo chiều.",
-    "anh": "Phòng khách biệt thự sang trọng, ánh sáng tự nhiên",
-    "q": "luxury living room natural light"
-   },
-   {
-    "tag": "Nguyên tắc",
-    "h": "Ưu tiên <em>pháp lý rõ</em> và hạ tầng đã chạy",
-    "lead": "Người giữ tài sản lâu năm thường chọn thấp tầng đã có sổ, hạ tầng hiện hữu, thay vì đặt cược vào lời hứa.",
-    "hook": "Điều cuối quan trọng nhất",
-    "v": "Người giữ tài sản lâu năm thường chọn thấp tầng pháp lý rõ, hạ tầng đã chạy, không đặt cược vào lời hứa.",
-    "anh": "Cao tốc ven biển dẫn vào đô thị mới",
-    "q": "coastal highway bridge aerial"
-   },
-   {
     "tag": "Góc nhìn",
-    "h": "Tài sản tốt là thứ <em>ngủ ngon</em> khi nắm giữ",
-    "lead": "Với anh chị, biệt thự biển là nơi nghỉ hay là nơi giữ tài sản?",
-    "v": "Tài sản tốt là thứ khiến mình ngủ ngon khi nắm giữ. Anh chị nghĩ sao?",
-    "anh": "Biệt thự có hồ bơi nhìn ra biển",
-    "q": "modern villa pool ocean"
+    "h": "Đường tàu rút ngắn quãng đường, <em>vị trí giữ giá trị</em>",
+    "lead": "Với anh chị, gần ga là lợi thế hay là nỗi lo ồn ào?",
+    "v": "Đường tàu rút ngắn quãng đường, còn vị trí mới giữ giá trị. Anh chị nghĩ sao?",
+    "anh": "Biệt thự ven biển lúc hoàng hôn",
+    "q": "luxury villa sea sunset"
    }
   ]
  },
  "phongthuy": {
-  "id": "biet-thu-rong-van-thieu-sinh-khi",
+  "id": "lien-ke-can-bien-huong-gio-anh-sang",
   "channel": "phongthuy",
-  "angle": "Gia đạo & không gian sinh hoạt",
-  "title": "Biệt thự rộng mà vẫn lạnh: 4 điểm khiến nhà thiếu sinh khí",
-  "cta": "Ngôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
-  "caption": "Phong thuỷ biệt thự: nhà càng rộng, vì sao càng dễ thấy lạnh? 🌿\nLướt xem 4 điểm nhiều gia chủ chỉ nhận ra sau khi dọn vào ở.\nNgôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
+  "angle": "Chọn thế đất & chọn căn",
+  "title": "Chọn căn liền kề: 4 tiêu chí đón sáng và tụ khí",
+  "cta": "Khi chọn liền kề, anh chị ưu tiên mặt thoáng hướng sáng hay khoảng lùi sân vườn?",
+  "caption": "Phong thuỷ nhà liền kề: chọn căn thế nào để không gian luôn sáng thoáng? 🌿\nLướt xem 4 yếu tố từ kiến trúc thực tế giúp căn nhà tích tụ vượng khí.\nKhi chọn liền kề, anh chị ưu tiên mặt thoáng hướng sáng hay khoảng lùi sân vườn?",
   "hashtags": [
    "#phongthuy",
-   "#phongthuybietthu",
    "#kientruc",
-   "#nhavuon",
+   "#nhapho",
+   "#doanhnhan",
    "#bietthu"
   ],
   "sources": [],
   "slides": [
    {
     "style": "cover",
-    "tag": "Gia đạo & không gian sinh hoạt",
-    "h": "Biệt thự <em>càng rộng</em>, vì sao càng dễ thiếu sinh khí?",
-    "lead": "Điều nhiều gia chủ chỉ thấy sau khi dọn vào.",
-    "v": "Biệt thự càng rộng, vì sao nhiều nhà lại thấy lạnh và thiếu sinh khí? Lướt tiếp nhé.",
-    "anh": "Phòng khách biệt thự rộng, trần cao, nắng chiều chiếu vào",
-    "q": "luxury villa living room sunlight"
+    "tag": "Chọn thế đất & chọn căn",
+    "h": "Mua nhà liền kề: <em>chọn căn thế nào</em> để vượng khí?",
+    "lead": "Những yếu tố thực tế quyết định chất lượng sống lâu dài.",
+    "v": "Chọn nhà liền kề thế nào để không gian luôn sáng thoáng và tụ khí? Cùng xem nhé.",
+    "anh": "Dãy nhà liền kề cao cấp hiện đại với khoảng sân trước rợp bóng cây",
+    "q": "luxury townhouse exterior daylight"
    },
    {
-    "tag": "Trục sinh hoạt",
-    "h": "Phòng khách cần <em>một điểm tụ</em> người",
-    "lead": "Không gian quá trải rộng khiến các thành viên ngồi xa nhau. Một bàn trà, một lò sưởi hay khoảng nhìn ra vườn giữ người ở lại, nên khí trong nhà cũng ấm hơn.",
-    "hook": "Còn ánh sáng?",
-    "v": "Phòng khách cần một điểm tụ để mọi người ngồi gần nhau, nhà sẽ ấm hơn.",
-    "anh": "Góc sofa quây quần nhìn ra vườn",
-    "q": "villa living room garden view"
+    "tag": "Mặt thoáng",
+    "h": "Ưu tiên căn có <em>khoảng mở phía sau</em>",
+    "lead": "Nhà ống hay liền kề sợ nhất là tù khí. Khoảng lùi sau nhà dù nhỏ cũng tạo đường thông gió đối lưu, giúp nhà không bị bí bách và ẩm mốc.",
+    "hook": "Khoảng đệm phía trước?",
+    "v": "Khoảng mở phía sau tạo đối lưu gió, giúp toàn bộ căn liền kề luôn khô thoáng.",
+    "anh": "Khoảng sân sau ngập ánh sáng tự nhiên của căn liền kề",
+    "q": "townhouse backyard sunlight"
    },
    {
-    "tag": "Ánh sáng",
-    "h": "Nắng tự nhiên là <em>sinh khí</em> rẻ nhất",
-    "lead": "Phòng ít nắng dễ ẩm và bí. Giếng trời hay cửa kính lớn hướng vườn giúp nhà khô ráo, người ở thấy dễ chịu, đúng điều người xưa gọi là nhà có dương khí.",
-    "hook": "Gió thì sao?",
-    "v": "Nắng tự nhiên giúp nhà khô ráo, đó là điều người xưa gọi là dương khí.",
-    "anh": "Giếng trời đổ ánh sáng xuống cầu thang",
-    "q": "modern staircase skylight"
+    "tag": "Khoảng đệm",
+    "h": "Vỉa hè và sân trước <em>đủ độ sâu tĩnh</em>",
+    "lead": "Dân gian coi minh đường sáng là giữ lộc. Thực tế khoảng lùi sân trước cản bớt khói bụi, giảm tiếng ồn xe cộ, giữ sự riêng tư cho phòng khách.",
+    "hook": "Hướng đón sáng?",
+    "v": "Khoảng sân đệm phía trước giúp giảm ồn và bụi, giữ trọn sự yên tĩnh cho ngôi nhà.",
+    "anh": "Khoảng sân trước căn liền kề có cây xanh và bãi cỏ nhỏ",
+    "q": "townhouse front courtyard garden"
    },
    {
-    "tag": "Dòng khí",
-    "h": "Cửa chính <em>thẳng cửa sau</em> làm khí đi thẳng",
-    "lead": "Quan niệm dân gian cho là tán khí. Thực tế, gió lùa xuyên nhà làm nhiệt độ thất thường; một vách lửng hay chậu cây lớn giúp gió chậm lại.",
-    "hook": "Phòng nào hay bị bỏ quên?",
-    "v": "Cửa chính thẳng cửa sau làm gió lùa xuyên nhà, một vách lửng sẽ làm gió chậm lại.",
-    "anh": "Sảnh vào biệt thự có vách trang trí và cây xanh",
-    "q": "villa entrance hall plants"
+    "tag": "Đón sáng",
+    "h": "Tránh các căn <em>bị khối đối diện chắn</em>",
+    "lead": "Khoảng cách giữa hai dãy nhà quá hẹp sẽ cản trở ánh nắng tự nhiên. Nhà thiếu dương khí dễ u tối, ảnh hưởng trực tiếp đến tinh thần người ở.",
+    "hook": "Trục đường trước nhà?",
+    "v": "Khoảng cách rộng rãi giữa các dãy nhà giúp ánh nắng tự nhiên vào sâu từng căn phòng.",
+    "anh": "Tầm nhìn từ ban công căn liền kề nhìn ra khoảng trời thoáng đãng",
+    "q": "modern townhouse balcony view"
    },
    {
-    "tag": "Phòng ít dùng",
-    "h": "Phòng bỏ trống lâu ngày <em>kéo nhà lạnh</em> đi",
-    "lead": "Phòng đóng kín dễ ẩm mốc và tối. Thỉnh thoảng mở cửa, bật đèn, đặt cây, hoặc đổi công năng thành phòng đọc để cả nhà cùng dùng.",
-    "hook": "Điều cuối cùng",
-    "v": "Phòng bỏ trống lâu ngày dễ ẩm và tối, nên mở cửa và cho nó một công năng.",
-    "anh": "Phòng đọc sách sáng sủa trong biệt thự",
-    "q": "home library natural light"
+    "tag": "Trục giao thông",
+    "h": "Tránh dòng xe <em>đâm thẳng cửa chính</em>",
+    "lead": "Quan niệm xưa xem đây là trực xung. Góc nhìn an toàn cho thấy ánh đèn xe ban đêm và nguy cơ va chạm khiến tâm lý gia chủ luôn bất an.",
+    "hook": "Lời kết gửi bạn",
+    "v": "Tránh đường đâm thẳng giúp không gian sống tránh khỏi tiếng ồn và sự bất an vô hình.",
+    "anh": "Lối vào nhà liền kề bình yên với hàng rào cây xanh",
+    "q": "peaceful townhouse entrance green"
    },
    {
     "tag": "Góc nhìn",
-    "h": "Nhà có khí là nhà <em>có người muốn ở lại</em>",
-    "lead": "Ngôi nhà của anh chị, góc nào khiến cả nhà muốn ngồi lại lâu nhất?",
-    "v": "Nhà có sinh khí là nhà có người muốn ở lại. Anh chị chia sẻ góc nhà mình thích nhất nhé.",
-    "anh": "Sân vườn biệt thự có hồ nước lúc hoàng hôn",
-    "q": "villa garden pond sunset"
+    "h": "Căn nhà tụ khí là nơi <em>luôn thoáng đãng và an tâm</em>",
+    "lead": "Khi chọn liền kề, anh chị ưu tiên mặt thoáng hướng sáng hay khoảng lùi sân vườn?",
+    "v": "Một căn nhà vượng khí trước hết phải là nơi ở thoáng sáng và mang lại cảm giác an tâm.",
+    "anh": "Phòng khách liền kề ấm cúng tràn ngập ánh nắng chiều",
+    "q": "cozy townhouse living room sunset"
    }
   ]
  },
  "oto": {
-  "id": "ghe-lai-hay-ghe-sau",
+  "id": "lx600-hay-range-rover",
   "channel": "oto",
   "xe": [
-   "mercedes s class",
-   "lexus lx"
+   "lexus lx600",
+   "range rover"
   ],
-  "angle": "Tâm lý & vị thế người giàu",
-  "title": "Người có tiền thật thường ngồi ghế lái hay ghế sau?",
-  "cta": "Anh chị mua xe để mình lái, hay để mình ngồi sau?",
-  "caption": "Maybach, S-Class: người có tiền thật thường ngồi ghế nào? 🖤\nLướt xem 3 điều chỉ người ngồi sau lâu mới để ý.\nAnh chị mua xe để mình lái, hay để mình ngồi sau?",
+  "angle": "So sánh tầm tiền & gu",
+  "title": "Lexus LX 600 hay Range Rover: gu của chủ doanh nghiệp",
+  "cta": "LX 600 hay Range Rover, anh chị chọn chiếc nào cho mình?",
+  "caption": "Lexus LX 600 hay Range Rover: gu của chủ doanh nghiệp lớn 🖤\nLướt xem 3 điểm khác nhau chỉ người đi lâu mới thấy.\nLX 600 hay Range Rover, anh chị chọn chiếc nào cho mình?",
   "hashtags": [
    "#xesang",
-   "#maybach",
-   "#hangghesau",
+   "#lexuslx600",
+   "#rangerover",
    "#doanhnhan"
   ],
-  "sources": [
-   [
-    "CafeF 10/12/2026",
-    "https://cafef.vn/..."
-   ]
-  ],
+  "sources": [],
   "slides": [
    {
     "style": "cover",
-    "h": "Người giàu thật thường <em>ngồi ghế nào</em>?",
-    "lead": "Chiếc xe đắt nhất không để khoe từ ghế lái.",
-    "v": "Người có tiền thật thường ngồi ghế nào trên xe của mình? Câu trả lời ít ai nói ra.",
-    "anh": "Hàng ghế sau xe sang bọc da, cửa sau mở, ảnh chụp thật rõ nét",
-    "q": "luxury car rear seat"
+    "h": "Cùng tầm tiền: <em>LX 600</em> hay <em>Range Rover</em>?",
+    "lead": "Mỗi chiếc xe là một tuyên ngôn không lời về gu.",
+    "v": "Cùng tầm tiền một căn biệt thự, chọn Lexus LX600 hay Range Rover thể hiện rõ gu của chủ nhân.",
+    "anh": "Hai chiếc xe sang đỗ trước sảnh biệt thự lớn, ảnh chụp thật rõ nét",
+    "q": "luxury suv driveway",
+    "tag": "Tầm tiền & gu"
    },
    {
-    "tag": "Hàng ghế sau",
-    "h": "Tiền thật nằm ở <em>hàng ghế sau</em>",
-    "lead": "Massage, sưởi, làm mát: thứ chủ xe dùng mỗi ngày, người ngoài không thấy.",
-    "hook": "Vì sao họ chọn vậy?",
-    "v": "Ghế sau có massage, sưởi, làm mát. Đó là thứ chủ xe dùng mỗi ngày mà người ngoài không nhìn thấy.",
-    "anh": "Cận cảnh ghế sau da có bệ tỳ tay và màn hình",
-    "q": "car rear seat leather"
-   },
-   {
-    "tag": "Hai trường phái",
-    "h": "Người <em>thích lái</em> và người <em>thích ngồi sau</em>",
+    "tag": "Trường phái",
+    "h": "Hai hướng đi của <em>người có gu</em>",
     "li": [
      [
-      "Thích lái:",
-      "thích cảm giác, thích tự quyết"
+      "Lexus LX600:",
+      "bền bỉ, điềm tĩnh, ít hỏng vặt"
      ],
      [
-      "Ngồi sau:",
-      "thích yên tĩnh, tranh thủ làm việc"
+      "Range Rover:",
+      "bề thế, nghệ thuật, cá tính riêng"
      ]
     ],
-    "hook": "Còn chuyện kín tiếng?",
-    "v": "Có người mua xe để cầm lái. Có người mua xe để được yên tĩnh ở hàng ghế sau.",
-    "anh": "Tài xế mở cửa sau xe sedan đen trước sảnh khách sạn",
-    "q": "chauffeur car door"
+    "hook": "Khác biệt ở đâu?",
+    "v": "Một bên chọn sự bền bỉ, điềm tĩnh tuyệt đối. Một bên chuộng sự bề thế và chất nghệ thuật Anh Quốc.",
+    "anh": "Cận cảnh đầu xe suv sang trọng dưới ánh đèn vàng",
+    "q": "luxury suv front grill"
    },
    {
-    "tag": "Kín tiếng",
-    "h": "Xe càng đắt, <em>càng ít muốn bị nhìn</em>",
-    "lead": "Kính tối, màu đen, không dán decal: sang nằm ở chỗ không cần ai biết.",
-    "hook": "Vậy sang là gì?",
-    "v": "Xe càng đắt, chủ xe càng ít muốn bị nhìn. Sang nằm ở chỗ không cần ai biết.",
-    "anh": "Sedan đen kính tối đỗ trong garage biệt thự",
-    "q": "black luxury sedan garage"
+    "tag": "Trải nghiệm",
+    "h": "Cảm giác cầm lái hay <em>ngồi hàng ghế sau</em>?",
+    "lead": "Xe không chỉ để di chuyển mà còn là không gian tái tạo năng lượng.",
+    "hook": "Độ bền thực tế?",
+    "v": "Người thực tế thường quan tâm xem ai đem lại giấc ngủ êm ái hơn ở hàng ghế sau sau ngày dài.",
+    "anh": "Hàng ghế sau xe suv sang bọc da cao cấp",
+    "q": "luxury suv rear seat interior"
+   },
+   {
+    "tag": "Độ bền",
+    "h": "Sự đầu tư cho <em>giá trị dài lâu</em>",
+    "lead": "Xe sang thực thụ không cần chứng minh độ bền qua những con số.",
+    "hook": "Chọn xe thế nào?",
+    "v": "Xe sang phục vụ chủ nhân qua hàng chục năm, giữ sự ổn định thay vì đổi thay liên tục.",
+    "anh": "Vô lăng xe sang bọc da gỗ tinh xảo, ánh sáng tự nhiên",
+    "q": "luxury car steering wheel leather"
    },
    {
     "tag": "Góc nhìn",
-    "h": "Sang là <em>thoải mái</em>, không phải được nhìn",
-    "lead": "Anh chị mua xe để mình lái, hay để mình ngồi sau?",
-    "v": "Sang là thoải mái, không phải được nhìn. Anh chị mua xe để mình lái, hay để mình ngồi sau?",
-    "anh": "Doanh nhân ngồi ghế sau đọc tài liệu, ánh sáng tự nhiên",
-    "q": "businessman back seat car"
+    "h": "Xe là <em>tấm gương phản chiếu</em> gu sống",
+    "lead": "LX 600 hay Range Rover, anh chị chọn chiếc nào cho mình?",
+    "v": "Xe phản chiếu cách chủ nhân nhìn cuộc sống. LX 600 hay Range Rover, anh chị chọn chiếc nào?",
+    "anh": "Doanh nhân bước xuống từ xe sang trước biệt thự",
+    "q": "businessman stepping out of luxury suv"
    }
   ]
  }
