@@ -6,7 +6,7 @@ import html, json, os, re, sys, time, unicodedata, urllib.request, urllib.error,
 from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import kho
+import kho, baimau
 
 VN = timezone(timedelta(hours=7))
 NOW = datetime.now(VN)
@@ -170,13 +170,15 @@ def huong(ch):
     if not h.get("thang"):
         return ""
     ds = lambda k: "\n".join("- " + x for x in h.get(k, []))
+    mua = [m["y"] for m in h.get("mua", []) if f"{NOW:%Y-%m-%d}" <= m.get("den", "")]
+    vu = ("Đang vào mùa, mỗi lượt nên có 1 bài gắn vào:\n" + "\n".join("- " + x for x in mua) + "\n") if mua else ""
     return f"""
 SỐ LIỆU THẬT CỦA KÊNH NÀY (ưu tiên cao hơn sở thích chung, nhưng không được phá luật ở trên):
 Dạng NHIỀU VIEW, làm theo:
 {ds("thang")}
 Dạng ÍT VIEW, tránh:
 {ds("tranh")}
-{h.get("su_that", "")}
+{vu}{h.get("su_that", "")}
 """
 
 
@@ -197,6 +199,14 @@ def so_la(st):
     dk = set(re.findall(r"\d+(?:[.,]\d+)*", HUONG.get("bds", {}).get("su_that", "")))
     la = [x for x in re.findall(r"\d+(?:[.,]\d+)*", chu) if x not in dk and x not in ("2026", "2027", "2028", "2030") and not (x.isdigit() and int(x) < 10)]
     return ["số chưa kiểm: " + ", ".join(la)] if la else []
+
+
+def so_sai_nguon(st, nguon):
+    """Bài viết từ báo: số từ 10 trở lên trên thẻ/caption phải có trong bài báo (bỏ dấu chấm, phẩy khi so)."""
+    chu = re.sub(r"<[^>]+>", "", " ".join([st.get("title", ""), st.get("caption", "")] + [" ".join(str(x.get(k, "")) for k in ("h", "lead", "li")) for x in st["slides"]]))
+    so = lambda t: {re.sub(r"[.,]", "", x) for x in re.findall(r"\d+(?:[.,]\d+)*", t)}
+    la = [x for x in so(chu) - so(nguon) if len(x) > 1 and x not in ("2026", "2027") and not re.search(r"\b0?" + x + r"/\d|/" + x + r"\b", chu)]
+    return ["số không có trong báo: " + ", ".join(la)] if la else []
 
 
 def cap_chua_lam(titles, n):
@@ -607,6 +617,26 @@ def main():
         ch, n = c["id"], max(1, min(3, int(c.get("n", 2))))
         topics, kw = c.get("topics", []), c.get("keyword", "")
         try:
+            da = titles.setdefault(ch, [])
+            if ch == "phongthuy" and ((n > 1 and not kw) or "Bảng tra theo năm sinh" in topics or re.search(r"\b19[6-9]\d\b", kw)):
+                st = baimau.tra_cuu(max(2027, NOW.year), da, kw)  # 02/01: mỗi lượt 1 bài tra theo năm sinh, dựng bằng code
+                if st:
+                    stories.append(st); da.append(st["title"]); n -= 1
+                    if not n:
+                        continue
+            ma = re.search(r"(?i)\b(?:BM|TĐ)\d+-\d+\b", kw)
+            if ch == "bds" and (ma or ("Đoán giá căn HOT" in topics and (topics == ["Đoán giá căn HOT"] or not any(t.startswith("Đoán giá") for t in da[-3:])))):
+                try:  # 02/01: Đoán giá, không quá 1 bài trong 4 bài gần nhất; hỏng thì viết bài thường
+                    st = baimau.doan_gia(bid, da, ma[0] if ma else "")
+                except Exception as e:
+                    st = None; ghichu.append(f"Đoán giá: lỗi {type(e).__name__}")
+                if st:
+                    stories.append(st); da.append(st["title"]); n -= 1
+                elif ma:
+                    ghichu.append(f"Đoán giá: không thấy căn {ma[0]} trong nhóm SIÊU HOT")
+                if not n or ma:
+                    continue
+            topics = [t for t in topics if t not in ("Đoán giá căn HOT", "Bảng tra theo năm sinh")]
             if ch == "phongthuy":
                 pr = f"""Viết {n} bài KHÁC NHAU. Chủ đề anh chọn: {", ".join(topics) or "phong thuỷ biệt thự, liền kề, sân vườn, mặt nước"}. {"Từ khoá: " + kw if kw else ""}
 Hôm nay {NOW:%d/%m/%Y}. Không trùng ý các bài đã làm: {"; ".join(titles.get("phongthuy", [])[-30:])}
@@ -668,6 +698,8 @@ Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản ch
                     ghichu.append("BĐS: bỏ 1 bài trùng ý bài cũ"); st = None
                 if st and ch == "bds" and loi_bds(st):
                     ghichu.append("BĐS: bỏ 1 bài chưa đạt chuẩn (" + "; ".join(loi_bds(st))[:80] + ")"); st = None
+                if st and ch == "bds" and so_sai_nguon(st, it["t"] + " " + it["m"] + " " + body):
+                    ghichu.append("BĐS: bỏ 1 bài (" + so_sai_nguon(st, it["t"] + " " + it["m"] + " " + body)[0][:60] + ")"); st = None
                 if st:
                     nguon = re.sub(r"\s", "", body + it["t"])
                     for s in st["slides"]:  # số lớn phải có nguyên văn trong bài báo, không thì bỏ
@@ -676,7 +708,7 @@ Viết 1 bài từ bài nguồn trên{" theo GÓC NHÌN cố vấn tài sản ch
                             s.pop("big", None); s.pop("bigl", None)
                     st["sources"] = [[lab, it["u"]]]
                     stories.append(st)
-            con = n - len([x for x in stories if x["channel"] == ch]) if ch == "bds" and not kw else 0
+            con = n - len([x for x in stories if x["channel"] == ch and x.get("mau") != "doan-gia"]) if ch == "bds" and not kw else 0
             if con > 0:  # 02/01: thiếu tin hợp -> bài góc nhìn theo dạng nhiều view, chỉ dùng dữ kiện đã kiểm trong huong.json
                 r = viet(ch, mau, f"""Viết {con} bài GÓC NHÌN KHÁC NHAU, không dựa vào tin mới, theo dạng nhiều view nhất của kênh (đường sắt Hà Nội – Quảng Ninh, Hạ Long Xanh, chọn biệt thự Hạ Long). CHỈ được nêu con số có trong mục DỮ KIỆN ĐÃ KIỂM. Chủ đề anh chọn: {", ".join(topics) or "tuỳ chọn"}.
 Không trùng ý các bài đã làm: {"; ".join(titles.get(ch, [])[-30:])}

@@ -181,6 +181,11 @@ CSS = """
 .card .tag,.oto .otag{display:none!important}
 .card.ch-bds h2,.card.ch-bds.cover h2,.card.ch-bds.end h2{margin-top:auto!important}
 .card.ch-phongthuy:has(.pic.photo) h2{margin-top:auto!important}
+.card table.bang{width:100%;border-collapse:collapse;margin:4px 0 0;font-size:14.5px;line-height:1.22}
+.bang th{text-align:left;font-size:13px;font-weight:700;padding:5px 6px 6px 0;border-bottom:1.5px solid rgba(232,193,112,.6);color:#F0C96E}
+.bang td{padding:6px 6px 6px 0;border-bottom:1px solid rgba(232,193,112,.2);color:#F5EBD7;font-weight:500;vertical-align:top}
+.bang td,.bang th{white-space:nowrap}.bang td:first-child{font-weight:700}
+.card:has(.bang) h2{font-size:24px;margin:8px 0 8px}
 
 """
 
@@ -222,6 +227,7 @@ def card(st, s, i, n):
     if s.get("big"): p.append(f'<div class="big">{html.escape(s["big"])}</div>' + (f'<div class="bigl">{html.escape(s.get("bigl",""))}</div>' if s.get("bigl") else ""))
     if s.get("lead"): p.append(f'<p class="lead">{html.escape(s["lead"])}</p>')
     if s.get("li"): p.append("<ul>" + "".join(f'<li><b>{html.escape(k)}</b> {html.escape(t)}</li>' for k, t in s["li"]) + "</ul>")
+    if s.get("bang"): p.append('<table class="bang"><thead><tr>' + "".join(f"<th>{html.escape(x)}</th>" for x in s["bang"]["cot"]) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{html.escape(x)}</td>" for x in r) + "</tr>" for r in s["bang"]["hang"]) + "</tbody></table>")
     p.append('<div style="flex:1"></div>')
     if s.get("hook") and not (i == n - 1 and "theo dõi" in s["hook"].lower()): p.append(f'<p class="hook">{html.escape(s["hook"])}</p>')
     p.append(fol(st, i, n))
