@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798859800090,
+ "state": "xong",
+ "step": "",
+ "at": 1798860185207,
  "files": [
   "anh/2026-12-31/tin-1-bds/slide-01-12c756.jpg",
   "anh/2026-12-31/tin-1-bds/slide-02-d0e938.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-31/tin-1-bds/caption.txt",
   "anh/2026-12-31/tin-1-bds/nguon.txt"
  ],
- "caption": "Chủ đầu tư lớn cơ cấu vốn dài hạn, bài toán tài sản cho người có 10–50 tỷ 🏙️\nLướt xem 3 góc nhìn từ cố vấn tài sản (theo báo 30/12).\nKhi chủ đầu tư lớn cơ cấu vốn, anh chị ưu tiên an toàn hay dư địa tăng trưởng?\n\n#batdongsan #laisuat #bietthu #halong #doanhnhan"
+ "caption": "Chủ đầu tư lớn cơ cấu vốn dài hạn, bài toán tài sản cho người có 10–50 tỷ 🏙️\nLướt xem 3 góc nhìn từ cố vấn tài sản (theo báo 30/12).\nKhi chủ đầu tư lớn cơ cấu vốn, anh chị ưu tiên an toàn hay dư địa tăng trưởng?\n\n#batdongsan #laisuat #bietthu #halong #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7726044905889613844",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
