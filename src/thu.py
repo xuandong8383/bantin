@@ -13,3 +13,4 @@ for g in glob.glob(kho.p("img", "2027-01-02-1347__*")):
     os.remove(g)
 anh.pixabay(d, d["id"])
 kho.wj(f, d)
+# lần 2

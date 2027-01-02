@@ -546,6 +546,8 @@ def hop_le(st, ch):
         st["slides"][0]["tag"] = st["angle"]
         for s in st["slides"]:
             s.pop("spec", None)
+            if "Hạ Long" in s["h"] and not re.search(r"(?i)đường sắt|tàu|ga |biệt thự|phút", re.sub(r"<[^>]+>", "", s["h"])):
+                s["q"] = "Halong Bay Vietnam"  # thẻ nói về Hạ Long thì không lấy ảnh vịnh nước khác
         for s in [s for s in st["slides"] if s.get("big")][1:]:
             s.pop("big", None); s.pop("bigl", None)
         st["slides"][-1].pop("hook", None)

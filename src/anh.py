@@ -115,6 +115,9 @@ def pixabay(data, b, only=None):
             if "land cruiser" in txt or "prado" in txt: txt += " toyota"
             la = lambda h: h.get("tags", "").lower() + " " + h.get("pageURL", "").lower().replace("-", " ")
             cand = [h for h in cand if not any(re.search(r"\b" + b.strip() + r"\b", la(h)) and b not in txt for b in BRANDS)]
+            if not noi:  # ảnh ngoại thất: phải ghi rõ đúng 1 trong các hãng của bài; không có thì mới lấy xe không rõ hãng
+                dung = [h for h in cand if any(re.search(r"\b" + b.strip() + r"\b", la(h)) for b in BRANDS if b in txt)]
+                cand = dung or cand
             ws = [w for w in " ".join(qs[:3]).lower().split() if len(w) > 2]
             den = "đen" in s.get("anh", "").lower()
             for muc in (2, 1, 0):
