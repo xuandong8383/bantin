@@ -262,6 +262,194 @@
      "imgsrc": "https://pixabay.com/photos/woman-reading-armchair-library-1839798/"
     }
    ]
+  },
+  {
+   "id": "xe-sang-kin-tieng-audi",
+   "channel": "oto",
+   "xe": [
+    "audi a6",
+    "audi q5"
+   ],
+   "angle": "Tâm lý & vị thế người giàu",
+   "title": "Xe sang điềm tĩnh: vì sao người kín tiếng chuộng Audi?",
+   "cta": "Anh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
+   "caption": "Audi và chất xe Đức: kín đáo hay cần phải phô trương? 🖤\nLướt xem 3 điều chỉ người thích sự điềm đạm mới hiểu.\nAnh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
+   "hashtags": [
+    "#xesang",
+    "#audi",
+    "#quietluxury",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Thanh Niên 01/01/2027",
+     "https://thanhnien.vn/cam-lai-dan-xe-audi-len-pho-nui-da-lat-chat-duc-khong-can-khoe-me-185261231190050963.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Người có tiền chuộng <em>xe sang kín tiếng</em>?",
+     "lead": "Giá trị thật của chiếc xe nằm ở cảm giác người lái.",
+     "v": "Người có tiền thật sự chuộng sự kín tiếng hay phô trương? Câu trả lời nằm ở cách họ chọn xe.",
+     "anh": "Chiếc xe Audi màu xám sang trọng đỗ trước hiên biệt thự hiện đại, ánh sáng chiều",
+     "q": "luxury car modern house driveway",
+     "tag": "Tâm lý & vị thế",
+     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-1.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-audi-auto-transport-design-2206400/"
+    },
+    {
+     "tag": "Khung gầm",
+     "h": "Đầm chắc trên đèo, <em>không cần khoe mẽ</em>",
+     "lead": "Chạy đường dài qua đèo dốc mới hiểu: ổn định và êm ái quý hơn tiếng pô gầm.",
+     "hook": "Người ngoài thấy gì?",
+     "v": "Cầm lái đường dài qua những khúc cua đèo dốc, sự đầm chắc và ổn định của khung gầm quý hơn mọi tiếng pô gầm rú.",
+     "anh": "Xe Audi SUV vận hành trên cung đường đèo quanh co nhiều cây xanh",
+     "q": "luxury suv mountain road",
+     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-2.jpg",
+     "credit": "rolfvandewal / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+    },
+    {
+     "tag": "Thẩm mỹ",
+     "h": "Thiết kế tối giản, <em>không gây chú ý</em>",
+     "li": [
+      [
+       "Người thích phô:",
+       "đường nét nổi bật, muốn thu hút đám đông"
+      ],
+      [
+       "Người kín đáo:",
+       "phom dáng tinh gọn, điềm đạm và ít bị soi"
+      ]
+     ],
+     "hook": "Cảm giác sau vô-lăng?",
+     "v": "Có người thích xe phải nổi bật giữa đám đông. Nhưng người kín đáo lại chọn phom dáng tinh giản để ít bị soi xét.",
+     "anh": "Cận cảnh đầu xe sedan hạng sang màu đen với lưới tản nhiệt tinh tế",
+     "q": "black luxury car front grill",
+     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-3.jpg",
+     "credit": "Toby_Parsons / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-e-class-mercedes-car-3066396/"
+    },
+    {
+     "tag": "Trải nghiệm",
+     "h": "Tốc độ cao nhưng <em>khoang lái tĩnh lặng</em>",
+     "lead": "Đi hơn trăm cây số một giờ, xe vẫn êm ru, vô-lăng đầm lì và cách âm tuyệt đối.",
+     "hook": "Vậy sang là gì?",
+     "v": "Chạy hơn một trăm cây số mỗi giờ nhưng khoang lái vẫn tĩnh lặng. Sự cách ly với ồn ào bên ngoài mới là thứ đáng giá.",
+     "anh": "Nội thất khoang lái xe sang bọc da cao cấp, vô-lăng và taplo tối giản",
+     "q": "luxury car interior dashboard",
+     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-4.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-transportation-auto-2220057/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Đẳng cấp là <em>sự thư thái</em> của chính mình",
+     "lead": "Anh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
+     "v": "Chiếc xe sang thực thụ là để phục vụ sự thư thái của người ngồi trong, không phải để làm vừa mắt người đi đường. Anh chị chọn xe cho ai ngắm?",
+     "anh": "Doanh nhân đứng cạnh xe sedan sang trọng trước sảnh khách sạn 5 sao",
+     "q": "businessman with luxury car",
+     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-5.jpg",
+     "credit": "VariousPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-vehicle-auto-automobile-1879636/"
+    }
+   ]
+  },
+  {
+   "id": "bmw-mui-tran-va-thu-choi",
+   "channel": "oto",
+   "xe": [
+    "bmw 4 series",
+    "bmw convertible"
+   ],
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Xe mui trần lướt lỗ bạc tỷ: Thú chơi hay sự lãng phí?",
+   "cta": "Anh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
+   "caption": "Xe sang mui trần: chi tiền tỷ cho cảm xúc hay bài toán giữ giá? 🏎️\nLướt xem 3 điều người chơi xe mui trần trải nghiệm thực tế.\nAnh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
+   "hashtags": [
+    "#xesang",
+    "#bmw",
+    "#xemuitran",
+    "#doanhnhan"
+   ],
+   "sources": [
+    [
+     "Dân trí 30/12/2026",
+     "https://dantri.com.vn/o-to-xe-may/bmw-mui-tran-chay-2600km-mat-gia-hon-800-trieu-dong-sau-mot-nam-20261230013340721.htm"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "h": "Xe mui trần: <em>lỗ tiền tỷ</em> hay mua cảm xúc?",
+     "lead": "Chiếc xe thứ ba trong garage chưa bao giờ để giữ giá.",
+     "v": "Xe mui trần đi một năm lỗ tiền tỷ. Với người ngoài là lãng phí, nhưng với chủ xe thì sao?",
+     "anh": "Chiếc BMW mui trần thể thao màu xanh đỗ trước sảnh khách sạn sang trọng, ảnh chụp thực tế rõ nét",
+     "q": "bmw convertible luxury hotel car",
+     "tag": "Chi phí thật",
+     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-1.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220020/"
+    },
+    {
+     "tag": "Khấu hao",
+     "h": "Chạy vài ngàn cây, <em>mất toi bạc tỷ</em>",
+     "lead": "Người ngoài nhìn vào thấy lỗ, người trong cuộc hiểu đây là chi phí trải nghiệm.",
+     "hook": "Nhưng tại sao vẫn mua?",
+     "v": "Lăn bánh vài ngàn cây số rồi bán lại mất bạc tỷ. Người kinh doanh xe thấy khó bán, nhưng người mua ngay từ đầu đã không tính chuyện lời lỗ.",
+     "anh": "Khoang lái BMW thể thao bọc da sang trọng với cụm màn hình cong hiện đại",
+     "q": "bmw car interior leather",
+     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-2.jpg",
+     "credit": "rojurnalist / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/porsche-the-panamera-4s-car-tsar-2222287/"
+    },
+    {
+     "tag": "Xe chơi",
+     "h": "Chiếc xe <em>phục vụ cảm xúc</em>, không sinh lời",
+     "li": [
+      [
+       "Xe làm việc:",
+       "cần giữ giá, êm ái, kín tiếng đi gặp đối tác"
+      ],
+      [
+       "Xe đồ chơi:",
+       "cần phấn khích, mở mui đón gió cuối tuần"
+      ]
+     ],
+     "hook": "Vậy đánh đổi điều gì?",
+     "v": "Xe đi làm cần giữ giá và êm ái. Còn chiếc mui trần mua về chỉ để phục vụ vài khoảnh khắc tự do của chính mình.",
+     "anh": "Doanh nhân lái chiếc xe mui trần chạy trên cung đường biển hoàng hôn",
+     "q": "convertible coastal road car drive",
+     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+    },
+    {
+     "tag": "Thực tế",
+     "h": "Khí hậu nhiệt đới <em>thử thách độ kiên nhẫn</em>",
+     "lead": "Một năm mở mui được mấy lần giữa khói bụi, nắng gắt và những cơn mưa bất chợt?",
+     "hook": "Có đáng để sở hữu?",
+     "v": "Nắng nóng, khói bụi khiến số lần hạ mui chỉ đếm trên đầu ngón tay. Chiếc xe này kén chủ cũng vì người mua phải đủ rảnh và đủ kiên nhẫn.",
+     "anh": "Chiếc xe mui trần thể thao đỗ bên ngoài quán cà phê sang trọng phong cách châu Âu",
+     "q": "luxury convertible car city street",
+     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-4.jpg",
+     "credit": "olivermonschau / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-mercedes-benz-black-851738/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Chơi xe là <em>mua trải nghiệm</em>, không mua giữ giá",
+     "lead": "Anh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
+     "v": "Đã là xe chơi thì không bàn chuyện giữ giá. Anh chị sẵn sàng chi tiền cho cảm xúc riêng hay ưu tiên phương án an toàn?",
+     "anh": "Garage biệt thự hiện đại đỗ một chiếc SUV đen cỡ lớn và một chiếc mui trần",
+     "q": "luxury garage villa sports car",
+     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-5.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015636/"
+    }
+   ]
   }
  ]
 }
