@@ -1,11 +1,13 @@
 {
- "ghi_chu": "Hướng rút từ số liệu thật của từng nick. Rà soát 02/01/2027. Muốn đổi hướng chỉ cần sửa file này.",
+ "ghi_chu": "Hướng rút từ số liệu thật của từng nick và 9 kênh cùng ngách. Rà soát 02/01/2027. Muốn đổi hướng chỉ cần sửa file này. 'mua' tự hết hạn theo ngày 'den'.",
  "bds": {
   "thang": [
    "Hạ tầng có TÊN gắn với Hạ Long, mạnh nhất là đường sắt Hà Nội – Quảng Ninh: 3 bài đều dẫn đầu (404, 281, 171 view; bài thường khoảng 120). Móc mạnh nhất nói thẳng số phút: \"Đường sắt 23 phút về Hạ Long\".",
    "Công trình biểu tượng có tên và con số (Trump Tower Hà Nội 86 tầng, Landmark 55 Starlake): 163–289 view và có người bình luận.",
    "Hạ Long Xanh / Global Gate kèm con số cụ thể (6.200 ha, vốn 528.480 tỷ): khoảng 216–219 view.",
-   "Câu hỏi cuối hỏi về chính nơi đó (\"Hạ Long sắp thành đô thị lớn chưa?\"), không hỏi lý thuyết phân bổ tài sản."
+   "Câu hỏi cuối hỏi về chính nơi đó (\"Hạ Long sắp thành đô thị lớn chưa?\"), không hỏi lý thuyết phân bổ tài sản.",
+   "(Kênh cùng ngách) Bài cho thấy một nơi ĐANG ĐỔI từng tháng: tiến độ, tuyến đường, công trình (51.600 view, 277 chia sẻ). Viết theo mạch: trước kia, hiện tại, dự kiến.",
+   "(Kênh cùng ngách) Một con số đời thường ai cũng hình dung (giá 1 chỉ vàng, giá 1 căn biệt thự) rồi hỏi \"Theo anh chị…?\": 155.000–659.000 view. Chỉ dùng khi con số có trong bài nguồn."
   ],
   "tranh": [
    "Lãi suất, tiền gửi, thanh khoản, \"dòng tiền lớn nên đi đâu\": 22 bài, không bài nào quá 135 view.",
@@ -20,25 +22,41 @@
    "SÂN VƯỜN, LỐI ĐI, MẶT NƯỚC, CÂY với câu hỏi chọn A hay B nhìn là thấy: hàng rào cây (448 view), \"lối đi thẳng hay uốn lượn\" (360 view, 6 chia sẻ, 4 lưu: được chia sẻ nhiều nhất), mặt nước và giếng trời (4 lưu mỗi bài).",
    "NĂM 2027 gắn với việc nhà cụ thể: \"Năm 2027 làm nhà\" 463 view, cao thứ nhì.",
    "Đồ vật, vị trí ai cũng có trong nhà: bể cá, gương, bàn làm việc (335–378 view, bàn làm việc 16 tim).",
-   "Móc nêu đúng 1 vật hoặc 1 lựa chọn cụ thể, kết bằng câu hỏi; nội dung đủ thực tế để người xem bấm Lưu."
+   "Móc nêu đúng 1 vật hoặc 1 lựa chọn cụ thể, kết bằng câu hỏi; nội dung đủ thực tế để người xem bấm Lưu.",
+   "(Kênh cùng ngách) Câu hỏi NÊN hay KHÔNG NÊN về một chỗ nhà nào cũng có: \"Phòng thờ có nên để tầng một?\" 71.500 view, \"Phòng khách sáng\" 36.700, \"Cổng thẳng cửa chính\" 9.800. Trả lời rõ ngay thẻ 2, các thẻ sau giải thích vì sao và cách xử lý.",
+   "Câu hỏi cuối dễ trả lời bằng vài chữ về chính nhà họ (\"Phòng thờ nhà anh chị ở tầng mấy?\")."
   ],
   "tranh": [
    "Chi tiết kỹ thuật bản vẽ ít nhà có: thông tầng, vách kính kịch trần, thác nước, huyền quan, bếp mở (111–217 view).",
    "Lặp lại bài cũ gần như y nguyên (mặt nước sân vườn, biệt thự lô góc đã đăng 2–3 lần; lần sau của lô góc tụt từ 340 xuống 123 view)."
   ],
-  "su_that": "Nếu viết về tuổi làm nhà năm 2027: chỉ nêu các năm sinh được dân gian xem là HỢP động thổ trong khoảng 1960–1990: 1960, 1961, 1969, 1970, 1976, 1985, 1988. Không liệt kê tuổi xấu, ghi rõ là quan niệm dân gian, tham khảo."
+  "su_that": "Nếu viết về tuổi làm nhà năm 2027: chỉ nêu các năm sinh được dân gian xem là HỢP động thổ trong khoảng 1960–1990: 1960, 1961, 1969, 1970, 1976, 1985, 1988. Không liệt kê tuổi xấu, ghi rõ là quan niệm dân gian, tham khảo.",
+  "mua": [
+   {
+    "den": "2027-02-05",
+    "y": "Đón Tết Đinh Mùi trong nhà (mùng Một là 06/02/2027): dọn sảnh, đặt cây quất/đào, sắp phòng khách, ánh sáng, bàn thờ gọn sạch. Không nói xông đất kỵ tuổi."
+   }
+  ]
  },
  "oto": {
   "thang": [
    "SO 2 MẪU XE CÓ TÊN ngay thẻ đầu: trung bình 517 view, gần gấp đôi bài không nêu tên xe. Cao nhất kênh: \"Lexus LX600 hay Range Rover: gu của chủ doanh nghiệp\" 1.071 view; \"Nissan Patrol đấu Land Cruiser\" 524; \"Lexus RX hay Porsche Macan\" 394.",
    "Chi tiết sở hữu ai cũng hình dung được: \"ghế da sáng màu có đáng tiền?\" 551 view, 2 lưu; \"xe gia đình nhiều công nghệ, đi lâu nhàn hay mệt?\" 446.",
-   "Câu hỏi cuối gọi lại đúng tên 2 xe để người xem trả lời bằng 1 chữ."
+   "Câu hỏi cuối gọi lại đúng tên 2 xe để người xem trả lời bằng 1 chữ.",
+   "(Kênh cùng ngách) Câu hỏi CHỌN A HAY B thật ngắn với xe thật: \"Chọn LS500h hay Maybach S\" 140.300 view, 140 bình luận. Hook ngắn, đúng 2 tên, mỗi thẻ so đúng 1 điểm.",
+   "(Kênh cùng ngách) Xe gắn với gia đình (ngày nhận xe, cả nhà đi cùng): 383.800 view."
   ],
   "tranh": [
    "Móc không có tên xe hoặc vật cụ thể (\"gu kín hay nổi\", \"phố thị hay bề thế\", \"xăng hay hybrid\"): nhiều bài chỉ 125–217 view.",
    "Xe nằm xưởng, treo khí nén, nỗi lo sửa chữa: 126–164 view.",
    "Xe phổ thông, bảng giảm giá: 112–148 view.",
    "Lặp mãi cặp Land Cruiser và Nissan Patrol (đã 6 bài trong một tuần)."
+  ],
+  "mua": [
+   {
+    "den": "2027-02-14",
+    "y": "Xe cho chuyến về quê, du xuân Tết Đinh Mùi: hàng ghế sau cho bố mẹ, cốp chở quà, đi đường dài."
+   }
   ]
  }
 }
