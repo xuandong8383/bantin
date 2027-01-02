@@ -1,0 +1,89 @@
+{
+ "id": "2027-01-02",
+ "label": "Sáng 02/01",
+ "date": "02/01/2027",
+ "stories": [
+  {
+   "id": "ha-tang-thong-tuyen-tien-lon-di-dau",
+   "channel": "bds",
+   "angle": "Hạ tầng & quy hoạch",
+   "title": "Hạ tầng thông tuyến: 20 tỷ nên đón đầu hay chờ hiện hữu?",
+   "cta": "Khi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
+   "caption": "Hạ tầng liên tục mở rộng, bài toán tài sản thấp tầng nên tính thế nào? 🛣️\nLướt xem 3 góc nhìn quản trị dòng vốn (theo báo 02/01).\nKhi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
+   "hashtags": [
+    "#batdongsan",
+    "#bietthu",
+    "#hatang",
+    "#dothibien",
+    "#nhadautu"
+   ],
+   "sources": [
+    [
+     "CafeF 02/01/2027",
+     "https://cafef.vn/30-nam-nam-tren-giay-60-ngay-mo-pho-188270102082657545.chn"
+    ]
+   ],
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Hạ tầng & quy hoạch",
+     "h": "Hạ tầng thông tuyến: <em>tiền lớn</em> nên đi về đâu?",
+     "lead": "Bài toán vị thế cho tài sản 10 đến 50 tỷ.",
+     "v": "Hạ tầng thông tuyến, tiền lớn nên đi về đâu? Câu chuyện cho những nhà đầu tư đang nắm tài sản hàng chục tỷ.",
+     "anh": "Đường cao tốc ven biển hiện đại nhìn từ trên cao lúc hoàng hôn",
+     "q": "coastal highway bridge aerial sunset",
+     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-1.jpg",
+     "credit": "Michael_Pointner / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bridge-city-night-architecture-9456745/"
+    },
+    {
+     "tag": "Cơ hội",
+     "h": "Đường mở lối, <em>đô thị biển</em> định hình lại",
+     "lead": "Khi khoảng cách di chuyển rút ngắn, các cực vệ tinh ven biển không còn là nơi nghỉ dưỡng đơn thuần mà trở thành không gian sống mở rộng của giới thượng lưu.",
+     "hook": "Nhưng bẫy nằm ở đâu?",
+     "v": "Khi thời gian di chuyển được rút ngắn, đô thị biển dần trở thành không gian sống thứ hai, kéo theo dòng vốn dài hạn.",
+     "anh": "Khu đô thị biển hiện đại với bến du thuyền và biệt thự",
+     "q": "coastal city marina aerial",
+     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-2.jpg",
+     "credit": "kostiolavi / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/cityscape-horizon-buildings-skyline-5963374/"
+    },
+    {
+     "tag": "Rủi ro",
+     "h": "Cẩn trọng bẫy <em>kỳ vọng trên giấy</em>",
+     "lead": "Nhiều trục đường quy hoạch kéo dài hàng chục năm. Mua gom theo tin đồn khi chưa có mặt bằng thực tế sẽ khiến dòng vốn chôn chân và chịu chi phí cơ hội rất lớn.",
+     "hook": "Cách lọc dự án chuẩn?",
+     "v": "Quy hoạch hạ tầng có thể kéo dài hàng chục năm. Mua theo tin đồn khi chưa giải phóng mặt bằng sẽ khiến vốn lớn bị chôn chân.",
+     "anh": "Cung đường ven biển vắng bóng xe lúc chiều muộn",
+     "q": "empty coastal highway road",
+     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-3.jpg",
+     "credit": "ddzphoto / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sky-travel-road-nature-panoramic-3206125/"
+    },
+    {
+     "tag": "Nguyên tắc",
+     "h": "Chọn dự án gắn với <em>tiến độ thi công thật</em>",
+     "lead": "Nhà đầu tư lớn ưu tiên quần thể thấp tầng có chủ đầu tư uy tín, hạ tầng kết nối đang thành hình rõ nét, đảm bảo tính thanh khoản và khả năng khai thác thực tế.",
+     "hook": "Góc nhìn cho danh mục?",
+     "v": "Nhà đầu tư lớn luôn ưu tiên thấp tầng có pháp lý minh bạch và công trình giao thông đang triển khai thực tế.",
+     "anh": "Khu biệt thự thấp tầng sang trọng bên bờ vịnh",
+     "q": "luxury modern villa waterfront",
+     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-4.jpg",
+     "credit": "GregoryButler / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/large-home-residential-house-389271/"
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Hạ tầng tạo ra <em>vị thế mới</em> cho tài sản",
+     "lead": "Khi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
+     "v": "Hạ tầng thay đổi sẽ phân bổ lại giá trị tài sản. Khi hạ tầng mở lối, anh chị ưu tiên trung tâm cũ hay đô thị biển mới?",
+     "anh": "Biệt thự ven biển nhìn ra vịnh lúc bình minh",
+     "q": "modern luxury villa bay view",
+     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-5.jpg",
+     "credit": "Quangpraha / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/apartment-architecture-beach-pretty-3612030/"
+    }
+   ]
+  }
+ ]
+}
