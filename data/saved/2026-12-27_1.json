@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798859825268,
+ "state": "xong",
+ "step": "",
+ "at": 1798860189355,
  "files": [
   "anh/2026-12-27/tin-1-phongthuy/slide-01-5ad87e.jpg",
   "anh/2026-12-27/tin-1-phongthuy/slide-02-dde253.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-27/tin-1-phongthuy/caption.txt",
   "anh/2026-12-27/tin-1-phongthuy/nguon.txt"
  ],
- "caption": "Phong thuỷ biệt thự: Mái hiên rộng giúp nhà tụ khí và êm mát 🌿\nLướt xem 3 giá trị thực tế của khoảng đệm mái hiên từ bản vẽ.\nBản vẽ ngôi nhà của anh chị đã dành đủ khoảng đệm cho mái hiên chưa?\n\n#phongthuy #phongthuybietthu #kientruc #bietthu #doanhnhan"
+ "caption": "Phong thuỷ biệt thự: Mái hiên rộng giúp nhà tụ khí và êm mát 🌿\nLướt xem 3 giá trị thực tế của khoảng đệm mái hiên từ bản vẽ.\nBản vẽ ngôi nhà của anh chị đã dành đủ khoảng đệm cho mái hiên chưa?\n\n#phongthuy #phongthuybietthu #kientruc #bietthu #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7726045004585732103",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
