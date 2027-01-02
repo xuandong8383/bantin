@@ -181,6 +181,9 @@ CSS = """
 .card .tag,.oto .otag{display:none!important}
 .card.ch-bds h2,.card.ch-bds.cover h2,.card.ch-bds.end h2{margin-top:auto!important}
 .card.ch-phongthuy:has(.pic.photo) h2{margin-top:auto!important}
+/* 02/01: thẻ mở đầu xe: ảnh nằm nửa trên, lớp phủ nhẹ hơn, để xe không bị chữ che */
+.card.oto.cover .photo{bottom:auto!important;height:46%!important}.card.oto.cover .photo img{height:100%!important;object-position:50% 50%}
+.card.oto.cover .photo::after{background:linear-gradient(180deg,rgba(7,9,12,.5) 0%,rgba(7,9,12,0) 22%,rgba(7,9,12,0) 50%,rgba(7,9,12,.75) 78%,#07090C 100%)}
 .card table.bang{width:100%;border-collapse:collapse;margin:4px 0 0;font-size:14.5px;line-height:1.22}
 .bang th{text-align:left;font-size:13px;font-weight:700;padding:5px 6px 6px 0;border-bottom:1.5px solid rgba(232,193,112,.6);color:#F0C96E}
 .bang td{padding:6px 6px 6px 0;border-bottom:1px solid rgba(232,193,112,.2);color:#F5EBD7;font-weight:500;vertical-align:top}

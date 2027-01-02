@@ -86,378 +86,494 @@
    ]
   },
   {
-   "id": "ban-cong-va-lo-gia-biet-thu",
+   "id": "lan-can-ban-cong-kinh-hay-xay",
    "channel": "phongthuy",
    "angle": "Sân vườn, mặt nước & ánh sáng",
-   "title": "Ban công và lô gia biệt thự: 4 điểm để đón sáng và tụ khí",
-   "cta": "Ban công biệt thự nhà mình đang dùng nhiều làm góc phơi đồ hay nơi ngắm cảnh?",
-   "caption": "Phong thuỷ biệt thự: Ban công và lô gia đón sáng ra sao?\nLướt xem 4 điểm giúp không gian ngoài trời vừa thoáng vừa giữ vượng khí.\nBan công biệt thự nhà mình đang dùng nhiều làm góc phơi đồ hay nơi ngắm cảnh?",
+   "title": "Lan can ban công: kính trong suốt hay xây kín?",
+   "cta": "Ban công nhà anh chị đang làm kính, sắt hay xây kín?",
+   "caption": "Lan can ban công: làm kính hay xây kín? 🌿\nLưu lại 3 điểm để chọn đúng trước khi làm nhà.\nBan công nhà anh chị đang làm kính, sắt hay xây kín?",
    "hashtags": [
     "#phongthuy",
+    "#bancong",
     "#phongthuybietthu",
-    "#nhavuon",
     "#kientruc",
     "#bietthu"
    ],
    "sources": [],
    "slides": [
     {
-     "style": "cover",
      "tag": "Sân vườn, mặt nước & ánh sáng",
-     "h": "Ban công biệt thự: <em>tầm nhìn rộng</em> có giữ được vượng khí?",
-     "lead": "Chi tiết nhỏ quyết định vi khí hậu tầng cao.",
-     "v": "Ban công biệt thự mở rộng tầm nhìn, nhưng làm sao để đón gió mát mà không bị lùa lạnh? Lướt tiếp nhé.",
-     "anh": "Ban công biệt thự rộng thoáng nhìn ra cây xanh",
-     "q": "luxury villa balcony green view",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-1.jpg",
-     "credit": "travelspot / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-balbianello-festivity-decorate-3536293/"
+     "h": "Lan can ban công: <em>kính hay xây kín?</em>",
+     "style": "cover",
+     "lead": "Chọn theo hướng nắng và nhà đối diện.",
+     "v": "Lan can ban công nên làm kính hay xây kín? Cùng xem nhé.",
+     "q": "modern villa glass balcony",
+     "img": "img/sua-0201__lan-can-ban-cong-kinh-hay-xay-1.jpg",
+     "credit": "PhotoAlbert / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/sa-rapita-mallorca-the-balearics-2483668/"
     },
     {
-     "tag": "Độ sâu ban công",
-     "h": "Hiên nhà và ban công <em>cần có chiều sâu</em>",
-     "lead": "Ban công quá nông dễ bị nắng hắt mưa tạt, làm vật liệu mau xuống cấp và góc ngồi thiếu ổn định. Độ sâu vừa đủ tạo lớp đệm nhiệt, giữ cho bên trong luôn mát mẻ.",
-     "hook": "Gió tầng cao?",
-     "v": "Ban công cần có độ sâu vừa đủ để tạo lớp đệm nhiệt, giữ cho phòng bên trong mát mẻ.",
-     "anh": "Ban công biệt thự có mái hiên và ghế nghỉ",
-     "q": "villa balcony shading armchair",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-2.jpg",
-     "credit": "dimitrisvetsikas1969 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+     "tag": "Nên làm kính",
+     "h": "Phía nhìn ra vườn: <em>chọn kính</em>",
+     "lead": "Kính cho ánh sáng vào sâu và ngồi trong phòng vẫn thấy cây. Nhà sáng, thoáng thì người ở dễ chịu, khách bước vào cũng thấy rộng hơn.",
+     "hook": "Còn phía mặt đường?",
+     "v": "Phía nhìn ra vườn thì chọn kính, nhà vừa sáng vừa thoáng.",
+     "q": "glass balcony railing view",
+     "img": "img/sua-0201__lan-can-ban-cong-kinh-hay-xay-2.jpg",
+     "credit": "Michelle-Maria / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/boston-balcony-sky-clouds-sunlight-8930635/"
     },
     {
-     "tag": "Cửa mở ban công",
-     "h": "Kích thước cửa dẫn ra <em>cần tương xứng</em>",
-     "lead": "Cửa ra ban công quá hẹp sẽ cản trở ánh sáng và tầm nhìn, khiến không gian bị chia cắt. Bản vẽ thiết kế mạch lạc giúp dòng không khí lưu thông tự nhiên giữa trong và ngoài.",
-     "hook": "Hướng gió thổi?",
-     "v": "Cửa ra ban công tương xứng giúp ánh sáng và dòng không khí lưu thông tự nhiên.",
-     "anh": "Cửa kính lớn mở ra ban công biệt thự",
-     "q": "large glass door balcony villa",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-3.jpg",
-     "credit": "Giovanni_cg / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/architecture-render-external-design-1477099/"
+     "tag": "Nên che bớt",
+     "h": "Phía mặt đường: <em>che bớt phần dưới</em>",
+     "lead": "Ban công sát nhà đối diện nên xây lửng hoặc dùng lam chắn phần thấp. Nhà kín đáo, bớt bụi, mà phần trên vẫn đón gió trời.",
+     "hook": "Hướng Tây thì sao?",
+     "v": "Phía mặt đường nên che bớt phần dưới để kín đáo.",
+     "q": "house balcony facade street",
+     "img": "img/sua-0201b__lan-can-ban-cong-kinh-hay-xay-3.jpg",
+     "credit": "congerdesign / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/balcony-plants-geraniums-1159382/"
     },
     {
-     "tag": "Lan can thoáng",
-     "h": "Lan can kính hoặc sắt <em>giúp đón tầm nhìn</em>",
-     "lead": "Quan niệm cũ thích tường xây cao kín để che chắn. Thực tế, lan can thông thoáng giúp ánh sáng ngập tràn vào sâu trong phòng, tạo cảm giác cơi nới và nhẹ nhõm cho tầng trên.",
-     "hook": "Góc tiểu cảnh?",
-     "v": "Lan can thông thoáng giúp ánh sáng ngập tràn vào phòng và tạo cảm giác nhẹ nhõm.",
-     "anh": "Ban công lan can kính hiện đại trong biệt thự",
-     "q": "modern glass balcony railing villa",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-4.jpg",
-     "credit": "jpduncan0 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/ocean-front-orange-county-mansion-896704/"
-    },
-    {
-     "tag": "Tiểu cảnh nhỏ",
-     "h": "Chậu cây ở ban công <em>làm mềm góc cứng</em>",
-     "lead": "Những chậu cây xanh chọn lọc kỹ giúp cản bớt ánh nắng gay gắt và lọc bụi, biến ban công thành góc đọc sách bình yên mỗi chiều về.",
-     "hook": "Điều cuối cùng",
-     "v": "Chậu cây xanh ở ban công giúp cản nắng gắt và tạo góc đọc sách bình yên.",
-     "anh": "Góc ban công biệt thự có chậu cây xanh mướt",
-     "q": "balcony plants luxury villa",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-5.jpg",
-     "credit": "GregoryButler / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/large-home-residential-house-389271/"
+     "tag": "Hướng nắng",
+     "h": "Hướng Tây: <em>thêm cây và mái che</em>",
+     "lead": "Kính hướng Tây dễ hắt nóng vào phòng buổi chiều. Một hàng chậu cao hoặc mái hiên đủ rộng giúp dịu nắng mà không phải bịt kín ban công.",
+     "v": "Ban công hướng Tây nên thêm cây và mái che.",
+     "q": "balcony plants",
+     "img": "img/sua-0201b__lan-can-ban-cong-kinh-hay-xay-4.jpg",
+     "credit": "AnhNguyenPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/tree-rock-lotus-lotus-plant-flower-7391504/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Không gian ngoài trời là <em>khoảng thở của ngôi nhà</em>",
-     "lead": "Ban công biệt thự nhà mình đang dùng nhiều làm góc phơi đồ hay nơi ngắm cảnh?",
-     "v": "Không gian ngoài trời chính là khoảng thở của ngôi nhà. Anh chị chia sẻ góc ban công mình thích nhé.",
-     "anh": "Ban công biệt thự nhìn xuống khu vườn xanh mát",
-     "q": "villa balcony overlooking garden",
-     "img": "img/2026-12-29__ban-cong-va-lo-gia-biet-thu-6.jpg",
-     "credit": "PhotoAlbert / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/sa-rapita-mallorca-the-balearics-2483668/"
+     "h": "Ban công đẹp là nơi <em>cả nhà muốn bước ra</em>",
+     "lead": "Ban công nhà anh chị đang làm kính, sắt hay xây kín?",
+     "v": "Ban công đẹp là nơi cả nhà muốn bước ra. Ban công nhà anh chị đang làm kính, sắt hay xây kín?",
+     "q": "balcony chairs garden view",
+     "img": "img/sua-0201__lan-can-ban-cong-kinh-hay-xay-5.jpg",
+     "credit": "thabisfotowelt / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/outdoors-terrace-balcony-chairs-4860522/"
     }
    ]
   },
   {
-   "id": "chon-can-biet-thu-huong-nam",
+   "id": "huong-nha-nam",
    "channel": "phongthuy",
-   "angle": "Chọn thế đất & chọn căn",
-   "title": "Biệt thự hướng Nam: 4 yếu tố chọn căn để đón trọn vượng khí",
-   "cta": "Khi chọn mua biệt thự, anh chị ưu tiên hướng nhà hay khoảng không gian xung quanh trước?",
-   "caption": "Phong thuỷ biệt thự hướng Nam: Chọn căn thế nào cho chuẩn?\nLướt xem 4 yếu tố giúp nhà đón gió mát và ánh sáng tối ưu.\nKhi chọn mua biệt thự, anh chị ưu tiên hướng nhà hay khoảng không gian xung quanh trước?",
+   "angle": "Chuẩn bị năm Đinh Mùi 2027",
+   "title": "Bảng hướng nhà hợp tuổi nam 1965–1990",
+   "caption": "Nam sinh 1965–1990: nhà hướng nào hợp tuổi? 🧭\nLưu lại bảng tra theo năm sinh. Tính theo năm âm lịch, quan niệm dân gian, để tham khảo.\nAnh chị sinh năm nào, nhà đang quay hướng gì?",
    "hashtags": [
     "#phongthuy",
-    "#phongthuybietthu",
-    "#kientruc",
-    "#bietthu",
-    "#nhavuon"
+    "#tuoilamnha",
+    "#huongnha",
+    "#dinhmui2027",
+    "#bietthu"
+   ],
+   "sources": [],
+   "cta": "Anh chị sinh năm nào, nhà đang quay hướng gì?",
+   "mau": "tra-cuu",
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Tra cứu",
+     "h": "Nam 1965–1990: <em>nhà hướng nào hợp?</em>",
+     "lead": "Tra đúng năm sinh, xem 2 hướng hợp nhất.",
+     "v": "Nam 1965–1990: nhà hướng nào hợp? Tra đúng năm sinh, xem 2 hướng hợp nhất.",
+     "q": "luxury villa pool evening",
+     "hook": "",
+     "img": "img/sua-0201__huong-nha-nam-1.jpg",
+     "credit": "thibaultjugain / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955086/"
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Nam sinh <em>1965–1973</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Hợp nhất",
+       "Hợp nhì"
+      ],
+      "hang": [
+       [
+        "1965 Ất Tỵ",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1966 Bính Ngọ",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1967 Đinh Mùi",
+        "Tây",
+        "Đông Bắc"
+       ],
+       [
+        "1968 Mậu Thân",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1969 Kỷ Dậu",
+        "Bắc",
+        "Nam"
+       ],
+       [
+        "1970 Canh Tuất",
+        "Nam",
+        "Bắc"
+       ],
+       [
+        "1971 Tân Hợi",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1972 Nhâm Tý",
+        "Đông Nam",
+        "Đông"
+       ],
+       [
+        "1973 Quý Sửu",
+        "Đông",
+        "Đông Nam"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Anh tra năm sinh ở cột đầu, hai cột sau là hai hướng hợp nhất."
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Nam sinh <em>1974–1982</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Hợp nhất",
+       "Hợp nhì"
+      ],
+      "hang": [
+       [
+        "1974 Giáp Dần",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1975 Ất Mão",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1976 Bính Thìn",
+        "Tây",
+        "Đông Bắc"
+       ],
+       [
+        "1977 Đinh Tỵ",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1978 Mậu Ngọ",
+        "Bắc",
+        "Nam"
+       ],
+       [
+        "1979 Kỷ Mùi",
+        "Nam",
+        "Bắc"
+       ],
+       [
+        "1980 Canh Thân",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1981 Tân Dậu",
+        "Đông Nam",
+        "Đông"
+       ],
+       [
+        "1982 Nhâm Tuất",
+        "Đông",
+        "Đông Nam"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Anh tra năm sinh ở cột đầu, hai cột sau là hai hướng hợp nhất."
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Nam sinh <em>1983–1990</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Hợp nhất",
+       "Hợp nhì"
+      ],
+      "hang": [
+       [
+        "1983 Quý Hợi",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1984 Giáp Tý",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1985 Ất Sửu",
+        "Tây",
+        "Đông Bắc"
+       ],
+       [
+        "1986 Bính Dần",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1987 Đinh Mão",
+        "Bắc",
+        "Nam"
+       ],
+       [
+        "1988 Mậu Thìn",
+        "Nam",
+        "Bắc"
+       ],
+       [
+        "1989 Kỷ Tỵ",
+        "Đông Bắc",
+        "Tây"
+       ],
+       [
+        "1990 Canh Ngọ",
+        "Đông Nam",
+        "Đông"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Anh tra năm sinh ở cột đầu, hai cột sau là hai hướng hợp nhất."
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Hướng hợp tuổi, <em>nhưng nhà phải thoáng</em>",
+     "lead": "Anh chị sinh năm nào, nhà đang quay hướng gì?",
+     "v": "Hướng hợp tuổi, nhưng nhà phải thoáng Anh chị sinh năm nào, nhà đang quay hướng gì?",
+     "q": "villa courtyard garden",
+     "img": "img/sua-0201b__huong-nha-nam-5.jpg",
+     "credit": "midascode / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/beautiful-home-garden-2826052/"
+    }
+   ]
+  },
+  {
+   "id": "lexus-es-hay-e-class-em",
+   "channel": "oto",
+   "angle": "Chi phí & trải nghiệm thực tế",
+   "title": "Lexus ES hay Mercedes E-Class: đi xa xe nào đỡ mệt?",
+   "cta": "Lexus ES hay E-Class, anh chị chọn chiếc nào?",
+   "caption": "Lexus ES hay Mercedes E-Class: đi xa xe nào đỡ mệt? 🛣️\nLướt xem 3 điểm khác nhau khi đi đường dài.\nLexus ES hay E-Class, anh chị chọn chiếc nào?",
+   "hashtags": [
+    "#xesang",
+    "#lexuses",
+    "#mercedeseclass",
+    "#doanhnhan",
+    "#sedan"
    ],
    "sources": [],
    "slides": [
     {
-     "style": "cover",
-     "tag": "Chọn thế đất & chọn căn",
-     "h": "Biệt thự hướng Nam: <em>vì sao luôn</em> được gia chủ săn đón?",
-     "lead": "Lợi thế thực tế từ khí hậu và không gian sống.",
-     "v": "Biệt thự hướng Nam luôn được ưu tiên vì đón gió mát và ánh sáng dịu. Nhưng chọn căn nào mới chuẩn? Lướt tiếp nhé.",
-     "anh": "Mặt tiền biệt thự hướng Nam ngập tràn ánh nắng",
-     "q": "south facing luxury villa exterior",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-1.jpg",
-     "credit": "shadowfirearts / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/exterior-home-house-luxury-1597098/"
-    },
-    {
-     "tag": "Khoảng lùi",
-     "h": "Khoảng lùi trước nhà <em>tạo khoảng đệm khí</em>",
-     "lead": "Căn biệt thự có khoảng lùi sâu giúp giảm tiếng ồn từ đường lớn, đồng thời cản bớt bụi và giữ cho không gian phòng khách luôn tĩnh lặng, dễ chịu.",
-     "hook": "Mặt tiền thoáng?",
-     "v": "Khoảng lùi trước nhà giúp giảm tiếng ồn và giữ cho phòng khách luôn tĩnh lặng.",
-     "anh": "Sân trước biệt thự rộng rãi có thảm cỏ xanh",
-     "q": "villa front yard lawn luxury",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-2.jpg",
-     "credit": "ErikaWittlieb / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/house-home-property-real-estate-2469110/"
-    },
-    {
-     "tag": "Đón gió mát",
-     "h": "Đón gió Đông Nam <em>giúp nhà luôn mát mẻ</em>",
-     "lead": "Theo kinh nghiệm xây dựng lâu đời, hướng Nam và Đông Nam đón luồng gió hiền hòa mùa hè và tránh gió bấc mùa đông, giúp vi khí hậu trong nhà luôn ổn định.",
-     "hook": "Ánh sáng thế nào?",
-     "v": "Đón gió Đông Nam giúp nhà mát mẻ mùa hè và tránh gió bấc lạnh giá mùa đông.",
-     "anh": "Phòng khách biệt thự hướng sáng tự nhiên",
-     "q": "bright luxury villa living space",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-3.jpg",
-     "credit": "QLH-cherry / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-hall-indoor-2186906/"
-    },
-    {
-     "tag": "Bố trí sân vườn",
-     "h": "Sân vườn phía sau <em>giữ sự cân bằng nhiệt</em>",
-     "lead": "Nếu mặt tiền đón sáng, khu vườn hoặc khoảng thông tầng phía sau giúp đối lưu không khí, tránh tình trạng nhà bị hầm bí do tường vây quá kín.",
-     "hook": "Tầm nhìn từ trong?",
-     "v": "Sân vườn phía sau giúp đối lưu không khí và tránh tình trạng nhà bị hầm bí.",
-     "anh": "Khu vườn phía sau biệt thự yên tĩnh",
-     "q": "backyard garden luxury villa",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-4.jpg",
-     "credit": "Engin_Akyurt / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/pool-house-luxury-swim-that-blue-5055009/"
-    },
-    {
-     "tag": "Giao thông nội khu",
-     "h": "Tránh chọn căn đối diện <em>ngay ngã ba đâm trực diện</em>",
-     "lead": "Quan niệm dân gian gọi là thương sát. Thực tế, đèn pha xe cộ và luồng di chuyển trực diện vào cửa chính làm gia chủ khó có giấc ngủ sâu và cảm giác an toàn.",
-     "hook": "Điều cuối cùng",
-     "v": "Tránh căn đối diện ngã ba để không bị đèn xe và luồng di chuyển trực diện làm phiền.",
-     "anh": "Đường nội khu biệt thự yên tĩnh rợp bóng cây",
-     "q": "quiet villa neighborhood street trees",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-5.jpg",
-     "credit": "BerckenGroep / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/hengelo-afrikaanderbuurt-2649288/"
-    },
-    {
-     "tag": "Góc nhìn",
-     "h": "Thế đất tốt là thế đất <em>mang lại sự an tâm tuyệt đối</em>",
-     "lead": "Khi chọn mua biệt thự, anh chị ưu tiên hướng nhà hay khoảng không gian xung quanh trước?",
-     "v": "Thế đất tốt là thế đất mang lại sự an tâm cho gia đình. Anh chị chia sẻ tiêu chí chọn nhà của mình nhé.",
-     "anh": "Toàn cảnh khu biệt thự cao cấp lúc hoàng hôn",
-     "q": "luxury villa neighborhood sunset overview",
-     "img": "img/2026-12-29__chon-can-biet-thu-huong-nam-6.jpg",
-     "credit": "vanderwaltpieter / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/house-architecture-driveway-home-3172973/"
-    }
-   ]
-  },
-  {
-   "id": "khoang-lai-tinh-lang",
-   "channel": "oto",
-   "xe": [
-    "lexus es",
-    "mercedes s class"
-   ],
-   "angle": "Chi phí & trải nghiệm thực tế",
-   "title": "Khoang lái tĩnh lặng: Xe điện hay xe hybrid êm hơn?",
-   "cta": "Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
-   "caption": "Cabin xe sang: vì sao không phải cứ xe điện là tĩnh lặng nhất? 🤫\nLướt xem 3 điều tạo nên sự êm ái thực sự của khoang lái.\nAnh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
-   "hashtags": [
-    "#xesang",
-    "#lexus",
-    "#trainghiemxe",
-    "#doanhnhan"
-   ],
-   "sources": [
-    [
-     "VnExpress 28/12/2026",
-     "https://vnexpress.net/mau-oto-it-tieng-on-nhat-khong-phai-xe-dien-5160894.html"
-    ]
-   ],
-   "slides": [
-    {
-     "style": "cover",
-     "h": "Xe càng đắt có <em>càng yên tĩnh</em>?",
-     "lead": "Khoang cabin tĩnh lặng không chỉ nhờ động cơ.",
-     "v": "Nhiều người nghĩ xe điện hay xe càng đắt tiền thì mặc định phải tĩnh lặng tuyệt đối. Thực tế lại không đơn giản như vậy.",
-     "anh": "Khoang lái xe sedan hạng sang tĩnh lặng nhìn từ ghế phụ, nội thất bọc da cao cấp",
-     "q": "luxury car interior quiet",
      "tag": "Chi phí thật",
-     "img": "img/2026-12-29__khoang-lai-tinh-lang-1.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220055/"
+     "h": "Đi xa đỡ mệt: <em>Lexus ES</em> hay <em>E-Class</em>?",
+     "style": "cover",
+     "lead": "Ba tiếng trên cao tốc mới thấy khác nhau.",
+     "v": "Đi xa đỡ mệt: Lexus ES hay E-Class? Ba tiếng trên cao tốc mới thấy khác nhau.",
+     "q": "mercedes e class car",
+     "img": "img/sua-0201__lexus-es-hay-e-class-em-1.jpg",
+     "credit": "Icsilviu / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-mercedes-elegant-black-parked-5088140/"
     },
     {
-     "tag": "Độ ồn cabin",
-     "h": "Động cơ êm <em>chưa chắc khoang lái tĩnh</em>",
-     "lead": "Khi máy không gầm, tiếng lốp và tiếng gió dội vào kính lại rõ hơn bao giờ hết.",
-     "hook": "Cách âm nằm ở đâu?",
-     "v": "Khi tiếng máy biến mất, tiếng lốp miết xuống đường và tiếng gió tạt lại lộ rõ. Độ êm thực sự không chỉ nằm ở khối động cơ.",
-     "anh": "Cận cảnh cửa kính hai lớp dày dặn trên xe sedan sang trọng",
-     "q": "car acoustic glass door",
-     "img": "img/2026-12-29__khoang-lai-tinh-lang-2.jpg",
-     "credit": "lqiuz / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099616/"
-    },
-    {
-     "tag": "Hai trường phái",
-     "h": "Xe điện hay hybrid: <em>đâu là độ tĩnh thật</em>?",
+     "tag": "Độ êm",
+     "h": "Êm theo <em>hai kiểu khác nhau</em>",
      "li": [
       [
-       "Xe điện:",
-       "máy êm nhưng dễ ù và rõ tiếng lốp"
+       "Lexus ES:",
+       "êm mềm, ngồi sau dễ ngủ"
       ],
       [
-       "Xe hybrid:",
-       "tiêu âm gầm tốt, triệt tiêu tiếng gió"
+       "E-Class:",
+       "êm mà chắc, vào cua vững"
       ]
      ],
-     "hook": "Giá trị nằm ở đâu?",
-     "v": "Xe điện triệt tiêu tiếng máy, nhưng những dòng xe hybrid hạng sang lại xử lý rất khéo tiếng gió và rung động mặt đường.",
-     "anh": "Xe sedan hybrid màu đen di chuyển êm ái trên đường cao tốc buổi chiều",
-     "q": "black hybrid luxury car",
-     "img": "img/2026-12-29__khoang-lai-tinh-lang-3.jpg",
-     "credit": "rolfvandewal / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+     "hook": "Còn người cầm lái?",
+     "v": "Lexus êm mềm, Mercedes êm mà chắc.",
+     "q": "luxury car rear seat interior",
+     "img": "img/sua-0201__lexus-es-hay-e-class-em-2.jpg",
+     "credit": "AutoPhotography / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-automotive-design-car-5103859/"
     },
     {
-     "tag": "Trải nghiệm thật",
-     "h": "Sang trọng là <em>khoảng lặng sau giờ làm</em>",
-     "lead": "Bước vào xe, đóng cửa lại và tách biệt hoàn toàn với phố xá xô bồ ngoài kia.",
-     "hook": "Điều gì đáng tiền?",
-     "v": "Với người bận rộn, cabin xe là không gian hiếm hoi trong ngày để đầu óc được nghỉ ngơi trọn vẹn, không bị làm phiền.",
-     "anh": "Doanh nhân nhắm mắt nghỉ ngơi ở hàng ghế sau xe sang êm ái",
-     "q": "executive car rear seat",
-     "img": "img/2026-12-29__khoang-lai-tinh-lang-4.jpg",
-     "credit": "Selami_Ersoy / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+     "tag": "Cầm lái",
+     "h": "Ai lái <em>là chuyện quan trọng</em>",
+     "li": [
+      [
+       "Lexus ES:",
+       "nhẹ nhàng, hợp người lái thong thả"
+      ],
+      [
+       "E-Class:",
+       "đầm tay, hợp người thích tự lái"
+      ]
+     ],
+     "hook": "Khoang xe thì sao?",
+     "v": "Ai là người lái sẽ quyết định nhiều điều.",
+     "q": "car steering wheel interior luxury",
+     "img": "img/sua-0201__lexus-es-hay-e-class-em-3.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-benz-mercedes-steering-4048218/"
+    },
+    {
+     "tag": "Khoang xe",
+     "h": "Giản dị hay <em>lung linh?</em>",
+     "li": [
+      [
+       "Lexus ES:",
+       "gọn, dễ dùng, ít phô bày"
+      ],
+      [
+       "E-Class:",
+       "đèn đẹp, màn hình lớn, trẻ trung"
+      ]
+     ],
+     "v": "Một bên giản dị, một bên lung linh.",
+     "q": "luxury car interior night",
+     "img": "img/sua-0201__lexus-es-hay-e-class-em-4.jpg",
+     "credit": "olivermonschau / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-mercedes-benz-black-851738/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Sự êm ái thực sự <em>cần sự tinh tế</em>",
-     "lead": "Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
-     "v": "Độ êm ái của chiếc xe không đến từ lý thuyết trên giấy, mà từ sự tinh tế khi cầm lái đường dài. Anh chị ưu tiên độ êm tuyệt đối hay cảm giác lái chân thật?",
-     "anh": "Xe sedan sang trọng đỗ trong khuôn viên biệt thự yên tĩnh lúc hoàng hôn",
-     "q": "luxury car villa driveway",
-     "img": "img/2026-12-29__khoang-lai-tinh-lang-5.jpg",
-     "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+     "h": "Xe hợp mình <em>là xe xuống không mỏi</em>",
+     "lead": "Lexus ES hay E-Class, anh chị chọn chiếc nào?",
+     "v": "Xe hợp mình là xe xuống không mỏi. Lexus ES hay E-Class, anh chị chọn chiếc nào?",
+     "q": "lexus es car",
+     "img": "img/sua-0201__lexus-es-hay-e-class-em-5.jpg",
+     "credit": "tianya1223 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-light-rear-red-benz-mercedes-4017161/"
     }
-   ]
-  },
-  {
-   "id": "xe-sang-trieu-cay-so",
-   "channel": "oto",
+   ],
    "xe": [
     "mercedes e class",
     "lexus es"
-   ],
-   "angle": "Chi phí & trải nghiệm thực tế",
-   "title": "Xe sang triệu cây số: nghịch lý độ bền và công nghệ",
-   "cta": "Anh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
-   "caption": "Xe sang ngày nay: thừa công nghệ hay thiếu độ bền cơ khí? 🚗\nLướt xem 3 điều làm nên giá trị một chiếc xe gắn bó cả đời.\nAnh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
+   ]
+  },
+  {
+   "id": "land-cruiser-hay-defender",
+   "channel": "oto",
+   "angle": "So sánh tầm tiền & gu",
+   "title": "Land Cruiser hay Defender: giữ mười năm chọn xe nào?",
+   "cta": "Land Cruiser hay Defender, anh chị giữ chiếc nào?",
+   "caption": "Land Cruiser hay Defender: giữ mười năm chọn xe nào? 🚙\nLướt xem 3 điểm để biết mình hợp chiếc nào.\nLand Cruiser hay Defender, anh chị giữ chiếc nào?",
    "hashtags": [
     "#xesang",
-    "#mercedes",
-    "#eclass",
+    "#landcruiser",
+    "#defender",
+    "#suv",
     "#doanhnhan"
    ],
-   "sources": [
-    [
-     "VnExpress 28/12/2026",
-     "https://vnexpress.net/nhung-mau-oto-trieu-cay-so-5160845.html"
-    ]
-   ],
+   "sources": [],
    "slides": [
     {
+     "tag": "Tầm tiền & gu",
+     "h": "Giữ mười năm: <em>Land Cruiser</em> hay <em>Defender</em>?",
      "style": "cover",
-     "h": "Xe sang chạy <em>triệu cây số</em>: nghịch lý?",
-     "lead": "Càng nhiều công nghệ, xe càng nhanh phải đổi?",
-     "v": "Những chiếc xe sang bền bỉ nhất thế giới thường có một điểm chung khiến chúng ta phải suy nghĩ.",
-     "anh": "Chiếc Mercedes E-Class đen bóng đỗ trước sảnh toà nhà văn phòng hiện đại",
-     "q": "black mercedes car driveway",
-     "tag": "Chi phí thật",
-     "img": "img/2026-12-29__xe-sang-trieu-cay-so-1.jpg",
-     "credit": "tianya1223 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-benz-mercedes-rim-tyre-black-4048220/"
+     "lead": "Một bên lành tính, một bên cá tính.",
+     "v": "Giữ mười năm: Land Cruiser hay Defender? Một bên lành tính, một bên cá tính.",
+     "q": "land rover defender car",
+     "img": "img/sua-0201b__land-cruiser-hay-defender-1.jpg",
+     "credit": "nevarekarmahesh / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/photography-creative-creativity-3017258/"
     },
     {
-     "tag": "Cốt lõi",
-     "h": "Cơ khí thuần túy hay <em>ngập tràn màn hình</em>?",
+     "tag": "Tính xe",
+     "h": "Lành tính hay <em>cá tính?</em>",
      "li": [
       [
-       "Cơ khí chuẩn:",
-       "bền bỉ hàng chục năm, ít nằm xưởng"
+       "Land Cruiser:",
+       "quen thuộc, dễ nuôi, ai cũng biết"
       ],
       [
-       "Nhiều cảm biến:",
-       "tiện nghi nhưng dễ phát sinh lỗi vặt"
+       "Defender:",
+       "dáng lạ, lên xe là thấy khác"
       ]
      ],
-     "hook": "Xe sang nên bền thế nào?",
-     "v": "Một cỗ máy cơ khí chuẩn mực có thể lăn bánh hàng chục năm, trong khi xe ngập màn hình lại dễ báo lỗi linh tinh.",
-     "anh": "Khoang lái nội thất da cao cấp và ốp gỗ của sedan hạng sang",
-     "q": "mercedes car leather interior",
-     "img": "img/2026-12-29__xe-sang-trieu-cay-so-2.jpg",
-     "credit": "lqiuz / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099624/"
+     "hook": "Đi xa thì sao?",
+     "v": "Một bên lành tính, một bên cá tính.",
+     "q": "suv car mountain road",
+     "img": "img/sua-0201b__land-cruiser-hay-defender-2.jpg",
+     "credit": "ivabalk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/desert-off-road-car-jeep-1071908/"
     },
     {
-     "tag": "Trải nghiệm",
-     "h": "Sang trọng thật là <em>sự an tâm</em> tuyệt đối",
-     "lead": "Chuyến công tác xa, xe không bao giờ nằm đường mới là đẳng cấp phục vụ thật sự.",
-     "hook": "Còn chuyện đổi xe thì sao?",
-     "v": "Với người bận rộn, chiếc xe giá trị nhất là chiếc xe luôn sẵn sàng lăn bánh, không bao giờ làm trễ giờ hẹn quan trọng.",
-     "anh": "Sedan hạng sang chạy đầm chắc trên đường cao tốc lúc hoàng hôn",
-     "q": "luxury car highway driving",
-     "img": "img/2026-12-29__xe-sang-trieu-cay-so-3.jpg",
-     "credit": "ArtisticOperations / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mercedes-benz-off-road-vehicle-5264948/"
-    },
-    {
-     "tag": "Hai trường phái",
-     "h": "Đổi xe theo mốt hay <em>dùng đến cả đời</em>?",
+     "tag": "Đường xa",
+     "h": "Cả nhà đi xa <em>ngồi xe nào?</em>",
      "li": [
       [
-       "Người thích mới:",
-       "vài năm đổi xe một lần để lấy mẫu mã"
+       "Land Cruiser:",
+       "rộng, cao, hợp nhà đông người"
       ],
       [
-       "Người kinh doanh:",
-       "giữ xe tốt để làm bạn đồng hành tin cậy"
+       "Defender:",
+       "hợp nhà thích cắm trại, đường núi"
       ]
      ],
-     "hook": "Vậy giá trị xe nằm ở đâu?",
-     "v": "Có người đổi xe theo vòng đời mẫu mã, nhưng cũng có người gắn bó với chiếc xe quen thuộc như một người bạn tri kỷ.",
-     "anh": "Sedan đen sang trọng đỗ gọn gàng trong garage biệt thự liền kề",
-     "q": "mercedes sedan villa garage",
-     "img": "img/2026-12-29__xe-sang-trieu-cay-so-4.jpg",
-     "credit": "tianya1223 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-light-rear-red-benz-mercedes-4017161/"
+     "hook": "Khi bán lại?",
+     "v": "Cả nhà đi xa, mỗi xe hợp một kiểu.",
+     "q": "suv car family travel",
+     "img": "img/sua-0201b__land-cruiser-hay-defender-3.jpg",
+     "credit": "jdblack / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/jeep-desert-road-highway-7022003/"
+    },
+    {
+     "tag": "Sau này",
+     "h": "Nghĩ trước <em>ngày đổi xe</em>",
+     "li": [
+      [
+       "Land Cruiser:",
+       "nhiều người hỏi mua, dễ sang tay"
+      ],
+      [
+       "Defender:",
+       "kén người hơn, đổi lại ít đụng hàng"
+      ]
+     ],
+     "v": "Nên nghĩ trước cho ngày mình đổi xe.",
+     "q": "suv car villa",
+     "img": "img/sua-0201b__land-cruiser-hay-defender-4.jpg",
+     "credit": "jackmac34 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-toyota-all-terrain-4x4-1405770/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Đẳng cấp chiếc xe nằm ở <em>độ tin cậy</em>",
-     "lead": "Anh chị chọn xe nhiều công nghệ mới hay chọn cỗ máy cơ khí bền bỉ cả đời?",
-     "v": "Đẳng cấp thật sự của xe sang nằm ở độ tin cậy. Anh chị chọn xe ngập tràn công nghệ mới hay một cỗ máy cơ khí bền bỉ cả đời?",
-     "anh": "Doanh nhân bước xuống từ hàng ghế sau xe sang tại sảnh hội nghị",
-     "q": "businessman executive luxury car",
-     "img": "img/2026-12-29__xe-sang-trieu-cay-so-5.jpg",
-     "credit": "AutoPhotography / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/vehicle-automotive-design-car-5103856/"
+     "h": "Xe giữ lâu là xe <em>mình không chán</em>",
+     "lead": "Land Cruiser hay Defender, anh chị giữ chiếc nào?",
+     "v": "Xe giữ lâu là xe mình không chán. Land Cruiser hay Defender, anh chị giữ chiếc nào?",
+     "q": "toyota land cruiser car",
+     "img": "img/sua-0201b__land-cruiser-hay-defender-5.jpg",
+     "credit": "wbwolfgang / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mission-adventure-africa-okavango-172702/"
     }
+   ],
+   "xe": [
+    "land rover defender",
+    "toyota land cruiser"
    ]
   }
  ]

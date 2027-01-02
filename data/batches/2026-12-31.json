@@ -88,357 +88,477 @@
    ]
   },
   {
-   "id": "lai-suat-2027-dong-tien-lon-di-dau",
+   "id": "doan-gia-bm15-12",
    "channel": "bds",
-   "angle": "Dòng tiền & lãi suất",
-   "title": "Lãi suất năm 2027 và bài toán phân bổ dòng tiền 10–50 tỷ",
-   "cta": "Theo anh chị, giai đoạn tới nên ưu tiên tính thanh khoản hay khả năng giữ giá dài hạn?",
-   "caption": "Áp lực lãi suất 2027 và hướng đi cho dòng tiền lớn 10–50 tỷ. 🌊\nLướt xem 3 lưu ý quản trị tài sản thấp tầng (theo báo 30/12).\nTheo anh chị, giai đoạn tới nên ưu tiên tính thanh khoản hay khả năng giữ giá dài hạn?",
+   "angle": "Chọn tài sản thấp tầng",
+   "mau": "doan-gia",
+   "title": "Đoán giá: liền kề BM15-12 Vịnh Bình Minh 1",
+   "cta": "Anh chị đoán bao nhiêu tỷ? Gõ 1 con số thôi.",
+   "caption": "Liền kề 70 m² ở Hạ Long Xanh: giá bao nhiêu? 🤔\nLướt xem diện tích, vị trí rồi đoán thử nhé.\nAnh chị đoán bao nhiêu tỷ? Gõ 1 con số thôi.",
    "hashtags": [
     "#batdongsan",
-    "#laisuat",
-    "#bietthu",
-    "#nhadautu",
-    "#doanhnhan"
+    "#vinhomesglobalgate",
+    "#halongxanh",
+    "#doangia",
+    "#bietthu"
    ],
    "sources": [
     [
-     "CafeF 30/12/2026",
-     "https://cafef.vn/dieu-hanh-lai-suat-nam-2027-giu-nhip-tang-truong-khong-danh-doi-on-dinh-vi-mo-188261230074320719.chn"
+     "Thông tin căn: quycan.com",
+     "https://quycan.com/quy-can/62957"
     ]
    ],
    "slides": [
     {
      "style": "cover",
-     "tag": "Dòng tiền & lãi suất",
-     "h": "Lãi suất biến động: <em>dòng tiền lớn</em> đi về đâu?",
-     "lead": "Bài toán cho người giữ 10 đến 50 tỷ giai đoạn tới.",
-     "v": "Áp lực tín dụng và lãi suất năm 2027 đặt ra bài toán tái cơ cấu cho dòng tiền lớn. Anh chị cùng xem nhé.",
-     "anh": "Khu biệt thự ven biển sang trọng lúc hoàng hôn với ánh sáng tự nhiên",
-     "q": "luxury coastal villa sunset exterior",
-     "img": "img/2026-12-31__lai-suat-2027-dong-tien-lon-di-dau-1.jpg",
-     "credit": "amazing_designs / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/outdoor-living-area-swimming-pool-10517292/"
+     "tag": "Đoán giá",
+     "h": "70 m² bên vịnh: <em>giá bao nhiêu?</em>",
+     "lead": "Vinhomes Global Gate Hạ Long. Xem hết rồi đoán thử.",
+     "hook": "",
+     "v": "Căn liền kề 70 mét vuông ở Hạ Long, giá bao nhiêu? Xem hết rồi đoán thử nhé.",
+     "img": "img/sua-0201__doan-gia-bm15-12-1.jpg",
+     "credit": "Phối cảnh dự án"
     },
     {
-     "tag": "Thực trạng",
-     "h": "Tín dụng tăng nhanh <em>gây áp lực</em> lên lãi suất",
-     "lead": "Nhu cầu vốn trung dài hạn lớn hơn tiền gửi huy động khiến chi phí vốn ngân hàng có xu hướng dịch chuyển. Tài sản thực sở hữu lâu dài sẽ phát huy vai trò trú ẩn.",
-     "hook": "Rủi ro nằm ở đâu?",
-     "v": "Khi nhu cầu tín dụng trung dài hạn vượt nguồn tiền gửi, chi phí vốn ngân hàng sẽ chịu áp lực gia tăng.",
-     "anh": "Kiến trúc biệt thự hiện đại không gian xanh chan hòa ánh sáng",
-     "q": "modern architecture luxury villa garden",
-     "img": "img/2026-12-31__lai-suat-2027-dong-tien-lon-di-dau-2.jpg",
-     "credit": "dimitrisvetsikas1969 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+     "tag": "Căn BM15-12",
+     "h": "Liền kề <em>70 m² đất</em>",
+     "li": [
+      [
+       "Diện tích xây dựng:",
+       "235,8 m²"
+      ],
+      [
+       "Bàn giao:",
+       "thô"
+      ]
+     ],
+     "hook": "Nằm ở đâu?",
+     "v": "Căn liền kề, 70 mét vuông đất, 235,8 mét vuông xây dựng.",
+     "img": "img/sua-0201__doan-gia-bm15-12-2.jpg",
+     "credit": "Phối cảnh dự án"
     },
     {
-     "tag": "Rủi ro",
-     "h": "Dùng đòn bẩy ngắn hạn <em>mua tài sản</em> dài hạn",
-     "lead": "Duy trì lãi suất thấp lâu dài là thách thức lớn. Việc lạm dụng vốn vay ngắn hạn để nắm giữ bất động sản cao cấp dễ tạo áp lực dòng tiền khi chi phí vốn điều chỉnh.",
-     "hook": "Ứng xử thế nào?",
-     "v": "Rủi ro lớn nhất là lạm dụng đòn bẩy ngắn hạn để gom tài sản dài hạn trong bối cảnh mặt bằng lãi suất biến động.",
-     "anh": "Góc nhìn toàn cảnh đô thị biển Hạ Long từ trên cao",
-     "q": "coastal city halong bay aerial",
-     "img": "img/2026-12-31__lai-suat-2027-dong-tien-lon-di-dau-3.jpg",
-     "credit": "jonathansautter / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/coast-sea-sunset-mountains-city-7813119/"
-    },
-    {
-     "tag": "Nguyên tắc",
-     "h": "Ưu tiên <em>pháp lý chuẩn</em> và vị trí hạ tầng thực",
-     "lead": "Thay vì chạy theo đòn bẩy, người giữ tài sản lớn thường phân bổ vào bất động sản thấp tầng đã hoàn thiện pháp lý, hạ tầng sẵn có tại các đô thị biển chiến lược.",
-     "hook": "Góc nhìn chốt lại",
-     "v": "Nhà đầu tư kinh nghiệm ưu tiên chọn sản phẩm thấp tầng pháp lý chuẩn, hạ tầng hoàn thiện tại đô thị biển.",
-     "anh": "Cầu cao tốc hiện đại kết nối đô thị biển sang trọng",
-     "q": "coastal highway bridge modern city",
-     "img": "img/2026-12-31__lai-suat-2027-dong-tien-lon-di-dau-4.jpg",
-     "credit": "xegxef / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/rainbow-bridge-tokyo-bridge-2086645/"
+     "tag": "Vị trí",
+     "h": "Phân khu <em>Vịnh Bình Minh 1</em>",
+     "li": [
+      [
+       "Dự án:",
+       "Vinhomes Global Gate Hạ Long"
+      ],
+      [
+       "Khu đô thị:",
+       "Hạ Long Xanh, Quảng Ninh"
+      ]
+     ],
+     "hook": "Vậy giá bao nhiêu?",
+     "v": "Căn nằm ở phân khu Vịnh Bình Minh 1, Vinhomes Global Gate Hạ Long.",
+     "img": "img/sua-0201__doan-gia-bm15-12-3.jpg",
+     "credit": "Phối cảnh dự án"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Tài sản trú ẩn cần <em>sự an toàn</em> trước biến động",
-     "lead": "Theo anh chị, giai đoạn tới nên ưu tiên tính thanh khoản hay khả năng giữ giá dài hạn?",
-     "v": "Một tài sản trú ẩn tốt giúp gia chủ an tâm qua mọi chu kỳ. Anh chị ưu tiên tiêu chí nào hơn?",
-     "anh": "Biệt thự ven biển sang trọng có hồ bơi riêng tầm nhìn rộng",
-     "q": "luxury infinity pool ocean view villa",
-     "img": "img/2026-12-31__lai-suat-2027-dong-tien-lon-di-dau-5.jpg",
-     "credit": "jamicc / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/swimming-pool-outdoor-hotel-2386261/"
+     "big": "? tỷ",
+     "bigl": "Giá căn BM15-12",
+     "h": "Anh chị đoán <em>bao nhiêu tỷ?</em>",
+     "lead": "Gõ 1 con số ở bình luận, mình trả lời từng người.",
+     "v": "Anh chị đoán bao nhiêu tỷ? Gõ 1 con số thôi.",
+     "img": "img/sua-0201__doan-gia-bm15-12-4.jpg",
+     "credit": "Phối cảnh dự án"
     }
    ]
   },
   {
-   "id": "phong-lam-viec-biet-thu-minh-man",
+   "id": "huong-ban-lam-viec",
    "channel": "phongthuy",
-   "angle": "Vượng khí làm ăn",
-   "title": "Phòng làm việc biệt thự: 4 điểm để giữ sự minh mẫn và vị thế",
-   "cta": "Ngôi nhà của anh chị, không gian nào giúp anh chị tập trung và đưa ra quyết định tốt nhất?",
-   "caption": "Phong thuỷ phòng làm việc biệt thự: nơi khởi nguồn các quyết định lớn 🏛️\nLướt xem 4 chi tiết từ không gian giúp giữ sự minh mẫn và thế chủ động.\nNgôi nhà của anh chị, không gian nào giúp anh chị tập trung và đưa ra quyết định tốt nhất?",
+   "angle": "Chuẩn bị năm Đinh Mùi 2027",
+   "title": "Bảng hướng bàn làm việc hợp tuổi 1965–1990",
+   "caption": "Bàn làm việc nên quay hướng nào cho hợp tuổi? 💼\nLưu lại để kê bàn đầu năm. Tính theo năm âm lịch, quan niệm dân gian, để tham khảo.\nBàn làm việc của anh chị đang quay hướng nào?",
    "hashtags": [
     "#phongthuy",
-    "#phongthuydoanhnhan",
-    "#phonglamviec",
-    "#kientruc",
+    "#tuoilamnha",
+    "#huongnha",
+    "#dinhmui2027",
+    "#bietthu"
+   ],
+   "sources": [],
+   "cta": "Bàn làm việc của anh chị đang quay hướng nào?",
+   "mau": "tra-cuu",
+   "slides": [
+    {
+     "style": "cover",
+     "tag": "Tra cứu",
+     "h": "Bàn làm việc: <em>ngồi quay hướng nào?</em>",
+     "lead": "Tra năm sinh, nam và nữ khác nhau.",
+     "v": "Bàn làm việc: ngồi quay hướng nào? Tra năm sinh, nam và nữ khác nhau.",
+     "q": "luxury home office desk",
+     "hook": "",
+     "img": "img/sua-0201b__huong-ban-lam-viec-1.jpg",
+     "credit": "fancycrave1 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/workspace-desk-computers-laptop-820315/"
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Sinh năm <em>1965–1973</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Nam",
+       "Nữ"
+      ],
+      "hang": [
+       [
+        "1965 Ất Tỵ",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1966 Bính Ngọ",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1967 Đinh Mùi",
+        "Tây",
+        "Đông"
+       ],
+       [
+        "1968 Mậu Thân",
+        "Đông Bắc",
+        "Đông Nam"
+       ],
+       [
+        "1969 Kỷ Dậu",
+        "Bắc",
+        "Đông Bắc"
+       ],
+       [
+        "1970 Canh Tuất",
+        "Nam",
+        "Nam"
+       ],
+       [
+        "1971 Tân Hợi",
+        "Đông Bắc",
+        "Bắc"
+       ],
+       [
+        "1972 Nhâm Tý",
+        "Đông Nam",
+        "Tây Nam"
+       ],
+       [
+        "1973 Quý Sửu",
+        "Đông",
+        "Tây"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Tra năm sinh để biết hướng ngồi hợp nhất cho nam và nữ."
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Sinh năm <em>1974–1982</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Nam",
+       "Nữ"
+      ],
+      "hang": [
+       [
+        "1974 Giáp Dần",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1975 Ất Mão",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1976 Bính Thìn",
+        "Tây",
+        "Đông"
+       ],
+       [
+        "1977 Đinh Tỵ",
+        "Đông Bắc",
+        "Đông Nam"
+       ],
+       [
+        "1978 Mậu Ngọ",
+        "Bắc",
+        "Đông Bắc"
+       ],
+       [
+        "1979 Kỷ Mùi",
+        "Nam",
+        "Nam"
+       ],
+       [
+        "1980 Canh Thân",
+        "Đông Bắc",
+        "Bắc"
+       ],
+       [
+        "1981 Tân Dậu",
+        "Đông Nam",
+        "Tây Nam"
+       ],
+       [
+        "1982 Nhâm Tuất",
+        "Đông",
+        "Tây"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Tra năm sinh để biết hướng ngồi hợp nhất cho nam và nữ."
+    },
+    {
+     "tag": "Bảng tra",
+     "h": "Sinh năm <em>1983–1990</em>",
+     "bang": {
+      "cot": [
+       "Năm sinh",
+       "Nam",
+       "Nữ"
+      ],
+      "hang": [
+       [
+        "1983 Quý Hợi",
+        "Tây Nam",
+        "Tây Bắc"
+       ],
+       [
+        "1984 Giáp Tý",
+        "Tây Bắc",
+        "Tây Nam"
+       ],
+       [
+        "1985 Ất Sửu",
+        "Tây",
+        "Đông"
+       ],
+       [
+        "1986 Bính Dần",
+        "Đông Bắc",
+        "Đông Nam"
+       ],
+       [
+        "1987 Đinh Mão",
+        "Bắc",
+        "Đông Bắc"
+       ],
+       [
+        "1988 Mậu Thìn",
+        "Nam",
+        "Nam"
+       ],
+       [
+        "1989 Kỷ Tỵ",
+        "Đông Bắc",
+        "Bắc"
+       ],
+       [
+        "1990 Canh Ngọ",
+        "Đông Nam",
+        "Tây Nam"
+       ]
+      ]
+     },
+     "hook": "",
+     "v": "Tra năm sinh để biết hướng ngồi hợp nhất cho nam và nữ."
+    },
+    {
+     "tag": "Góc nhìn",
+     "h": "Ngồi có điểm tựa, <em>nhìn thấy cửa ra vào</em>",
+     "lead": "Bàn làm việc của anh chị đang quay hướng nào?",
+     "v": "Ngồi có điểm tựa, nhìn thấy cửa ra vào Bàn làm việc của anh chị đang quay hướng nào?",
+     "q": "modern office desk window",
+     "img": "img/sua-0201__huong-ban-lam-viec-5.jpg",
+     "credit": "MagicDesk / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/office-sitting-room-executive-730681/"
+    }
+   ]
+  },
+  {
+   "id": "cua-chinh-thang-cau-thang",
+   "channel": "phongthuy",
+   "angle": "Lưu ý từ bản vẽ",
+   "title": "Cửa chính nhìn thẳng cầu thang: có nên không?",
+   "cta": "Mở cửa nhà anh chị ra, thứ đầu tiên nhìn thấy là gì?",
+   "caption": "Cửa chính nhìn thẳng cầu thang: có nên không? 🏡\nLưu lại 3 cách xử lý nhẹ nhàng, không cần đập sửa.\nMở cửa nhà anh chị ra, thứ đầu tiên nhìn thấy là gì?",
+   "hashtags": [
+    "#phongthuy",
+    "#cuachinh",
+    "#cauthang",
+    "#nhadep",
     "#bietthu"
    ],
    "sources": [],
    "slides": [
     {
+     "tag": "Lưu ý từ bản vẽ",
+     "h": "Cửa chính nhìn thẳng cầu thang: <em>có nên?</em>",
      "style": "cover",
-     "tag": "Vượng khí làm ăn",
-     "h": "Phòng làm việc biệt thự: <em>thế ngồi</em> quyết định sự minh mẫn?",
-     "lead": "Góc nhìn không gian ảnh hưởng trực tiếp tới tâm trí.",
-     "v": "Phòng làm việc biệt thự: thế ngồi ảnh hưởng thế nào tới sự minh mẫn và khả năng quan sát? Lướt tiếp nhé.",
-     "anh": "Phòng làm việc biệt thự sang trọng, bàn gỗ lớn, cửa kính nhìn ra sân vườn xanh mát",
-     "q": "luxury home office garden view",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-1.jpg",
-     "credit": "jeanvdmeulen / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/dining-room-living-room-modern-3108037/"
+     "lead": "Câu trả lời nằm ở khoảng cách.",
+     "v": "Cửa chính nhìn thẳng cầu thang có nên không?",
+     "q": "house entrance staircase interior",
+     "img": "img/sua-0201__cua-chinh-thang-cau-thang-1.jpg",
+     "credit": "ErikaWittlieb / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/foyer-door-front-door-entrance-902404/"
     },
     {
-     "tag": "Tầm nhìn",
-     "h": "Tựa lưng tường chắc, <em>mở tầm nhìn</em> ra ngoài",
-     "lead": "Điểm tựa phía sau giúp tâm lý vững chãi. Khoảng trống phía trước mặt giúp mắt thư giãn và tư duy không bị tù túng.",
-     "hook": "Còn ánh sáng thì sao?",
-     "v": "Tựa lưng vào tường và hướng tầm nhìn ra xa giúp tinh thần luôn thư thái, chủ động.",
-     "anh": "Bàn làm việc gỗ tự nhiên quay mặt ra khoảng sân vườn tràn ngập nắng nhẹ",
-     "q": "executive home office natural light",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-2.jpg",
-     "credit": "StockSnap / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/home-indoors-decor-design-creative-2618511/"
+     "tag": "Trả lời ngắn",
+     "h": "Nên tránh <em>nếu thang sát cửa</em>",
+     "lead": "Thang sát cửa thì gió lùa thẳng lên tầng, người ngoài nhìn thấy lối lên phòng ngủ. Dân gian nói khó giữ khí, thực tế là nhà kém kín đáo.",
+     "hook": "Nếu cách xa thì sao?",
+     "v": "Nên tránh nếu cầu thang nằm sát ngay cửa chính.",
+     "q": "staircase hallway door",
+     "img": "img/sua-0201b__cua-chinh-thang-cau-thang-2.jpg",
+     "credit": "zhangliams / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/house-living-room-stairs-furnish-7609267/"
     },
     {
-     "tag": "Ánh sáng",
-     "h": "Tránh nắng gắt <em>chiếu thẳng</em> vào bàn làm việc",
-     "lead": "Nắng chiếu trực tiếp gây chói và tăng nhiệt phòng. Ánh sáng gián tiếp hoặc qua lớp rèm ván gỗ giúp mắt dịu, giữ sự tập trung bền bỉ.",
-     "hook": "Tiếng ồn xử lý thế nào?",
-     "v": "Nắng chiếu thẳng làm tăng nhiệt và chói mắt. Rèm che dịu nhẹ giúp bạn tập trung lâu hơn.",
-     "anh": "Phòng làm việc biệt thự với hệ rèm ván gỗ điều chỉnh ánh sáng dịu nhẹ",
-     "q": "modern study room wooden blinds",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-3.jpg",
-     "credit": "EDDIE_LEE_KR / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/room-bookshelf-book-doodle-inside-4786779/"
+     "tag": "Khi nào ổn",
+     "h": "Cách vài bước chân <em>thì vẫn ổn</em>",
+     "lead": "Có một khoảng sảnh ở giữa thì gió đã dịu lại, khách có chỗ dừng chân, người nhà lên xuống không vướng. Lúc đó cầu thang còn là điểm nhấn đẹp.",
+     "hook": "Nhà lỡ xây rồi?",
+     "v": "Có khoảng sảnh ở giữa thì vẫn ổn.",
+     "q": "villa foyer staircase",
+     "img": "img/sua-0201b__cua-chinh-thang-cau-thang-3.jpg",
+     "credit": "midascode / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/home-modern-furniture-contemporary-1680800/"
     },
     {
-     "tag": "Độ tĩnh",
-     "h": "Tránh đặt bàn ngay <em>luồng giao thông</em> chính",
-     "lead": "Cửa mở nhìn thẳng vào lưng dễ tạo cảm giác giật mình. Một khoảng đệm hoặc tủ sách ngăn giúp không gian làm việc tĩnh lặng tuyệt đối.",
-     "hook": "Thông khí thì sao?",
-     "v": "Đặt bàn tránh luồng người qua lại giúp bạn không bị xao nhãng bởi tiếng động bên ngoài.",
-     "anh": "Tủ sách cao kịch trần bằng gỗ tự nhiên làm bức tường đệm cho bàn làm việc",
-     "q": "luxury home library bookshelf desk",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-4.jpg",
-     "credit": "lil_foot_ / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/open-book-library-education-read-1428428/"
-    },
-    {
-     "tag": "Thông khí",
-     "h": "Dòng khí <em>tươi mới</em> duy trì sự tỉnh táo",
-     "lead": "Phòng làm việc kín quá dễ tích tụ khí tù, gây buồn ngủ. Cửa sổ nách hoặc hệ thống cấp khí tươi giúp bộ não luôn có đủ oxy.",
-     "hook": "Góc nhìn tổng thể?",
-     "v": "Không khí tươi mới lưu thông liên tục là chìa khoá giữ bộ nào luôn tỉnh táo suốt cả ngày.",
-     "anh": "Cửa sổ mở nách đón gió mát vào phòng làm việc biệt thự",
-     "q": "modern office window fresh air",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-5.jpg",
-     "credit": "StockSnap / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/computer-keyboard-apple-electronics-2565478/"
+     "tag": "Cách xử lý",
+     "h": "Lỡ xây rồi: <em>thêm một lớp chắn</em>",
+     "lead": "Một vách lam gỗ, tủ thấp hoặc chậu cây lớn đặt giữa cửa và thang là đủ. Mắt không nhìn thẳng lên tầng, nhà kín đáo mà không phải sửa lớn.",
+     "v": "Lỡ xây rồi thì thêm một lớp chắn nhẹ nhàng.",
+     "q": "wooden partition interior",
+     "img": "img/sua-0201b__cua-chinh-thang-cau-thang-4.jpg",
+     "credit": "jplenio / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/traditional-door-room-house-8245250/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Thế nhà vững chãi, <em>tâm trí thong dong</em> làm nên vị thế",
-     "lead": "Ngôi nhà của anh chị, không gian nào giúp anh chị tập trung và đưa ra quyết định tốt nhất?",
-     "v": "Thế nhà vững chãi và tâm trí thong dong tạo nên sự sáng suốt. Anh chị cùng chia sẻ trải nghiệm nhé.",
-     "anh": "Biệt thự hiện đại lung linh về đêm với khoảng sân vườn yên bình",
-     "q": "luxury villa twilight garden",
-     "img": "img/2026-12-31__phong-lam-viec-biet-thu-minh-man-6.jpg",
-     "credit": "safary248 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-luxury-exterior-twilight-10488110/"
+     "h": "Bước vào nhà <em>nên có một khoảng dừng</em>",
+     "lead": "Mở cửa nhà anh chị ra, thứ đầu tiên nhìn thấy là gì?",
+     "v": "Bước vào nhà nên có một khoảng dừng. Mở cửa nhà anh chị ra, thứ đầu tiên nhìn thấy là gì?",
+     "q": "bright foyer interior",
+     "img": "img/sua-0201__cua-chinh-thang-cau-thang-5.jpg",
+     "credit": "5460160 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vestibule-hall-door-carpet-blue-3542790/"
     }
    ]
   },
   {
-   "id": "luong-di-chuyen-biet-thu-tu-ban-ve",
-   "channel": "phongthuy",
-   "angle": "Lưu ý từ bản vẽ",
-   "title": "Luồng di chuyển biệt thự: 4 điểm từ bản vẽ để nhà luôn trật tự",
-   "cta": "Trục di chuyển trong căn biệt thự của anh chị hiện tại đã thực sự thuận tiện chưa?",
-   "caption": "Phong thuỷ biệt thự: luồng di chuyển từ bản vẽ quyết định sự trật tự 🏛️\nLướt xem 4 nút giao quan trọng giúp không gian luôn thông thoáng và riêng tư.\nTrục di chuyển trong căn biệt thự của anh chị hiện tại đã thực sự thuận tiện chưa?",
+   "id": "lx600-hay-mercedes-gls-du-xuan",
+   "channel": "oto",
+   "xe": [
+    "lexus lx600",
+    "mercedes gls"
+   ],
+   "angle": "Lối sống & không gian đỗ/sống",
+   "title": "Lexus LX 600 hay Mercedes GLS: chọn xe du xuân cho gia đình",
+   "cta": "LX 600 hay GLS, nhà anh chị chọn chiếc nào?",
+   "caption": "Lexus LX 600 hay Mercedes GLS: xe nào đưa cả nhà về quê? 🧧\nLướt xem 3 điểm khác nhau trên chuyến đi Tết.\nLX 600 hay GLS, nhà anh chị chọn chiếc nào?",
    "hashtags": [
-    "#phongthuy",
-    "#phongthuybietthu",
-    "#kientruc",
-    "#thietkenhadep",
+    "#xesang",
+    "#lexuslx600",
+    "#mercedesgls",
+    "#xegiadinh",
     "#doanhnhan"
    ],
    "sources": [],
    "slides": [
     {
      "style": "cover",
-     "tag": "Lưu ý từ bản vẽ",
-     "h": "Biệt thự rộng: vì sao <em>luồng di chuyển</em> lại chồng chéo?",
-     "lead": "Sự tách biệt giữa giao thông chủ và phụ quyết định vượng khí.",
-     "v": "Biệt thự rộng nhưng vì sao các luồng di chuyển vẫn hay bị chồng chéo? Lướt xem giải pháp từ bản vẽ nhé.",
-     "anh": "Bản vẽ mặt bằng biệt thự hiện đại trên bàn gỗ sang trọng",
-     "q": "architectural layout luxury villa",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-1.jpg",
-     "credit": "dimitrisvetsikas1969 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/residence-property-house-2219972/"
+     "h": "Về quê ăn Tết: <em>LX 600</em> hay <em>GLS</em>?",
+     "lead": "Xe gầm cao cỡ lớn chở cả gia đình về quê ngày Tết.",
+     "v": "Mỗi dịp Tết đến, chọn Lexus LX600 hay Mercedes GLS cho chuyến về quê luôn là băn khoăn của nhiều gia đình.",
+     "anh": "Xe SUV màu đen đỗ trước nhà",
+     "q": "mercedes gls suv",
+     "tag": "Lối sống",
+     "img": "img/sua-0201__lx600-hay-mercedes-gls-du-xuan-1.jpg",
+     "credit": "ArtisticOperations / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-mercedes-benz-gls-suv-5295558/"
     },
     {
-     "tag": "Lối phụ",
-     "h": "Tách biệt <em>sảnh chính</em> và lối soạn đồ dịch vụ",
-     "lead": "Lối đi phụ cho thực phẩm và vệ sinh giúp sảnh chính luôn trang trọng. Người xưa gọi đây là sự phân định thanh nếp trong ngôi nhà.",
-     "hook": "Cầu thang thì sao?",
-     "v": "Tách biệt lối soạn đồ giúp sảnh chính giữ trọn sự sang trọng và thanh lịch khi đón khách.",
-     "anh": "Lối đi bên hông biệt thự dẫn vào khu bếp phụ sạch sẽ, xanh mát",
-     "q": "villa side entrance garden path",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-2.jpg",
-     "credit": "WikiImages / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-mansion-estate-house-58026/"
-    },
-    {
-     "tag": "Nút giao",
-     "h": "Cầu thang không đâm <em>thẳng ra cửa</em> chính",
-     "lead": "Lý giải thực tế là để tránh hiện tượng hút gió từ tầng cao xuống cửa, đồng thời bảo vệ sự riêng tư cho các sinh hoạt gia đình trên tầng.",
-     "hook": "Còn luồng bếp?",
-     "v": "Cầu thang lệch sảnh vừa giữ lịch sự vừa tránh gió lùa mạnh từ trên tầng dội thẳng ra cửa.",
-     "anh": "Cầu thang gỗ uốn cong tinh tế nằm khuất sau vách đệm sảnh",
-     "q": "curved wooden staircase villa foyer",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-3.jpg",
-     "credit": "palmettophoto1 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/real-estate-luxury-home-trim-1689977/"
-    },
-    {
-     "tag": "Khí bếp",
-     "h": "Tránh luồng gió <em>thổi ngang</em> qua bếp nấu",
-     "lead": "Bếp đặt trên đường lùa gió chính làm tán nhiệt và đưa mùi khắp nhà. Bản vẽ chuẩn cần đặt bếp ở góc tụ khí nhưng thoáng trần.",
-     "hook": "Không gian riêng tư?",
-     "v": "Bếp tránh luồng gió lùa thẳng giúp giữ nhiệt ấm áp và ngăn mùi dầu mỡ lan ra phòng khách.",
-     "anh": "Gian bếp biệt thự cao cấp với đảo bếp lớn và hệ hút mùi âm trần",
-     "q": "luxury kitchen island ventilation",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-4.jpg",
-     "credit": "shadowfirearts / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/"
-    },
-    {
-     "tag": "Khoảng đệm",
-     "h": "Tạo <em>hành lang đệm</em> trước các phòng ngủ",
-     "lead": "Cửa phòng ngủ không mở trực tiếp ra giếng trời hay sảnh chung. Một khoảng lùi nhỏ giúp âm thanh giảm bớt và không gian nghỉ tĩnh lặng.",
-     "hook": "Góc nhìn tổng thể?",
-     "v": "Khoảng lùi trước cửa phòng ngủ là lớp rào cản tiếng ồn, trả lại sự yên tĩnh hoàn toàn.",
-     "anh": "Hành lang biệt thự ốp gỗ ấm áp với đèn hắt chân tường dịu nhẹ",
-     "q": "luxury villa corridor indirect lighting",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-5.jpg",
-     "credit": "652234 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/architecture-corridor-hallway-4539529/"
-    },
-    {
-     "tag": "Góc nhìn",
-     "h": "Mọi luồng đi <em>mạch lạc</em>, khí tự nhiên điều hoà",
-     "lead": "Trục di chuyển trong căn biệt thự của anh chị hiện tại đã thực sự thuận tiện chưa?",
-     "v": "Mọi luồng đi thông suốt và mạch lạc sẽ giúp ngôi nhà luôn trật tự, thong dong. Anh chị chia sẻ thêm nhé.",
-     "anh": "Khung cảnh biệt thự hiện đại ngập tràn ánh sáng tự nhiên và cây xanh",
-     "q": "modern villa interior natural light",
-     "img": "img/2026-12-31__luong-di-chuyen-biet-thu-tu-ban-ve-6.jpg",
-     "credit": "纹叶 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/villa-living-room-modern-design-5102539/"
-    }
-   ]
-  },
-  {
-   "id": "suv-be-the-hay-thuc-dung",
-   "channel": "oto",
-   "xe": [
-    "nissan patrol",
-    "toyota land cruiser"
-   ],
-   "angle": "So sánh tầm tiền & gu",
-   "title": "Chọn SUV cỡ lớn: Uy lực bệ thế hay sự gọn gàng thực dụng?",
-   "cta": "Anh chị ưu tiên không gian bệ thế hay sự gọn gàng thực dụng?",
-   "caption": "SUV cỡ lớn: Chọn uy lực bệ thế hay thực dụng chuẩn mực? 🚘\nLướt xem 3 điều tạo nên sự khác biệt về gu sử dụng.\nAnh chị ưu tiên không gian bệ thế hay sự gọn gàng thực dụng?",
-   "hashtags": [
-    "#xesang",
-    "#suvcolon",
-    "#nissanpatrol",
-    "#landcruiser",
-    "#doanhnhan"
-   ],
-   "sources": [
-    [
-     "VnExpress 30/12/2026",
-     "https://vnexpress.net/nissan-patrol-2026-cuoc-chuyen-minh-cua-mau-suv-75-tuoi-5159966.html"
-    ]
-   ],
-   "slides": [
-    {
-     "style": "cover",
-     "h": "SUV cỡ lớn: chọn <em>uy lực</em> hay <em>thực dụng</em>?",
-     "lead": "Cùng tầm tiền, gu trải nghiệm sẽ quyết định tất cả.",
-     "v": "Ở tầm tiền của những chiếc SUV cỡ lớn, sự khác biệt không nằm ở thông số, mà nằm ở triết lý phục vụ chủ nhân.",
-     "anh": "Chiếc SUV cỡ lớn màu đen sang trọng đỗ trước khuôn viên biệt thự",
-     "q": "black luxury suv villa",
-     "tag": "Tầm tiền & gu",
-     "img": "img/2026-12-31__suv-be-the-hay-thuc-dung-1.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015636/"
-    },
-    {
-     "tag": "Triết lý",
-     "h": "<em>Sinh tồn</em> hay <em>hưởng thụ</em> đường dài?",
+     "tag": "Hàng ghế sau",
+     "h": "Sự êm ái cho <em>ông bà và trẻ nhỏ</em>",
      "li": [
       [
-       "Trường phái A:",
-       "Giữ sự gọn gàng để đi mọi địa hình"
+       "LX 600:",
+       "êm mềm, đi đường xấu nhàn người"
       ],
       [
-       "Trường phái B:",
-       "Tối ưu không gian cho cả gia đình"
+       "GLS:",
+       "thoáng, hàng ghế ba ngồi thoải mái"
       ]
      ],
-     "hook": "Khác biệt ở đâu?",
-     "v": "Một bên ưu tiên kích thước gọn gàng để đi bất cứ đâu. Một bên mở rộng không gian để mang lại sự hưởng thụ trọn vẹn.",
-     "anh": "Nội thất SUV cao cấp với ghế da sang trọng và bệ tỳ tay lớn",
-     "q": "luxury suv interior leather",
-     "img": "img/2026-12-31__suv-be-the-hay-thuc-dung-2.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015679/"
+     "hook": "Cốp xe chở quà Tết?",
+     "v": "Hàng ghế sau cần sự tĩnh lặng tuyệt đối để người lớn tuổi nghỉ ngơi suốt chặng đường dài về quê.",
+     "anh": "Khoang sau xe SUV hạng sang bọc da cao cấp rộng rãi",
+     "q": "lexus luxury suv rear seat",
+     "img": "img/sua-0201__lx600-hay-mercedes-gls-du-xuan-2.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-automotive-benz-car-2178289/"
     },
     {
-     "tag": "Không gian",
-     "h": "Rộng hơn để <em>phục vụ gia đình</em> tốt hơn",
-     "lead": "Khoang cabin đủ lớn giúp những chuyến đi xa của gia đình luôn thư thái.",
-     "hook": "Còn sự vận hành?",
-     "v": "Khi kích thước thân xe và khoảng cách trục bánh đủ rộng, hành khách ở mọi hàng ghế đều có sự riêng tư và thoải mái.",
-     "anh": "Hàng ghế sau xe SUV cỡ lớn rộng rãi tràn ngập ánh sáng",
-     "q": "luxury suv rear seats space",
-     "img": "img/2026-12-31__suv-be-the-hay-thuc-dung-3.jpg",
-     "credit": "Selami_Ersoy / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/s-class-limousine-interior-view-sit-834679/"
+     "tag": "Khoang hành lý",
+     "h": "Quà Tết chất đầy <em>thì sao?</em>",
+     "hook": "Cảm giác cầm lái?",
+     "v": "Chuyến đi đường dài ngày Tết đòi hỏi không gian chứa đồ thoải mái mà vẫn giữ vẻ gọn gàng, thanh lịch.",
+     "anh": "Cốp sau xe SUV sang mở rộng chở đầy hành lý ngăn nắp",
+     "q": "luxury suv luggage trunk",
+     "li": [
+      [
+       "LX 600:",
+       "nên sắp gọn khi đi đủ người"
+      ],
+      [
+       "GLS:",
+       "thân dài, dễ xếp đồ hơn"
+      ]
+     ],
+     "img": "img/sua-0201__lx600-hay-mercedes-gls-du-xuan-3.jpg",
+     "credit": "jan3933 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-car-automotive-1036358/"
     },
     {
-     "tag": "Vận hành",
-     "h": "Uy lực cơ khí cho <em>người thích tự cầm lái</em>",
-     "lead": "Khối động cơ dư dả sức mạnh giúp xe vận hành nhẹ nhàng, thanh thoát.",
-     "hook": "Anh chị chọn gu nào?",
-     "v": "Xe càng bệ thế, động cơ càng cần sự dư dả sức mạnh để người lái luôn cảm thấy chủ động và thư thái trên đường dài.",
-     "anh": "Xe SUV sang trọng màu đen đang di chuyển trên đường cao tốc",
-     "q": "black suv driving highway",
-     "img": "img/2026-12-31__suv-be-the-hay-thuc-dung-4.jpg",
-     "credit": "rolfvandewal / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
+     "tag": "Cầm lái",
+     "h": "Sự an tâm trên <em>mọi hành trình</em>",
+     "hook": "Lựa chọn cuối cùng?",
+     "v": "Bình tĩnh vượt qua mọi cung đường xuân mà không tạo cảm giác mệt mỏi cho người cầm lái.",
+     "anh": "Vô lăng xe SUV hạng sang trên đường cao tốc ngày xuân",
+     "q": "mercedes gls suv driver seat",
+     "li": [
+      [
+       "LX 600:",
+       "khung gầm chắc, hợp đường quê"
+      ],
+      [
+       "GLS:",
+       "chạy cao tốc êm và yên"
+      ]
+     ],
+     "img": "img/sua-0201__lx600-hay-mercedes-gls-du-xuan-4.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099616/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Xe phục vụ <em>phong thái</em> hay <em>sự an toàn</em>?",
-     "lead": "Anh chị ưu tiên không gian bệ thế hay sự gọn gàng thực dụng?",
-     "v": "Xe sang cỡ lớn là không gian sống di động của gia đình. Anh chị ưu tiên không gian bệ thế hay sự gọn gàng thực dụng?",
-     "anh": "Doanh nhân bước ra từ chiếc SUV đen sang trọng trước sảnh lớn",
-     "q": "businessman luxury suv car",
-     "img": "img/2026-12-31__suv-be-the-hay-thuc-dung-5.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-porsche-cayenne-car-suv-2923844/"
+     "h": "Xe sang là <em>không gian gắn kết</em> gia đình",
+     "lead": "LX 600 hay GLS, nhà anh chị chọn chiếc nào?",
+     "v": "Xe sang là nơi cả nhà gần nhau. LX 600 hay GLS, nhà anh chị chọn chiếc nào?",
+     "anh": "Gia đình thành đạt chuẩn bị bước lên xe sang trước nhà biệt thự",
+     "q": "family with luxury suv",
+     "img": "img/sua-0201__lx600-hay-mercedes-gls-du-xuan-5.jpg",
+     "credit": "jan3933 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/mercedes-benz-car-automotive-1036354/"
     }
    ]
   }

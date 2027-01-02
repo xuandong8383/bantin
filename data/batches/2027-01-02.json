@@ -4,451 +4,425 @@
  "date": "02/01/2027",
  "stories": [
   {
-   "id": "ha-tang-thong-tuyen-tien-lon-di-dau",
+   "id": "ha-long-12000-khach-quoc-te",
    "channel": "bds",
-   "angle": "Hạ tầng & quy hoạch",
-   "title": "Hạ tầng thông tuyến: 20 tỷ nên đón đầu hay chờ hiện hữu?",
-   "cta": "Khi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
-   "caption": "Hạ tầng liên tục mở rộng, bài toán tài sản thấp tầng nên tính thế nào? 🛣️\nLướt xem 3 góc nhìn quản trị dòng vốn (theo báo 02/01).\nKhi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
+   "angle": "Second home & nghỉ dưỡng",
+   "title": "Hạ Long đón hơn 12.000 khách quốc tế ngày đầu năm 2027",
+   "cta": "Nếu có một căn ở Hạ Long, anh chị để ở hay cho khách thuê?",
+   "caption": "Hạ Long đón hơn 12.000 khách quốc tế ngay ngày đầu năm 🚢\nLướt xem 3 điều người mua nhà bên vịnh nên biết (theo báo 02/01).\nNếu có một căn ở Hạ Long, anh chị để ở hay cho khách thuê?",
    "hashtags": [
     "#batdongsan",
+    "#halong",
+    "#secondhome",
     "#bietthu",
-    "#hatang",
-    "#dothibien",
     "#nhadautu"
    ],
    "sources": [
     [
      "CafeF 02/01/2027",
-     "https://cafef.vn/30-nam-nam-tren-giay-60-ngay-mo-pho-188270102082657545.chn"
+     "https://cafef.vn/hon-12000-khach-quoc-te-mo-hang-vinh-ha-long-188270102074049297.chn"
     ]
    ],
    "slides": [
     {
+     "tag": "Second home & nghỉ dưỡng",
+     "h": "Hạ Long đón <em>12.000 khách quốc tế</em> trong một ngày",
      "style": "cover",
-     "tag": "Hạ tầng & quy hoạch",
-     "h": "Hạ tầng thông tuyến: <em>tiền lớn</em> nên đi về đâu?",
-     "lead": "Bài toán vị thế cho tài sản 10 đến 50 tỷ.",
-     "v": "Hạ tầng thông tuyến, tiền lớn nên đi về đâu? Câu chuyện cho những nhà đầu tư đang nắm tài sản hàng chục tỷ.",
-     "anh": "Đường cao tốc ven biển hiện đại nhìn từ trên cao lúc hoàng hôn",
-     "q": "coastal highway bridge aerial sunset",
-     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-1.jpg",
-     "credit": "Michael_Pointner / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bridge-city-night-architecture-9456745/"
+     "lead": "Người mua nhà bên vịnh đọc con số này ra sao?",
+     "v": "Ngày đầu năm, vịnh Hạ Long đón hơn mười hai nghìn khách quốc tế.",
+     "q": "Halong Bay cruise ship",
+     "img": "img/sua-0201__ha-long-12000-khach-quoc-te-1.jpg",
+     "credit": "Tho-Ge / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vietnam-junk-to-travel-ship-5134943/"
     },
     {
-     "tag": "Cơ hội",
-     "h": "Đường mở lối, <em>đô thị biển</em> định hình lại",
-     "lead": "Khi khoảng cách di chuyển rút ngắn, các cực vệ tinh ven biển không còn là nơi nghỉ dưỡng đơn thuần mà trở thành không gian sống mở rộng của giới thượng lưu.",
-     "hook": "Nhưng bẫy nằm ở đâu?",
-     "v": "Khi thời gian di chuyển được rút ngắn, đô thị biển dần trở thành không gian sống thứ hai, kéo theo dòng vốn dài hạn.",
-     "anh": "Khu đô thị biển hiện đại với bến du thuyền và biệt thự",
-     "q": "coastal city marina aerial",
-     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-2.jpg",
-     "credit": "kostiolavi / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/cityscape-horizon-buildings-skyline-5963374/"
+     "tag": "Con số",
+     "h": "Quảng Ninh thu <em>72.000 tỷ</em> từ du lịch",
+     "lead": "Năm 2026 tỉnh đón khoảng 23,57 triệu lượt khách, trong đó khoảng 6 triệu khách quốc tế. Mục tiêu năm 2027 là 24,5 triệu lượt khách.",
+     "hook": "Khách đông, nhà có đầy?",
+     "v": "Năm 2026, Quảng Ninh ước thu bảy mươi hai nghìn tỷ đồng từ du lịch.",
+     "q": "Halong Bay Vietnam",
+     "img": "img/sua-0201__ha-long-12000-khach-quoc-te-2.jpg",
+     "credit": "cat7397 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vietnam-halong-bay-ship-1745819/"
     },
     {
-     "tag": "Rủi ro",
-     "h": "Cẩn trọng bẫy <em>kỳ vọng trên giấy</em>",
-     "lead": "Nhiều trục đường quy hoạch kéo dài hàng chục năm. Mua gom theo tin đồn khi chưa có mặt bằng thực tế sẽ khiến dòng vốn chôn chân và chịu chi phí cơ hội rất lớn.",
-     "hook": "Cách lọc dự án chuẩn?",
-     "v": "Quy hoạch hạ tầng có thể kéo dài hàng chục năm. Mua theo tin đồn khi chưa giải phóng mặt bằng sẽ khiến vốn lớn bị chôn chân.",
-     "anh": "Cung đường ven biển vắng bóng xe lúc chiều muộn",
-     "q": "empty coastal highway road",
-     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-3.jpg",
-     "credit": "ddzphoto / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/sky-travel-road-nature-panoramic-3206125/"
+     "tag": "Cần nhớ",
+     "h": "Khách đông <em>chưa chắc nhà kín khách</em>",
+     "lead": "Ngày đầu năm có 77 tàu lưu trú qua đêm trên vịnh, nên không phải ai cũng cần thuê nhà. Căn hút khách là căn có người quản lý, đường vào dễ và có chỗ chơi.",
+     "hook": "Nên hỏi gì trước khi mua?",
+     "v": "Khách đông chưa chắc nhà nào cũng kín khách.",
+     "q": "luxury beach villa",
+     "img": "img/sua-0201__ha-long-12000-khach-quoc-te-3.jpg",
+     "credit": "SuzyT / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/veligandu-island-maldives-veligandu-1044366/"
     },
     {
      "tag": "Nguyên tắc",
-     "h": "Chọn dự án gắn với <em>tiến độ thi công thật</em>",
-     "lead": "Nhà đầu tư lớn ưu tiên quần thể thấp tầng có chủ đầu tư uy tín, hạ tầng kết nối đang thành hình rõ nét, đảm bảo tính thanh khoản và khả năng khai thác thực tế.",
-     "hook": "Góc nhìn cho danh mục?",
-     "v": "Nhà đầu tư lớn luôn ưu tiên thấp tầng có pháp lý minh bạch và công trình giao thông đang triển khai thực tế.",
-     "anh": "Khu biệt thự thấp tầng sang trọng bên bờ vịnh",
-     "q": "luxury modern villa waterfront",
-     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-4.jpg",
-     "credit": "GregoryButler / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/large-home-residential-house-389271/"
+     "h": "Hỏi trước: <em>ai trông nhà khi mình vắng?</em>",
+     "lead": "Nhà bên vịnh cần dọn dẹp, bảo trì và chống ẩm quanh năm. Hãy tính đủ chi phí này trước, rồi mới tính tới tiền cho thuê.",
+     "v": "Hãy tính chi phí trông nhà trước, rồi mới tính tiền cho thuê.",
+     "q": "villa terrace sea view",
+     "img": "img/sua-0201b__ha-long-12000-khach-quoc-te-4.jpg",
+     "credit": "Skumarvisuals / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/ai-generated-luxury-house-villa-10500130/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Hạ tầng tạo ra <em>vị thế mới</em> cho tài sản",
-     "lead": "Khi hạ tầng mở lối, anh chị ưu tiên vị trí trung tâm cũ hay đô thị biển mới?",
-     "v": "Hạ tầng thay đổi sẽ phân bổ lại giá trị tài sản. Khi hạ tầng mở lối, anh chị ưu tiên trung tâm cũ hay đô thị biển mới?",
-     "anh": "Biệt thự ven biển nhìn ra vịnh lúc bình minh",
-     "q": "modern luxury villa bay view",
-     "img": "img/2027-01-02__ha-tang-thong-tuyen-tien-lon-di-dau-5.jpg",
-     "credit": "Quangpraha / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/apartment-architecture-beach-pretty-3612030/"
+     "h": "Nhà bên vịnh <em>đáng giá khi được dùng</em>",
+     "lead": "Nếu có một căn ở Hạ Long, anh chị để ở hay cho khách thuê?",
+     "v": "Nhà bên vịnh đáng giá nhất khi được dùng thật. Nếu có một căn ở Hạ Long, anh chị để ở hay cho khách thuê?",
+     "q": "Halong Bay Vietnam",
+     "img": "img/sua-0201b__ha-long-12000-khach-quoc-te-5.jpg",
+     "credit": "yeqotz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vietnam-halong-bay-coast-reefs-3724620/"
     }
    ]
   },
   {
-   "id": "da-canh-san-vuon-biet-thu",
+   "id": "san-vuon-dat-da-hay-trong-cay",
    "channel": "phongthuy",
    "angle": "Sân vườn, mặt nước & ánh sáng",
-   "title": "Đá cảnh sân vườn biệt thự: Bố trí để vững chãi mà không nặng nề",
-   "cta": "Trong khu vườn nhà mình, anh chị thích ngắm mảng xanh của cây hay nét mộc mạc của đá hơn?",
-   "caption": "Bố trí đá cảnh sân vườn biệt thự: Đẹp mắt và vững chãi vi khí hậu 🌿\nLướt xem 4 lưu ý giúp sân vườn hài hòa và tụ khí.\nTrong khu vườn nhà mình, anh chị thích ngắm mảng xanh của cây hay nét mộc mạc của đá hơn?",
+   "title": "Sân vườn: nên đặt đá cảnh hay trồng thêm cây?",
+   "cta": "Sân nhà anh chị đang nhiều đá hay nhiều cây hơn?",
+   "caption": "Sân vườn: đặt đá cảnh hay trồng thêm cây? 🪨🌿\nLưu lại 3 điểm trước khi gọi thợ làm vườn.\nSân nhà anh chị đang nhiều đá hay nhiều cây hơn?",
    "hashtags": [
     "#phongthuy",
-    "#phongthuybietthu",
-    "#kientruc",
+    "#sanvuon",
+    "#dacanh",
     "#nhavuon",
     "#bietthu"
    ],
    "sources": [],
    "slides": [
     {
-     "style": "cover",
      "tag": "Sân vườn, mặt nước & ánh sáng",
-     "h": "Đá cảnh sân vườn: Bố trí sao để <em>vững chãi</em> mà thoáng?",
-     "lead": "Thế tựa vững vàng bắt đầu từ sự cân đối.",
-     "v": "Đá cảnh sân vườn bố trí thế nào để tạo thế tựa vững chãi mà không gây nặng nề không gian? Lướt tiếp nhé.",
-     "anh": "Sân vườn biệt thự cao cấp với thảm cỏ xanh, hồ nước nhỏ và cụm đá tự nhiên hài hòa",
-     "q": "luxury villa garden rock landscape",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-1.jpg",
-     "credit": "DEZALB / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/italy-sorrento-panorama-hotel-2468897/"
+     "h": "Sân vườn: <em>đặt đá hay trồng cây?</em>",
+     "style": "cover",
+     "lead": "Hai lựa chọn, hai cảm giác khi ngồi ngắm.",
+     "v": "Sân vườn nên đặt đá cảnh hay trồng thêm cây?",
+     "q": "garden stones plants",
+     "img": "img/sua-0201b__san-vuon-dat-da-hay-trong-cay-1.jpg",
+     "credit": "JamesDeMers / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bridge-park-garden-japanese-garden-53769/"
     },
     {
-     "tag": "Tỷ lệ khối",
-     "h": "Tránh đặt đá quá lớn <em>sát vách kính</em>",
-     "lead": "Khối đá thô sát cửa kính tạo cảm giác che chắn bức bối, giảm lượng ánh sáng tự nhiên vào phòng khách và gây ức chế thị giác khi nhìn ra vườn.",
-     "hook": "Đá giữ nhiệt ra sao?",
-     "v": "Khối đá lớn sát vách kính dễ gây cảm giác cản trở tầm nhìn và giảm bớt ánh sáng vào phòng khách.",
-     "anh": "Phòng khách biệt thự nhìn qua cửa kính lớn ra cụm đá cảnh sân vườn thoáng đãng",
-     "q": "villa glass wall garden view",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-2.jpg",
-     "credit": "Giovanni_cg / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/architecture-render-external-design-1477099/"
+     "tag": "Chọn cây",
+     "h": "Sân nắng nhiều: <em>ưu tiên cây</em>",
+     "lead": "Đá giữ nóng ban ngày rồi tỏa lại buổi tối, sân càng nhiều đá càng hầm. Cây tạo bóng mát và giữ ẩm, hợp với sân hướng Tây.",
+     "hook": "Khi nào đá hợp hơn?",
+     "v": "Sân nhiều nắng thì nên ưu tiên cây.",
+     "q": "shady garden trees lawn",
+     "img": "img/sua-0201b__san-vuon-dat-da-hay-trong-cay-2.jpg",
+     "credit": "T_Tide / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/people-park-picnic-grass-asian-5580755/"
     },
     {
-     "tag": "Vi khí hậu",
-     "h": "Đá tự nhiên có thể <em>tích tụ nhiệt bức xạ</em>",
-     "lead": "Khu vườn quá nhiều đá khối sẽ hấp thụ nhiệt gay gắt ban ngày rồi tỏa ngược vào ban đêm, làm không khí quanh nhà ngột ngạt và khô nóng.",
-     "hook": "Tọa hướng nên xếp thế nào?",
-     "v": "Đá tự nhiên hấp thụ nhiệt ban ngày và tỏa nhiệt ban đêm, nếu dùng quá nhiều sẽ làm sân vườn khô nóng.",
-     "anh": "Cụm đá tảng tự nhiên sắp đặt giữa thảm cỏ xanh mướt dưới ánh nắng nhẹ",
-     "q": "zen garden stone lawn sunlight",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-3.jpg",
-     "credit": "UweDigital / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/fountain-water-jet-gargoyles-260307/"
+     "tag": "Chọn đá",
+     "h": "Góc bóng râm: <em>một cụm đá là đẹp</em>",
+     "lead": "Chỗ thiếu sáng cỏ cây khó lên, vài khối đá thấp phủ rêu lại hợp. Đặt ở góc cuối vườn cho cảm giác có điểm tựa, không chắn lối.",
+     "hook": "Đặt đá ở đâu?",
+     "v": "Góc bóng râm thì một cụm đá nhỏ là đẹp.",
+     "q": "moss stones japanese garden",
+     "img": "img/sua-0201__san-vuon-dat-da-hay-trong-cay-3.jpg",
+     "credit": "Couleur / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/japanese-lamp-stone-lamp-granite-2243881/"
     },
     {
-     "tag": "Thế tọa sơn",
-     "h": "Ưu tiên xếp đá làm <em>điểm tựa phía sau</em>",
-     "lead": "Người xưa chuộng tựa sơn hướng thủy. Đặt cụm đá thấp kết hợp đồi cỏ phía sau nhà tạo điểm chặn gió độc mùa lạnh và mang lại cảm giác an tâm.",
-     "hook": "Làm mềm đá bằng cách gì?",
-     "v": "Đặt cụm đá kết hợp đồi cỏ phía sau tạo điểm tựa thị giác vững vàng và chắn gió lạnh hiệu quả.",
-     "anh": "Mặt sau biệt thự có tiểu cảnh đồi cỏ dốc nhẹ và đá cảnh tạo phông nền vững chãi",
-     "q": "backyard landscape hill stones",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-4.jpg",
-     "credit": "Jonas_Fehre / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/ireland-national-park-connemara-1971997/"
-    },
-    {
-     "tag": "Cân bằng mảng",
-     "h": "Dùng cây xanh để <em>làm mềm góc nhọn</em>",
-     "lead": "Các gờ đá sắc nhọn chĩa vào nhà tạo cảm giác bất an tiềm thức. Trồng cỏ nhật, cây bụi xen kẽ giúp nhu hòa đường nét, giữ trường khí êm ái.",
-     "hook": "Góc nhìn tổng thể",
-     "v": "Trồng thêm cây bụi quanh gờ đá giúp không gian mềm mại hơn, tạo cảm giác thư thái cho người nhìn.",
-     "anh": "Các khóm dương xỉ và cây bụi nhỏ mọc xen kẽ chân khối đá tự nhiên",
-     "q": "garden stones plants moss",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-5.jpg",
-     "credit": "DuyCuong1080 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/lotus-stone-flower-stone-lotus-5008875/"
+     "tag": "Cần tránh",
+     "h": "Đừng đặt đá <em>sát cửa kính</em>",
+     "lead": "Khối lớn sát kính che mất ánh sáng, ngồi trong nhà nhìn ra thấy nặng. Lùi ra vài mét, thêm bụi cây thấp phía trước là mềm ngay.",
+     "v": "Đừng đặt khối đá lớn sát cửa kính.",
+     "q": "garden view from window",
+     "img": "img/sua-0201b__san-vuon-dat-da-hay-trong-cay-4.jpg",
+     "credit": "Oleg-Home-Studio / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bungalow-garden-path-greenery-trees-10571590/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Vườn an tĩnh khi đá và cây <em>nương tựa lẫn nhau</em>",
-     "lead": "Trong khu vườn nhà mình, anh chị thích ngắm mảng xanh của cây hay nét mộc mạc của đá hơn?",
-     "v": "Sân vườn an tĩnh là nơi đá và cây nương tựa hòa hợp. Anh chị thích mảng xanh hay chất mộc của đá hơn?",
-     "anh": "Góc sân vườn biệt thự tĩnh lặng với sỏi trắng, đá phiến và cây bonsai lúc chiều tà",
-     "q": "japanese garden dusk stones plants",
-     "img": "img/2027-01-02__da-canh-san-vuon-biet-thu-6.jpg",
-     "credit": "theaflowers / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/lantern-pond-garden-stone-7897815/"
+     "h": "Vườn đẹp là vườn <em>mình thích ngồi lại</em>",
+     "lead": "Sân nhà anh chị đang nhiều đá hay nhiều cây hơn?",
+     "v": "Vườn đẹp là vườn mình thích ngồi lại. Sân nhà anh chị đang nhiều đá hay nhiều cây hơn?",
+     "q": "garden bench trees",
+     "img": "img/sua-0201__san-vuon-dat-da-hay-trong-cay-5.jpg",
+     "credit": "ChiemSeherin / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/cherry-blossoms-park-bench-7850989/"
     }
    ]
   },
   {
-   "id": "phong-ngu-master-qua-rong",
+   "id": "giuong-ngu-nhin-thang-ra-cua",
    "channel": "phongthuy",
    "angle": "Gia đạo & không gian sinh hoạt",
-   "title": "Phòng ngủ master quá rộng: 4 điểm để an giấc và tụ sinh khí",
-   "cta": "Khi thiết kế phòng ngủ, điều gì giúp anh chị cảm thấy thư giãn và dễ chìm vào giấc ngủ nhất?",
-   "caption": "Thiết kế phòng ngủ master biệt thự: Ấm cúng và trọn giấc an lành 🌿\nLướt xem 4 chi tiết giúp phòng ngủ rộng vẫn ấm áp và tụ khí.\nKhi thiết kế phòng ngủ, điều gì giúp anh chị cảm thấy thư giãn và dễ chìm vào giấc ngủ nhất?",
+   "title": "Giường ngủ nhìn thẳng ra cửa: có nên đổi không?",
+   "cta": "Giường nhà anh chị đang kê thế nào so với cửa?",
+   "caption": "Giường ngủ nhìn thẳng ra cửa: có nên đổi không? 🛏️\nLưu lại 3 cách kê giường để ngủ yên hơn.\nGiường nhà anh chị đang kê thế nào so với cửa?",
    "hashtags": [
     "#phongthuy",
-    "#phongthuybietthu",
-    "#kientruc",
-    "#noithat",
+    "#phongngu",
+    "#kegiuong",
+    "#nhadep",
     "#bietthu"
    ],
    "sources": [],
    "slides": [
     {
-     "style": "cover",
      "tag": "Gia đạo & không gian sinh hoạt",
-     "h": "Phòng ngủ master quá rộng: Vì sao <em>khó ngủ sâu</em> giấc?",
-     "lead": "Không gian riêng tư cần sự bao bọc hơn quy mô.",
-     "v": "Phòng ngủ master quá rộng vì sao dễ mang lại cảm giác khó ngủ sâu? Cùng điểm qua vài lưu ý nhé.",
-     "anh": "Phòng ngủ master biệt thự sang trọng, sàn gỗ ấm áp, ánh sáng dịu nhẹ",
-     "q": "luxury master bedroom interior warm",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-1.jpg",
-     "credit": "shadowfirearts / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/bedroom-home-luxury-1597103/"
+     "h": "Giường ngủ nhìn thẳng ra cửa: <em>có nên?</em>",
+     "style": "cover",
+     "lead": "Điều nhỏ, mà ảnh hưởng giấc ngủ mỗi đêm.",
+     "v": "Giường ngủ nhìn thẳng ra cửa, có nên đổi không?",
+     "q": "bedroom interior door bed",
+     "img": "img/sua-0201b__giuong-ngu-nhin-thang-ra-cua-1.jpg",
+     "credit": "StuBaileyPhoto / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bedroom-interior-design-house-room-5772286/"
     },
     {
-     "tag": "Khoảng đệm",
-     "h": "Cần một sảnh nhỏ <em>ngăn cách hành lang</em>",
-     "lead": "Cửa mở thẳng vào giường ngủ khiến người nằm dễ giật mình vì tiếng động bên ngoài. Một tiền phòng hay vách ngăn nhẹ giúp giấc ngủ yên tĩnh và kín đáo.",
-     "hook": "Trần cao thì xử lý sao?",
-     "v": "Một sảnh đệm nhỏ trước khi bước vào phòng ngủ giúp ngăn tiếng ồn hành lang và giữ trọn sự riêng tư.",
-     "anh": "Sảnh đệm dẫn vào phòng ngủ master với tủ âm tường và ánh đèn hắt ấm",
-     "q": "bedroom foyer entrance modern",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-2.jpg",
-     "credit": "1139623 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/inside-business-center-interior-1499607/"
+     "tag": "Trả lời ngắn",
+     "h": "Nên đổi <em>nếu cửa hay mở</em>",
+     "lead": "Ánh đèn và tiếng bước chân ngoài hành lang rọi thẳng vào người nằm, dễ giật mình. Người lớn tuổi ngủ nông càng thấy rõ điều này.",
+     "hook": "Kê sao cho đúng?",
+     "v": "Nên đổi nếu cửa phòng hay đóng mở về đêm.",
+     "q": "bedroom hallway light",
+     "img": "img/sua-0201__giuong-ngu-nhin-thang-ra-cua-2.jpg",
+     "credit": "23555986 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/real-estate-interior-house-luxury-9564010/"
     },
     {
-     "tag": "Tỷ lệ trần",
-     "h": "Hạ cốt trần tạo <em>cảm giác bao bọc</em>",
-     "lead": "Trần quá cao trong phòng ngủ lớn làm tán nhiệt và tạo cảm giác chông chênh. Thiết kế giật cấp hoặc hạ nhẹ trần khu vực giường ngủ giúp giữ ấm và an tâm.",
-     "hook": "Ánh sáng tự nhiên thế nào?",
-     "v": "Hạ nhẹ trần khu vực giường ngủ giúp giữ nhiệt độ ổn định và mang lại tâm lý thư thái, an tâm hơn.",
-     "anh": "Trần thạch cao hạ viền gián tiếp ấm cúng phía trên giường ngủ master",
-     "q": "modern bedroom ceiling indirect lighting",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-3.jpg",
-     "credit": "TheDigitalArtist / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/modern-house-glass-walls-10488783/"
+     "tag": "Cách kê",
+     "h": "Kê chéo: <em>thấy cửa mà không thẳng cửa</em>",
+     "lead": "Nằm chéo góc với cửa là dễ chịu nhất. Mình vẫn biết ai vào phòng, nhưng ánh sáng và gió không đi thẳng vào giường.",
+     "hook": "Phòng chật thì sao?",
+     "v": "Nên kê giường chéo với cửa, thấy cửa mà không thẳng cửa.",
+     "q": "modern bedroom bed headboard",
+     "img": "img/sua-0201__giuong-ngu-nhin-thang-ra-cua-3.jpg",
+     "credit": "keresi72 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bedroom-bed-apartment-room-416062/"
     },
     {
-     "tag": "Ánh sáng",
-     "h": "Kiểm soát sáng sớm bằng <em>rèm hai lớp</em>",
-     "lead": "Vách kính panorama quá rộng dễ làm chói gắt vào sáng sớm và thất thoát nhiệt ban đêm. Hệ rèm hai lớp giúp điều tiết ánh sáng và giữ vi khí hậu ổn định.",
-     "hook": "Vị trí kê đầu giường?",
-     "v": "Rèm hai lớp vừa cản nắng sớm vừa giữ nhiệt độ ban đêm ổn định cho phòng có vách kính lớn.",
-     "anh": "Cửa kính lớn phòng ngủ với rèm voan trắng và lớp rèm vải cản sáng cao cấp",
-     "q": "bedroom curtains large window morning",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-4.jpg",
-     "credit": "18531141 / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/relaxed-woman-bedroom-resting-7772958/"
-    },
-    {
-     "tag": "Tựa đầu giường",
-     "h": "Đầu giường cần tựa vào <em>mảng tường đặc</em>",
-     "lead": "Kê đầu giường tựa vách kính hoặc trôi nổi giữa phòng tạo cảm giác chới với. Một mảng tường vững chãi mang lại điểm tựa tâm lý vững vàng khi nghỉ ngơi.",
-     "hook": "Điều cốt lõi cho giấc ngủ",
-     "v": "Điểm tựa đầu giường vào tường đặc tạo sự an tâm sâu sắc trong tiềm thức, giúp ngủ ngon hơn.",
-     "anh": "Vách đầu giường ốp gỗ kết hợp nỉ sang trọng, vững chãi và tinh tế",
-     "q": "modern luxury bed headboard wall",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-5.jpg",
-     "credit": "Olichel / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/hotel-room-bed-hotel-room-luxury-1447197/"
+     "tag": "Không đổi được",
+     "h": "Phòng chật: <em>thêm vách nhẹ hoặc rèm</em>",
+     "lead": "Một tấm rèm dày, vách lam hoặc tủ thấp ở chân giường là đủ chắn. Đầu giường vẫn nên tựa vào tường đặc cho yên tâm.",
+     "v": "Phòng chật thì thêm một tấm rèm hoặc vách nhẹ.",
+     "q": "bedroom curtains cozy",
+     "img": "img/sua-0201__giuong-ngu-nhin-thang-ra-cua-4.jpg",
+     "credit": "manbob86 / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Phòng ngủ lý tưởng là nơi <em>tâm trí được nới lỏng</em>",
-     "lead": "Khi thiết kế phòng ngủ, điều gì giúp anh chị cảm thấy thư giãn và dễ chìm vào giấc ngủ nhất?",
-     "v": "Phòng ngủ đẹp nhất là nơi thân tâm được thư giãn trọn vẹn. Điều gì giúp anh chị dễ ngủ sâu nhất?",
-     "anh": "Góc đọc sách thư giãn bên cửa sổ trong phòng ngủ master lúc hoàng hôn",
-     "q": "cozy bedroom armchair window reading",
-     "img": "img/2027-01-02__phong-ngu-master-qua-rong-6.jpg",
+     "h": "Ngủ ngon là <em>điều nhà tốt phải có</em>",
+     "lead": "Giường nhà anh chị đang kê thế nào so với cửa?",
+     "v": "Ngủ ngon là điều một ngôi nhà tốt phải có. Giường nhà anh chị đang kê thế nào so với cửa?",
+     "q": "cozy bedroom morning light",
+     "img": "img/sua-0201b__giuong-ngu-nhin-thang-ra-cua-5.jpg",
      "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/woman-reading-armchair-library-1839798/"
+     "imgsrc": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/"
     }
    ]
   },
   {
-   "id": "xe-sang-kin-tieng-audi",
+   "id": "audi-a6-hay-bmw-5-series",
    "channel": "oto",
-   "xe": [
-    "audi a6",
-    "audi q5"
-   ],
    "angle": "Tâm lý & vị thế người giàu",
-   "title": "Xe sang điềm tĩnh: vì sao người kín tiếng chuộng Audi?",
-   "cta": "Anh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
-   "caption": "Audi và chất xe Đức: kín đáo hay cần phải phô trương? 🖤\nLướt xem 3 điều chỉ người thích sự điềm đạm mới hiểu.\nAnh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
+   "title": "Audi A6 hay BMW 5 Series: xe nào kín tiếng hơn?",
+   "cta": "A6 hay 5 Series, chiếc nào đúng gu anh chị?",
+   "caption": "Audi A6 hay BMW 5 Series: xe nào kín tiếng hơn? 🖤\nLướt xem 3 điều người thích điềm đạm để ý.\nA6 hay 5 Series, chiếc nào đúng gu anh chị?",
    "hashtags": [
     "#xesang",
-    "#audi",
-    "#quietluxury",
+    "#audia6",
+    "#bmw5series",
+    "#sedan",
     "#doanhnhan"
    ],
-   "sources": [
-    [
-     "Thanh Niên 01/01/2027",
-     "https://thanhnien.vn/cam-lai-dan-xe-audi-len-pho-nui-da-lat-chat-duc-khong-can-khoe-me-185261231190050963.htm"
-    ]
-   ],
+   "sources": [],
    "slides": [
     {
-     "style": "cover",
-     "h": "Người có tiền chuộng <em>xe sang kín tiếng</em>?",
-     "lead": "Giá trị thật của chiếc xe nằm ở cảm giác người lái.",
-     "v": "Người có tiền thật sự chuộng sự kín tiếng hay phô trương? Câu trả lời nằm ở cách họ chọn xe.",
-     "anh": "Chiếc xe Audi màu xám sang trọng đỗ trước hiên biệt thự hiện đại, ánh sáng chiều",
-     "q": "luxury car modern house driveway",
      "tag": "Tâm lý & vị thế",
-     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-1.jpg",
+     "h": "Kín tiếng hơn: <em>Audi A6</em> hay <em>BMW 5 Series</em>?",
+     "style": "cover",
+     "lead": "Có những người không muốn xe nói thay mình.",
+     "v": "Kín tiếng hơn: Audi A6 hay BMW 5 Series? Có những người không muốn xe nói thay mình.",
+     "q": "audi a6 car",
+     "img": "img/sua-0201b__audi-a6-hay-bmw-5-series-1.jpg",
      "credit": "DariuszSankowski / Pixabay",
      "imgsrc": "https://pixabay.com/photos/car-audi-auto-transport-design-2206400/"
     },
     {
-     "tag": "Khung gầm",
-     "h": "Đầm chắc trên đèo, <em>không cần khoe mẽ</em>",
-     "lead": "Chạy đường dài qua đèo dốc mới hiểu: ổn định và êm ái quý hơn tiếng pô gầm.",
-     "hook": "Người ngoài thấy gì?",
-     "v": "Cầm lái đường dài qua những khúc cua đèo dốc, sự đầm chắc và ổn định của khung gầm quý hơn mọi tiếng pô gầm rú.",
-     "anh": "Xe Audi SUV vận hành trên cung đường đèo quanh co nhiều cây xanh",
-     "q": "luxury suv mountain road",
-     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-2.jpg",
-     "credit": "rolfvandewal / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-cayenne-suv-automobile-4924287/"
-    },
-    {
-     "tag": "Thẩm mỹ",
-     "h": "Thiết kế tối giản, <em>không gây chú ý</em>",
+     "tag": "Dáng xe",
+     "h": "Nhìn qua <em>hay phải ngoái lại?</em>",
      "li": [
       [
-       "Người thích phô:",
-       "đường nét nổi bật, muốn thu hút đám đông"
+       "Audi A6:",
+       "gọn, ít nét, càng nhìn càng đẹp"
       ],
       [
-       "Người kín đáo:",
-       "phom dáng tinh gọn, điềm đạm và ít bị soi"
+       "5 Series:",
+       "thể thao hơn, dễ nhận ra hơn"
       ]
      ],
-     "hook": "Cảm giác sau vô-lăng?",
-     "v": "Có người thích xe phải nổi bật giữa đám đông. Nhưng người kín đáo lại chọn phom dáng tinh giản để ít bị soi xét.",
-     "anh": "Cận cảnh đầu xe sedan hạng sang màu đen với lưới tản nhiệt tinh tế",
-     "q": "black luxury car front grill",
-     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-3.jpg",
-     "credit": "Toby_Parsons / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/mercedes-e-class-mercedes-car-3066396/"
+     "hook": "Bên trong thì sao?",
+     "v": "A6 gọn và ít nét, 5 Series thể thao và dễ nhận ra hơn.",
+     "q": "audi car",
+     "img": "img/sua-0201b__audi-a6-hay-bmw-5-series-2.jpg",
+     "credit": "DariuszSankowski / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-audi-auto-transport-design-2206407/"
     },
     {
-     "tag": "Trải nghiệm",
-     "h": "Tốc độ cao nhưng <em>khoang lái tĩnh lặng</em>",
-     "lead": "Đi hơn trăm cây số một giờ, xe vẫn êm ru, vô-lăng đầm lì và cách âm tuyệt đối.",
-     "hook": "Vậy sang là gì?",
-     "v": "Chạy hơn một trăm cây số mỗi giờ nhưng khoang lái vẫn tĩnh lặng. Sự cách ly với ồn ào bên ngoài mới là thứ đáng giá.",
-     "anh": "Nội thất khoang lái xe sang bọc da cao cấp, vô-lăng và taplo tối giản",
-     "q": "luxury car interior dashboard",
-     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-4.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-vehicle-transportation-auto-2220057/"
+     "tag": "Khoang xe",
+     "h": "Ngăn nắp hay <em>nhiều cảm hứng?</em>",
+     "li": [
+      [
+       "Audi A6:",
+       "gọn gàng như một phòng làm việc"
+      ],
+      [
+       "5 Series:",
+       "hướng về người lái nhiều hơn"
+      ]
+     ],
+     "hook": "Đi gặp đối tác?",
+     "v": "Một bên ngăn nắp, một bên hướng về người lái.",
+     "q": "luxury car interior leather",
+     "img": "img/sua-0201b__audi-a6-hay-bmw-5-series-3.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/car-bmw-steering-wheel-interiors-1281640/"
+    },
+    {
+     "tag": "Gặp đối tác",
+     "h": "Xe nói gì <em>về chủ?</em>",
+     "li": [
+      [
+       "Audi A6:",
+       "chỉn chu, không cần giới thiệu"
+      ],
+      [
+       "5 Series:",
+       "năng động, thích tự cầm lái"
+      ]
+     ],
+     "v": "Chiếc xe nói một phần về người chủ.",
+     "q": "bmw sedan car",
+     "img": "img/sua-0201b__audi-a6-hay-bmw-5-series-4.jpg",
+     "credit": "Pexels / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automotive-bmw-car-close-up-hood-1838744/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Đẳng cấp là <em>sự thư thái</em> của chính mình",
-     "lead": "Anh chị chọn chiếc xe để người khác ngắm hay để bản thân tận hưởng?",
-     "v": "Chiếc xe sang thực thụ là để phục vụ sự thư thái của người ngồi trong, không phải để làm vừa mắt người đi đường. Anh chị chọn xe cho ai ngắm?",
-     "anh": "Doanh nhân đứng cạnh xe sedan sang trọng trước sảnh khách sạn 5 sao",
-     "q": "businessman with luxury car",
-     "img": "img/2027-01-02__xe-sang-kin-tieng-audi-5.jpg",
-     "credit": "VariousPhotography / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-vehicle-auto-automobile-1879636/"
+     "h": "Kín tiếng cũng là <em>một cách khẳng định</em>",
+     "lead": "A6 hay 5 Series, chiếc nào đúng gu anh chị?",
+     "v": "Kín tiếng cũng là một cách khẳng định. A6 hay 5 Series, chiếc nào đúng gu anh chị?",
+     "q": "bmw 5 series car",
+     "img": "img/sua-0201b__audi-a6-hay-bmw-5-series-5.jpg",
+     "credit": "Hasselqvist / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/fog-traffic-cars-audi-autumn-8208493/"
     }
+   ],
+   "xe": [
+    "audi a6",
+    "bmw 5 series"
    ]
   },
   {
-   "id": "bmw-mui-tran-va-thu-choi",
+   "id": "bmw-mui-tran-hay-porsche-911",
    "channel": "oto",
-   "xe": [
-    "bmw 4 series",
-    "bmw convertible"
-   ],
-   "angle": "Chi phí & trải nghiệm thực tế",
-   "title": "Xe mui trần lướt lỗ bạc tỷ: Thú chơi hay sự lãng phí?",
-   "cta": "Anh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
-   "caption": "Xe sang mui trần: chi tiền tỷ cho cảm xúc hay bài toán giữ giá? 🏎️\nLướt xem 3 điều người chơi xe mui trần trải nghiệm thực tế.\nAnh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
+   "angle": "Lối sống & không gian đỗ/sống",
+   "title": "BMW mui trần hay Porsche 911: xe chơi cuối tuần",
+   "cta": "BMW mui trần hay Porsche 911, anh chị chọn chiếc nào?",
+   "caption": "BMW mui trần hay Porsche 911: xe chơi cuối tuần? 🌅\nLướt xem 3 điều nên nghĩ trước khi mua xe chơi.\nBMW mui trần hay Porsche 911, anh chị chọn chiếc nào?",
    "hashtags": [
     "#xesang",
-    "#bmw",
-    "#xemuitran",
+    "#porsche911",
+    "#bmwmuitran",
+    "#xethethao",
     "#doanhnhan"
    ],
-   "sources": [
-    [
-     "Dân trí 30/12/2026",
-     "https://dantri.com.vn/o-to-xe-may/bmw-mui-tran-chay-2600km-mat-gia-hon-800-trieu-dong-sau-mot-nam-20261230013340721.htm"
-    ]
-   ],
+   "sources": [],
    "slides": [
     {
+     "tag": "Lối sống",
+     "h": "Xe cuối tuần: <em>BMW mui trần</em> hay <em>Porsche 911</em>?",
      "style": "cover",
-     "h": "Xe mui trần: <em>lỗ tiền tỷ</em> hay mua cảm xúc?",
-     "lead": "Chiếc xe thứ ba trong garage chưa bao giờ để giữ giá.",
-     "v": "Xe mui trần đi một năm lỗ tiền tỷ. Với người ngoài là lãng phí, nhưng với chủ xe thì sao?",
-     "anh": "Chiếc BMW mui trần thể thao màu xanh đỗ trước sảnh khách sạn sang trọng, ảnh chụp thực tế rõ nét",
-     "q": "bmw convertible luxury hotel car",
-     "tag": "Chi phí thật",
-     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-1.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/car-bmw-x3-vehicle-transportation-2220020/"
+     "lead": "Chiếc xe mua cho mình, không phải cho công việc.",
+     "v": "Xe cuối tuần: BMW mui trần hay Porsche 911? Chiếc xe mua cho mình, không phải cho công việc.",
+     "q": "porsche 911 car",
+     "img": "img/sua-0201b__bmw-mui-tran-hay-porsche-911-1.jpg",
+     "credit": "emkanicepic / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/automobile-porsche-rear-spoiler-3265872/"
     },
     {
-     "tag": "Khấu hao",
-     "h": "Chạy vài ngàn cây, <em>mất toi bạc tỷ</em>",
-     "lead": "Người ngoài nhìn vào thấy lỗ, người trong cuộc hiểu đây là chi phí trải nghiệm.",
-     "hook": "Nhưng tại sao vẫn mua?",
-     "v": "Lăn bánh vài ngàn cây số rồi bán lại mất bạc tỷ. Người kinh doanh xe thấy khó bán, nhưng người mua ngay từ đầu đã không tính chuyện lời lỗ.",
-     "anh": "Khoang lái BMW thể thao bọc da sang trọng với cụm màn hình cong hiện đại",
-     "q": "bmw car interior leather",
-     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-2.jpg",
-     "credit": "rojurnalist / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/porsche-the-panamera-4s-car-tsar-2222287/"
-    },
-    {
-     "tag": "Xe chơi",
-     "h": "Chiếc xe <em>phục vụ cảm xúc</em>, không sinh lời",
+     "tag": "Cảm giác",
+     "h": "Mở mui hay <em>ôm cua?</em>",
      "li": [
       [
-       "Xe làm việc:",
-       "cần giữ giá, êm ái, kín tiếng đi gặp đối tác"
+       "BMW mui trần:",
+       "gió trời, đi chậm vẫn thấy vui"
       ],
       [
-       "Xe đồ chơi:",
-       "cần phấn khích, mở mui đón gió cuối tuần"
+       "Porsche 911:",
+       "lái là chính, mỗi khúc cua một niềm vui"
       ]
      ],
-     "hook": "Vậy đánh đổi điều gì?",
-     "v": "Xe đi làm cần giữ giá và êm ái. Còn chiếc mui trần mua về chỉ để phục vụ vài khoảnh khắc tự do của chính mình.",
-     "anh": "Doanh nhân lái chiếc xe mui trần chạy trên cung đường biển hoàng hôn",
-     "q": "convertible coastal road car drive",
-     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-3.jpg",
-     "credit": "Pexels / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/auto-autumn-benz-luxury-car-2178926/"
+     "hook": "Dùng được mấy lần?",
+     "v": "Một bên là gió trời, một bên là cảm giác lái.",
+     "q": "bmw convertible car",
+     "img": "img/sua-0201b__bmw-mui-tran-hay-porsche-911-2.jpg",
+     "credit": "hpgruesen / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/bmw-503-convertible-museum-1665492/"
     },
     {
-     "tag": "Thực tế",
-     "h": "Khí hậu nhiệt đới <em>thử thách độ kiên nhẫn</em>",
-     "lead": "Một năm mở mui được mấy lần giữa khói bụi, nắng gắt và những cơn mưa bất chợt?",
-     "hook": "Có đáng để sở hữu?",
-     "v": "Nắng nóng, khói bụi khiến số lần hạ mui chỉ đếm trên đầu ngón tay. Chiếc xe này kén chủ cũng vì người mua phải đủ rảnh và đủ kiên nhẫn.",
-     "anh": "Chiếc xe mui trần thể thao đỗ bên ngoài quán cà phê sang trọng phong cách châu Âu",
-     "q": "luxury convertible car city street",
-     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-4.jpg",
-     "credit": "olivermonschau / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/automobile-mercedes-benz-black-851738/"
+     "tag": "Thời tiết",
+     "h": "Nắng nóng <em>và mưa bất chợt</em>",
+     "li": [
+      [
+       "BMW mui trần:",
+       "đẹp nhất là sáng sớm và chiều muộn"
+      ],
+      [
+       "Porsche 911:",
+       "kín mui, hôm nào cũng đi được"
+      ]
+     ],
+     "hook": "Để ở đâu?",
+     "v": "Ở mình nắng nóng và mưa bất chợt, nên tính trước.",
+     "q": "porsche sports car road",
+     "img": "img/sua-0201c__bmw-mui-tran-hay-porsche-911-3.jpg",
+     "credit": "leandro_monsieur / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/vehicle-car-sports-porsche-4036203/"
+    },
+    {
+     "tag": "Người đi cùng",
+     "h": "Đi hai người <em>hay đi một mình?</em>",
+     "li": [
+      [
+       "BMW mui trần:",
+       "hợp dạo biển cùng người thương"
+      ],
+      [
+       "Porsche 911:",
+       "hợp buổi sáng chỉ có mình với con đường"
+      ]
+     ],
+     "v": "Xe chơi cũng nên nghĩ tới người ngồi cạnh.",
+     "q": "convertible car coast road",
+     "img": "img/sua-0201c__bmw-mui-tran-hay-porsche-911-4.jpg",
+     "credit": "lqiuz / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/seat-cushion-auto-accessories-1099616/"
     },
     {
      "tag": "Góc nhìn",
-     "h": "Chơi xe là <em>mua trải nghiệm</em>, không mua giữ giá",
-     "lead": "Anh chị sẵn sàng chi tiền tỷ cho cảm xúc riêng hay ưu tiên xe giữ giá?",
-     "v": "Đã là xe chơi thì không bàn chuyện giữ giá. Anh chị sẵn sàng chi tiền cho cảm xúc riêng hay ưu tiên phương án an toàn?",
-     "anh": "Garage biệt thự hiện đại đỗ một chiếc SUV đen cỡ lớn và một chiếc mui trần",
-     "q": "luxury garage villa sports car",
-     "img": "img/2027-01-02__bmw-mui-tran-va-thu-choi-5.jpg",
-     "credit": "DariuszSankowski / Pixabay",
-     "imgsrc": "https://pixabay.com/photos/range-rover-car-truck-range-rover-2015636/"
+     "h": "Xe chơi <em>mua bằng cảm xúc</em>",
+     "lead": "BMW mui trần hay Porsche 911, anh chị chọn chiếc nào?",
+     "v": "Xe chơi mua bằng cảm xúc. BMW mui trần hay Porsche 911, anh chị chọn chiếc nào?",
+     "q": "bmw convertible car",
+     "img": "img/sua-0201b__bmw-mui-tran-hay-porsche-911-5.jpg",
+     "credit": "yrelavcram / Pixabay",
+     "imgsrc": "https://pixabay.com/photos/james-bond-fast-car-luxury-blue-4223767/"
     }
+   ],
+   "xe": [
+    "porsche 911",
+    "bmw convertible"
    ]
   }
  ]
