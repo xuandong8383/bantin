@@ -1,7 +1,7 @@
 {
- "state": "dang",
- "step": "Đang đưa ảnh lên mạng",
- "at": 1798859832609,
+ "state": "xong",
+ "step": "",
+ "at": 1798860191607,
  "files": [
   "anh/2026-12-28/tin-5-oto/slide-01-14643a.jpg",
   "anh/2026-12-28/tin-5-oto/slide-02-a7d0a1.jpg",
@@ -11,5 +11,11 @@
   "anh/2026-12-28/tin-5-oto/caption.txt",
   "anh/2026-12-28/tin-5-oto/nguon.txt"
  ],
- "caption": "Cùng tầm tiền: chọn trải nghiệm xe sang cũ hay sự an tâm xe mới? 🚘\nLướt xem 3 điều người có kinh nghiệm luôn cân nhắc.\nAnh chị ưu tiên sự an tâm của xe mới hay trải nghiệm của xe sang cũ?\n\n#xesang #hyundaigenesis #mercedes #doanhnhan"
+ "caption": "Cùng tầm tiền: chọn trải nghiệm xe sang cũ hay sự an tâm xe mới? 🚘\nLướt xem 3 điều người có kinh nghiệm luôn cân nhắc.\nAnh chị ưu tiên sự an tâm của xe mới hay trải nghiệm của xe sang cũ?\n\n#xesang #hyundaigenesis #mercedes #doanhnhan",
+ "err": "",
+ "tiktok": {
+  "ok": true,
+  "id": "p_inbox_url~v2.7726045243249821716",
+  "status": "SEND_TO_USER_INBOX"
+ }
 }
